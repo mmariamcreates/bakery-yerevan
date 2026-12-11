@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -168,105 +167,38 @@ nav.scrolled .nav-logo{color:var(--green-deep)}
 .lemonade-glass{
   position:absolute;left:50%;top:50%;
   transform:translate(-50%,-50%);
-  width:55%;height:70%;
-  background:linear-gradient(180deg,rgba(200,50,80,.85) 0%,rgba(168,50,74,.95) 40%,rgba(122,32,53,.98) 100%);
-  border-radius:10% 10% 45% 45%;
-  box-shadow:
-    inset -20px -30px 60px rgba(0,0,0,.3),
-    inset 20px 20px 40px rgba(255,255,255,.15),
-    0 30px 60px rgba(0,0,0,.4);
-  overflow:hidden;
+  width:60%;height:75%;
+  z-index:2;
 }
-.lemonade-glass::before{
-  content:'';position:absolute;top:0;left:0;right:0;height:30%;
-  background:linear-gradient(180deg,rgba(255,255,255,.3) 0%,transparent 100%);
+.lemonade-glass img{
+  width:100%;height:100%;
+  object-fit:contain;
+  filter:drop-shadow(0 20px 40px rgba(0,0,0,.3));
 }
-.lemonade-glass::after{
-  content:'';position:absolute;top:10%;left:15%;
-  width:20%;height:60%;
-  background:linear-gradient(180deg,rgba(255,255,255,.4) 0%,transparent 100%);
-  border-radius:50%;
-  filter:blur(8px);
-}
-.glass-rim{
-  position:absolute;left:50%;top:30%;
-  transform:translateX(-50%);
-  width:58%;height:4%;
-  background:linear-gradient(180deg,rgba(255,255,255,.6) 0%,rgba(255,255,255,.2) 100%);
-  border-radius:50%;
+.fruit{
+  position:absolute;
+  width:60px;height:60px;
   z-index:3;
+  opacity:0;
+  animation:flyIn 2s ease-out forwards;
 }
-.glass-stem{
-  position:absolute;left:50%;top:78%;
-  transform:translateX(-50%);
-  width:8%;height:12%;
-  background:linear-gradient(90deg,rgba(255,255,255,.3),rgba(255,255,255,.7),rgba(255,255,255,.3));
-  z-index:2;
+.fruit img{
+  width:100%;height:100%;
+  object-fit:contain;
+  filter:drop-shadow(0 5px 15px rgba(0,0,0,.2));
 }
-.glass-base{
-  position:absolute;left:50%;top:88%;
-  transform:translateX(-50%);
-  width:35%;height:6%;
-  background:linear-gradient(180deg,rgba(255,255,255,.5),rgba(255,255,255,.2));
-  border-radius:50%;
-  z-index:2;
-}
-.ice-cube{
-  position:absolute;
-  background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(200,220,240,.6));
-  border-radius:8px;
-  box-shadow:inset 2px 2px 8px rgba(255,255,255,.8);
-  animation:float 4s ease-in-out infinite;
-}
-.ice-cube:nth-child(1){width:14%;height:10%;top:8%;left:30%;animation-delay:0s}
-.ice-cube:nth-child(2){width:12%;height:8%;top:12%;left:55%;animation-delay:.5s}
-.ice-cube:nth-child(3){width:10%;height:7%;top:6%;left:45%;animation-delay:1s}
+.fruit-strawberry{animation-delay:.3s}
+.fruit-blueberry{animation-delay:.6s}
+.fruit-raspberry{animation-delay:.9s}
+.fruit-citrus{animation-delay:1.2s}
+.fruit-mint{animation-delay:1.5s}
+.fruit-grapefruit{animation-delay:1.8s}
 
-.fruit{position:absolute;border-radius:50%;animation:floatFruit 6s ease-in-out infinite}
-.fruit-strawberry{
-  width:8%;height:10%;
-  background:radial-gradient(circle at 30% 30%,#ff4757,#c0392b);
-  clip-path:polygon(50% 0,100% 30%,80% 100%,20% 100%,0 30%);
+@keyframes flyIn{
+  0%{opacity:0;transform:translate(var(--startX),var(--startY)) scale(0) rotate(0deg)}
+  50%{opacity:1}
+  100%{opacity:1;transform:translate(var(--endX),var(--endY)) scale(1) rotate(var(--rotate))}
 }
-.fruit-blueberry{
-  width:5%;height:5%;
-  background:radial-gradient(circle at 30% 30%,#5b7fd6,#2c3e8f);
-}
-.fruit-raspberry{
-  width:6%;height:6%;
-  background:radial-gradient(circle at 30% 30%,#e74c6f,#a8324a);
-}
-.fruit-citrus{
-  width:12%;height:12%;
-  background:radial-gradient(circle,#ffeaa7 0%,#fdcb6e 50%,#e17055 100%);
-  border-radius:50%;
-  border:2px solid #e17055;
-}
-.fruit-mint{
-  width:7%;height:9%;
-  background:radial-gradient(ellipse at 30% 30%,#7bed9f,#2d5016);
-  clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);
-}
-.fruit:nth-child(1){top:15%;left:25%;animation-delay:0s}
-.fruit:nth-child(2){top:25%;left:60%;animation-delay:.8s}
-.fruit:nth-child(3){top:40%;left:30%;animation-delay:1.5s}
-.fruit:nth-child(4){top:50%;left:65%;animation-delay:2s}
-.fruit:nth-child(5){top:20%;left:45%;animation-delay:.3s}
-.fruit:nth-child(6){top:60%;left:40%;animation-delay:1.2s}
-.fruit:nth-child(7){top:35%;left:70%;animation-delay:2.5s}
-.fruit:nth-child(8){top:10%;left:55%;animation-delay:1.8s}
-
-.droplet{
-  position:absolute;
-  width:3px;height:6px;
-  background:rgba(255,255,255,.7);
-  border-radius:50%;
-  animation:drip 3s ease-in infinite;
-}
-.droplet:nth-child(1){top:40%;left:20%;animation-delay:0s}
-.droplet:nth-child(2){top:55%;left:75%;animation-delay:1s}
-.droplet:nth-child(3){top:65%;left:35%;animation-delay:2s}
-
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @keyframes floatFruit{
   0%,100%{transform:translate(0,0) rotate(0deg)}
@@ -318,7 +250,11 @@ nav.scrolled .nav-logo{color:var(--green-deep)}
   position:relative;
   animation:croissantBob 4s ease-in-out infinite;
 }
-.croissant-svg{width:100%;height:100%;filter:drop-shadow(0 30px 40px rgba(61,40,23,.3))}
+.croissant-float img{
+  width:100%;height:100%;
+  object-fit:contain;
+  filter:drop-shadow(0 30px 40px rgba(61,40,23,.3));
+}
 @keyframes croissantBob{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-20px) rotate(5deg)}}
 
 /* SECTIONS */
@@ -385,11 +321,12 @@ section{padding:6rem 3rem}
   position:relative;
   background:linear-gradient(135deg,var(--cream) 0%,var(--cream-dark) 100%);
 }
-.product-image svg{
+.product-image img{
   width:100%;height:100%;
+  object-fit:cover;
   transition:transform .6s cubic-bezier(.2,.8,.2,1);
 }
-.product-card:hover .product-image svg{transform:scale(1.08)}
+.product-card:hover .product-image img{transform:scale(1.08)}
 .product-badge{
   position:absolute;top:1rem;left:1rem;
   padding:.4rem 1rem;
@@ -398,6 +335,7 @@ section{padding:6rem 3rem}
   font-size:.75rem;font-weight:600;
   letter-spacing:.05em;
   text-transform:uppercase;
+  z-index:2;
 }
 .product-info{padding:1.5rem}
 .product-info h3{
@@ -435,8 +373,8 @@ section{padding:6rem 3rem}
 .gallery-item:nth-child(1){grid-column:span 2;grid-row:span 2}
 .gallery-item:nth-child(4){grid-column:span 2}
 .gallery-item:nth-child(6){grid-row:span 2}
-.gallery-item svg{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.gallery-item:hover svg{transform:scale(1.1)}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gallery-item:hover img{transform:scale(1.1)}
 .gallery-overlay{
   position:absolute;inset:0;
   background:linear-gradient(180deg,transparent 50%,rgba(30,58,14,.8) 100%);
@@ -471,7 +409,7 @@ section{padding:6rem 3rem}
   overflow:hidden;
   box-shadow:0 30px 60px rgba(0,0,0,.3);
 }
-.about-image svg{width:100%;height:100%}
+.about-image img{width:100%;height:100%;object-fit:cover}
 .about-text .tag{
   font-family:'Cormorant Garamond',serif;
   font-style:italic;font-size:1.2rem;
@@ -674,24 +612,26 @@ footer p{font-size:.9rem;color:rgba(245,240,232,.7)}
   <div class="hero-visual">
     <div class="lemonade-scene">
       <div class="lemonade-glass">
-        <div class="ice-cube"></div>
-        <div class="ice-cube"></div>
-        <div class="ice-cube"></div>
-        <div class="fruit fruit-strawberry"></div>
-        <div class="fruit fruit-blueberry"></div>
-        <div class="fruit fruit-raspberry"></div>
-        <div class="fruit fruit-citrus"></div>
-        <div class="fruit fruit-strawberry"></div>
-        <div class="fruit fruit-blueberry"></div>
-        <div class="fruit fruit-mint"></div>
-        <div class="fruit fruit-raspberry"></div>
+        <img src="images/Big Berry Lemonade.png" alt="Big Berry Lemonade with strawberries, blueberries, raspberries and citrus">
       </div>
-      <div class="glass-rim"></div>
-      <div class="glass-stem"></div>
-      <div class="glass-base"></div>
-      <div class="droplet"></div>
-      <div class="droplet"></div>
-      <div class="droplet"></div>
+      <div class="fruit fruit-strawberry" style="--startX:-150px;--startY:-100px;--endX:-80px;--endY:-60px;--rotate:45deg">
+        <img src="images/strawberry.png" alt="Strawberry" onerror="this.style.display='none'">
+      </div>
+      <div class="fruit fruit-blueberry" style="--startX:200px;--startY:-80px;--endX:100px;--endY:-40px;--rotate:-30deg">
+        <img src="images/blueberry.png" alt="Blueberry" onerror="this.style.display='none'">
+      </div>
+      <div class="fruit fruit-raspberry" style="--startX:-120px;--startY:150px;--endX:-60px;--endY:80px;--rotate:60deg">
+        <img src="images/raspberry.png" alt="Raspberry" onerror="this.style.display='none'">
+      </div>
+      <div class="fruit fruit-citrus" style="--startX:180px;--startY:120px;--endX:90px;--endY:60px;--rotate:-45deg">
+        <img src="images/citrus.png" alt="Citrus slice" onerror="this.style.display='none'">
+      </div>
+      <div class="fruit fruit-mint" style="--startX:0;--startY:-180px;--endX:0;--endY:-100px;--rotate:90deg">
+        <img src="images/mint.png" alt="Mint leaf" onerror="this.style.display='none'">
+      </div>
+      <div class="fruit fruit-grapefruit" style="--startX:-200px;--startY:0;--endX:-100px;--endY:0;--rotate:30deg">
+        <img src="images/grapefruit.png" alt="Grapefruit slice" onerror="this.style.display='none'">
+      </div>
     </div>
   </div>
 </section>
@@ -700,26 +640,7 @@ footer p{font-size:.9rem;color:rgba(245,240,232,.7)}
 <section class="scroll-intro">
   <div class="scroll-content reveal">
     <div class="croissant-float">
-      <svg class="croissant-svg" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <radialGradient id="croissantGrad" cx="40%" cy="40%">
-            <stop offset="0%" stop-color="#f4c97a"/>
-            <stop offset="50%" stop-color="#d4943a"/>
-            <stop offset="100%" stop-color="#8b5a2b"/>
-          </radialGradient>
-          <radialGradient id="chocGrad" cx="50%" cy="50%">
-            <stop offset="0%" stop-color="#5a3825"/>
-            <stop offset="100%" stop-color="#2d1810"/>
-          </radialGradient>
-        </defs>
-        <ellipse cx="150" cy="270" rx="80" ry="10" fill="rgba(0,0,0,.15)"/>
-        <path d="M 60 180 Q 80 100 150 90 Q 220 100 240 180 Q 220 220 150 210 Q 80 220 60 180 Z" fill="url(#croissantGrad)"/>
-        <path d="M 80 170 Q 100 130 150 120 Q 200 130 220 170" stroke="#8b5a2b" stroke-width="2" fill="none" opacity=".5"/>
-        <path d="M 90 190 Q 110 150 150 145 Q 190 150 210 190" stroke="#8b5a2b" stroke-width="1.5" fill="none" opacity=".4"/>
-        <ellipse cx="150" cy="170" rx="60" ry="25" fill="url(#chocGrad)"/>
-        <path d="M 110 175 Q 130 165 150 170 Q 170 165 190 175" stroke="#3d2817" stroke-width="1" fill="none"/>
-        <path d="M 70 160 Q 90 120 150 110 Q 210 120 230 160" fill="none" stroke="#f4c97a" stroke-width="3" opacity=".3"/>
-      </svg>
+      <img src="images/Nutella Big Croissant.png" alt="Nutella Big Croissant">
     </div>
     <span class="tag">— Signature Collection</span>
     <h2>The Art of the<br><em class="serif-italic">Oversized Croissant</em></h2>
@@ -756,66 +677,28 @@ footer p{font-size:.9rem;color:rgba(245,240,232,.7)}
   </div>
   <div class="gallery-grid reveal">
     <div class="gallery-item">
-      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-        <rect width="400" height="400" fill="#f5f0e8"/>
-        <circle cx="200" cy="200" r="120" fill="#2d5016" opacity=".1"/>
-        <path d="M 100 250 Q 150 150 200 140 Q 250 150 300 250 Q 250 280 200 270 Q 150 280 100 250 Z" fill="#d4943a"/>
-        <ellipse cx="200" cy="230" rx="50" ry="20" fill="#3d2817"/>
-        <text x="200" y="350" text-anchor="middle" font-family="Playfair Display" font-size="18" fill="#2d5016">Signature Croissant</text>
-      </svg>
-      <div class="gallery-overlay"><span>Signature Croissant</span></div>
+      <img src="images/Nutella Big Croissant.png" alt="Nutella Big Croissant">
+      <div class="gallery-overlay"><span>Nutella Big Croissant</span></div>
     </div>
     <div class="gallery-item">
-      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-        <rect width="400" height="400" fill="#a8324a"/>
-        <rect x="150" y="100" width="100" height="200" rx="10" fill="#fff" opacity=".2"/>
-        <rect x="160" y="110" width="80" height="180" rx="8" fill="#d4567a"/>
-        <circle cx="180" cy="150" r="15" fill="#ff4757"/>
-        <circle cx="220" cy="180" r="12" fill="#5b7fd6"/>
-        <circle cx="200" cy="220" r="14" fill="#e74c6f"/>
-        <text x="200" y="350" text-anchor="middle" font-family="Playfair Display" font-size="18" fill="#fff">Berry Lemonade</text>
-      </svg>
-      <div class="gallery-overlay"><span>Berry Lemonade</span></div>
+      <img src="images/Big Berry Lemonade.png" alt="Big Berry Lemonade">
+      <div class="gallery-overlay"><span>Big Berry Lemonade</span></div>
     </div>
     <div class="gallery-item">
-      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-        <rect width="400" height="400" fill="#3d2817"/>
-        <circle cx="200" cy="200" r="80" fill="#f5f0e8"/>
-        <circle cx="200" cy="200" r="70" fill="#8b5a2b"/>
-        <path d="M 170 200 Q 185 180 200 195 Q 215 180 230 200 Q 215 215 200 205 Q 185 215 170 200" fill="#f5f0e8"/>
-        <text x="200" y="350" text-anchor="middle" font-family="Playfair Display" font-size="18" fill="#f5f0e8">Latte Art</text>
-      </svg>
-      <div class="gallery-overlay"><span>Latte Art</span></div>
+      <img src="images/Big Cappuccino.png" alt="Big Cappuccino">
+      <div class="gallery-overlay"><span>Big Cappuccino</span></div>
     </div>
     <div class="gallery-item">
-      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-        <rect width="400" height="400" fill="#faf6ef"/>
-        <rect x="80" y="150" width="240" height="100" rx="8" fill="#8b5a2b"/>
-        <path d="M 120 200 Q 150 150 200 145 Q 250 150 280 200 Q 250 220 200 215 Q 150 220 120 200" fill="#d4943a"/>
-        <ellipse cx="200" cy="195" rx="40" ry="15" fill="#5a3825"/>
-        <text x="200" y="320" text-anchor="middle" font-family="Playfair Display" font-size="18" fill="#2d5016">Cafe Interior</text>
-      </svg>
-      <div class="gallery-overlay"><span>Cafe Interior</span></div>
+      <img src="images/Big Pistachio Croissant.png" alt="Big Pistachio Croissant">
+      <div class="gallery-overlay"><span>Big Pistachio Croissant</span></div>
     </div>
     <div class="gallery-item">
-      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-        <rect width="400" height="400" fill="#4a7a2a"/>
-        <circle cx="200" cy="200" r="90" fill="#f5f0e8" opacity=".9"/>
-        <circle cx="200" cy="200" r="80" fill="#d4943a"/>
-        <path d="M 150 200 Q 170 160 200 155 Q 230 160 250 200 Q 230 220 200 215 Q 170 220 150 200" fill="#7bed9f"/>
-        <text x="200" y="350" text-anchor="middle" font-family="Playfair Display" font-size="18" fill="#fff">Pistachio Delight</text>
-      </svg>
-      <div class="gallery-overlay"><span>Pistachio Delight</span></div>
+      <img src="images/Honey Cake.png" alt="Honey Cake">
+      <div class="gallery-overlay"><span>Honey Cake</span></div>
     </div>
     <div class="gallery-item">
-      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-        <rect width="400" height="400" fill="#c9a96e"/>
-        <rect x="140" y="120" width="120" height="160" rx="10" fill="#f5f0e8"/>
-        <rect x="150" y="130" width="100" height="140" rx="6" fill="#3d2817"/>
-        <rect x="160" y="140" width="80" height="30" fill="#f5f0e8" opacity=".8"/>
-        <text x="200" y="350" text-anchor="middle" font-family="Playfair Display" font-size="18" fill="#fff">Tiramisu</text>
-      </svg>
-      <div class="gallery-overlay"><span>Tiramisu</span></div>
+      <img src="images/Croissant Rolls.png" alt="Croissant Rolls">
+      <div class="gallery-overlay"><span>Croissant Rolls</span></div>
     </div>
   </div>
 </section>
@@ -824,17 +707,7 @@ footer p{font-size:.9rem;color:rgba(245,240,232,.7)}
 <section class="about-section" id="about">
   <div class="about-grid">
     <div class="about-image reveal">
-      <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
-        <rect width="400" height="500" fill="#2d5016"/>
-        <rect x="50" y="100" width="300" height="300" rx="20" fill="#faf6ef" opacity=".95"/>
-        <rect x="80" y="150" width="100" height="150" rx="8" fill="#8b5a2b"/>
-        <rect x="220" y="150" width="100" height="150" rx="8" fill="#d4943a"/>
-        <rect x="80" y="320" width="240" height="60" rx="8" fill="#4a7a2a"/>
-        <circle cx="130" cy="225" r="30" fill="#f5f0e8"/>
-        <circle cx="270" cy="225" r="30" fill="#f5f0e8"/>
-        <text x="200" y="430" text-anchor="middle" font-family="Playfair Display" font-size="24" fill="#f5f0e8">Bakery – Cafe & More</text>
-        <text x="200" y="460" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-size="16" fill="#c9a96e">Est. 2020 · Yerevan</text>
-      </svg>
+      <img src="images/Big Berry Lemonade.png" alt="Bakery Cafe Interior">
     </div>
     <div class="about-text reveal">
       <span class="tag">— Our Story</span>
@@ -921,22 +794,22 @@ footer p{font-size:.9rem;color:rgba(245,240,232,.7)}
 <script>
 // PRODUCT DATA
 const products = [
-  {id:1,name:'Nutella Big Croissant',category:'big',desc:'Oversized croissant filled with rich Nutella chocolate hazelnut spread.',badge:'Signature',color:'#3d2817',accent:'#5a3825'},
-  {id:2,name:'Pistachio Big Croissant',category:'big',desc:'Flaky oversized croissant with creamy pistachio filling.',badge:'Bestseller',color:'#4a7a2a',accent:'#7bed9f'},
-  {id:3,name:'Berry Big Croissant',category:'big',desc:'Golden croissant filled with fresh berry compote and cream.',badge:'New',color:'#a8324a',accent:'#d4567a'},
-  {id:4,name:'Classic Butter Croissant',category:'classic',desc:'Traditional French-style butter croissant, perfectly laminated.',badge:'Classic',color:'#d4943a',accent:'#f4c97a'},
-  {id:5,name:'Almond Croissant',category:'classic',desc:'Buttery croissant filled with almond cream and topped with sliced almonds.',badge:'Favorite',color:'#c9a96e',accent:'#f4e4bc'},
-  {id:6,name:'Chocolate Croissant',category:'classic',desc:'Flaky croissant with rich dark chocolate filling.',badge:'',color:'#3d2817',accent:'#5a3825'},
-  {id:7,name:'Espresso',category:'coffee',desc:'Bold, rich single or double shot of premium espresso.',badge:'',color:'#2d1810',accent:'#5a3825'},
-  {id:8,name:'Cappuccino',category:'coffee',desc:'Espresso with steamed milk and velvety foam.',badge:'Popular',color:'#8b5a2b',accent:'#d4943a'},
-  {id:9,name:'Latte',category:'coffee',desc:'Smooth espresso with silky steamed milk and latte art.',badge:'',color:'#6b4423',accent:'#c9a96e'},
-  {id:10,name:'Big Berry Lemonade',category:'lemonade',desc:'Our signature oversized lemonade with strawberries, blueberries, raspberries and citrus.',badge:'Signature',color:'#a8324a',accent:'#d4567a'},
-  {id:11,name:'Classic Lemonade',category:'lemonade',desc:'Fresh-squeezed lemons with a touch of mint and honey.',badge:'',color:'#f4c97a',accent:'#ffeaa7'},
-  {id:12,name:'Tiramisu',category:'dessert',desc:'Classic Italian dessert with espresso-soaked ladyfingers and mascarpone.',badge:'Chef\'s Pick',color:'#3d2817',accent:'#8b5a2b'},
-  {id:13,name:'Cheesecake',category:'dessert',desc:'Creamy New York-style cheesecake with berry topping.',badge:'',color:'#f5f0e8',accent:'#d4567a'},
-  {id:14,name:'Chocolate Croissant Roll',category:'roll',desc:'Rolled croissant pastry with generous chocolate filling.',badge:'New',color:'#3d2817',accent:'#5a3825'},
-  {id:15,name:'Ham & Cheese Roll',category:'roll',desc:'Savory croissant roll with premium ham and melted cheese.',badge:'',color:'#d4943a',accent:'#f4c97a'},
-  {id:16,name:'Spinach & Feta Roll',category:'roll',desc:'Flaky roll filled with fresh spinach and creamy feta.',badge:'Vegetarian',color:'#4a7a2a',accent:'#7bed9f'}
+  {id:1,name:'Nutella Big Croissant',category:'big',desc:'Oversized croissant filled with rich Nutella chocolate hazelnut spread.',badge:'Signature',image:'images/Nutella Big Croissant.png'},
+  {id:2,name:'Pistachio Big Croissant',category:'big',desc:'Flaky oversized croissant with creamy pistachio filling.',badge:'Bestseller',image:'images/Big Pistachio Croissant.png'},
+  {id:3,name:'Nutella & Bueno Mixed Big Croissant',category:'big',desc:'Oversized croissant with Nutella and Kinder Bueno filling.',badge:'New',image:'images/Nutella & Bueno Mixed Big Croissant.png'},
+  {id:4,name:'Croissant with Raisins',category:'classic',desc:'Classic butter croissant with sweet raisins.',badge:'Classic',image:'images/Croissant with Raisins.png'},
+  {id:5,name:'Regular-Size Nutella Croissant',category:'classic',desc:'Traditional-sized croissant with Nutella filling.',badge:'Favorite',image:'images/Regular-Size Nutella Croissant.png'},
+  {id:6,name:'Big Cappuccino',category:'coffee',desc:'Large cappuccino with velvety foam and rich espresso.',badge:'Popular',image:'images/Big Cappuccino.png'},
+  {id:7,name:'Big Coffee with Milk Foam',category:'coffee',desc:'Oversized coffee with creamy milk foam.',badge:'',image:'images/Big Coffee with Milk Foam.png'},
+  {id:8,name:'Big Black Coffee',category:'coffee',desc:'Bold, rich single or double shot of premium black coffee.',badge:'',image:'images/Big Black Coffee.png'},
+  {id:9,name:'Regular Cappuccino',category:'coffee',desc:'Classic cappuccino with balanced espresso and milk.',badge:'',image:'images/Regular Cappuccino.png'},
+  {id:10,name:'Regular Coffee with Milk Foam',category:'coffee',desc:'Smooth coffee with silky milk foam.',badge:'',image:'images/Regular Coffee with Milk Foam.png'},
+  {id:11,name:'Regular Black Coffee',category:'coffee',desc:'Pure, bold black coffee.',badge:'',image:'images/Regular Black Coffee.png'},
+  {id:12,name:'Big Berry Lemonade',category:'lemonade',desc:'Our signature oversized lemonade with strawberries, blueberries, raspberries and citrus.',badge:'Signature',image:'images/Big Berry Lemonade.png'},
+  {id:13,name:'Big Lemonade',category:'lemonade',desc:'Fresh-squeezed oversized lemonade with a touch of mint.',badge:'',image:'images/Big Lemonade.png'},
+  {id:14,name:'Honey Cake',category:'dessert',desc:'Traditional honey cake with layers of sweetness.',badge:'Chef\'s Pick',image:'images/Honey Cake.png'},
+  {id:15,name:'Mousse Raspberry with Pistachio Cream',category:'dessert',desc:'Delicate raspberry mousse with pistachio cream and fresh raspberries.',badge:'New',image:'images/Mousse Raspberry with pistachio cream and raspberr.png'},
+  {id:16,name:'Croissant Rolls',category:'roll',desc:'Rolled croissant pastry with various fillings.',badge:'Popular',image:'images/Croissant Rolls.png'}
 ];
 
 // RENDER MENU
@@ -951,14 +824,7 @@ function renderProducts(filter='all'){
     card.innerHTML=`
       <div class="product-image">
         ${p.badge?`<span class="product-badge">${p.badge}</span>`:''}
-        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
-          <rect width="400" height="300" fill="${p.color}" opacity=".15"/>
-          <ellipse cx="200" cy="260" rx="120" ry="15" fill="rgba(0,0,0,.1)"/>
-          <path d="M 100 200 Q 130 130 200 120 Q 270 130 300 200 Q 270 230 200 220 Q 130 230 100 200 Z" fill="${p.color}"/>
-          <path d="M 120 190 Q 150 150 200 145 Q 250 150 280 190" stroke="${p.accent}" stroke-width="2" fill="none" opacity=".6"/>
-          <path d="M 130 205 Q 160 170 200 168 Q 240 170 270 205" stroke="${p.accent}" stroke-width="1.5" fill="none" opacity=".4"/>
-          <ellipse cx="200" cy="195" rx="70" ry="25" fill="${p.accent}" opacity=".7"/>
-        </svg>
+        <img src="${p.image}" alt="${p.name}" loading="lazy">
       </div>
       <div class="product-info">
         <h3>${p.name}</h3>
