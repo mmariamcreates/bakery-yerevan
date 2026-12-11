@@ -1,1 +1,1026 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bakery – Cafe & More | Yerevan, Armenia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#2d5016;
+  --green-deep:#1e3a0e;
+  --green-light:#4a7a2a;
+  --cream:#f5f0e8;
+  --cream-light:#faf6ef;
+  --cream-dark:#e8e0d0;
+  --berry:#a8324a;
+  --berry-deep:#7a2035;
+  --berry-light:#d4567a;
+  --chocolate:#3d2817;
+  --gold:#c9a96e;
+  --text:#1a1a1a;
+  --text-light:#5a5a5a;
+  --white:#ffffff;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',sans-serif;
+  background:var(--cream-light);
+  color:var(--text);
+  overflow-x:hidden;
+  line-height:1.6;
+}
+h1,h2,h3,h4{font-family:'Playfair Display',serif;font-weight:600;letter-spacing:-0.02em}
+.serif-italic{font-family:'Cormorant Garamond',serif;font-style:italic}
+
+/* NAV */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  padding:1.2rem 3rem;
+  display:flex;justify-content:space-between;align-items:center;
+  transition:all .4s ease;
+  background:transparent;
+}
+nav.scrolled{
+  background:rgba(250,246,239,.95);
+  backdrop-filter:blur(20px);
+  padding:.8rem 3rem;
+  box-shadow:0 2px 20px rgba(0,0,0,.06);
+}
+.nav-logo{
+  font-family:'Playfair Display',serif;
+  font-size:1.6rem;font-weight:700;
+  color:var(--green);
+  text-decoration:none;
+  display:flex;align-items:center;gap:.6rem;
+}
+.nav-logo .logo-mark{
+  width:36px;height:36px;
+  background:var(--green);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  color:var(--cream);font-size:.9rem;font-weight:700;
+}
+nav.scrolled .nav-logo{color:var(--green-deep)}
+.nav-links{display:flex;gap:2.2rem;list-style:none}
+.nav-links a{
+  text-decoration:none;color:var(--text);
+  font-size:.9rem;font-weight:500;
+  position:relative;transition:color .3s;
+}
+.nav-links a::after{
+  content:'';position:absolute;bottom:-4px;left:0;
+  width:0;height:2px;background:var(--green);
+  transition:width .3s;
+}
+.nav-links a:hover{color:var(--green)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{
+  padding:.7rem 1.6rem;
+  background:var(--green);color:var(--cream);
+  border-radius:30px;text-decoration:none;
+  font-size:.85rem;font-weight:500;
+  transition:all .3s;
+}
+.nav-cta:hover{background:var(--green-deep);transform:translateY(-2px)}
+.mobile-toggle{display:none;background:none;border:none;cursor:pointer;font-size:1.5rem;color:var(--green)}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  background:linear-gradient(135deg,var(--cream-light) 0%,var(--cream) 100%);
+  position:relative;overflow:hidden;
+  display:flex;align-items:center;
+  padding:0 3rem;
+}
+.hero::before{
+  content:'';position:absolute;top:0;right:0;bottom:0;
+  width:55%;
+  background:radial-gradient(ellipse at center,#a8324a 0%,#7a2035 40%,#4a1525 100%);
+  clip-path:polygon(15% 0,100% 0,100% 100%,0 100%);
+}
+.hero-content{
+  position:relative;z-index:2;
+  max-width:600px;
+  padding:2rem 0;
+}
+.hero-tag{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;font-size:1.1rem;
+  color:var(--green);
+  margin-bottom:1.5rem;
+  opacity:0;animation:fadeUp .8s .2s forwards;
+}
+.hero h1{
+  font-size:clamp(3rem,7vw,6rem);
+  line-height:.95;
+  color:var(--green-deep);
+  margin-bottom:1.5rem;
+  opacity:0;animation:fadeUp .8s .4s forwards;
+}
+.hero h1 .italic{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;font-weight:400;
+  color:var(--berry);
+}
+.hero-desc{
+  font-size:1.1rem;color:var(--text-light);
+  max-width:460px;margin-bottom:2.5rem;
+  opacity:0;animation:fadeUp .8s .6s forwards;
+}
+.hero-buttons{
+  display:flex;gap:1rem;flex-wrap:wrap;
+  opacity:0;animation:fadeUp .8s .8s forwards;
+}
+.btn-primary{
+  padding:1rem 2.2rem;
+  background:var(--green);color:var(--cream);
+  border:none;border-radius:30px;
+  font-size:.95rem;font-weight:500;
+  cursor:pointer;text-decoration:none;
+  display:inline-flex;align-items:center;gap:.5rem;
+  transition:all .3s;
+}
+.btn-primary:hover{background:var(--green-deep);transform:translateY(-3px);box-shadow:0 10px 30px rgba(45,80,22,.3)}
+.btn-secondary{
+  padding:1rem 2.2rem;
+  background:transparent;color:var(--green-deep);
+  border:2px solid var(--green-deep);border-radius:30px;
+  font-size:.95rem;font-weight:500;
+  cursor:pointer;text-decoration:none;
+  transition:all .3s;
+}
+.btn-secondary:hover{background:var(--green-deep);color:var(--cream)}
+
+/* LEMONADE VISUAL */
+.hero-visual{
+  position:absolute;right:5%;top:50%;
+  transform:translateY(-50%);
+  width:45%;max-width:600px;
+  z-index:1;
+  opacity:0;animation:fadeIn 1.2s .5s forwards;
+}
+.lemonade-scene{position:relative;width:100%;aspect-ratio:1}
+.lemonade-glass{
+  position:absolute;left:50%;top:50%;
+  transform:translate(-50%,-50%);
+  width:55%;height:70%;
+  background:linear-gradient(180deg,rgba(200,50,80,.85) 0%,rgba(168,50,74,.95) 40%,rgba(122,32,53,.98) 100%);
+  border-radius:10% 10% 45% 45%;
+  box-shadow:
+    inset -20px -30px 60px rgba(0,0,0,.3),
+    inset 20px 20px 40px rgba(255,255,255,.15),
+    0 30px 60px rgba(0,0,0,.4);
+  overflow:hidden;
+}
+.lemonade-glass::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:30%;
+  background:linear-gradient(180deg,rgba(255,255,255,.3) 0%,transparent 100%);
+}
+.lemonade-glass::after{
+  content:'';position:absolute;top:10%;left:15%;
+  width:20%;height:60%;
+  background:linear-gradient(180deg,rgba(255,255,255,.4) 0%,transparent 100%);
+  border-radius:50%;
+  filter:blur(8px);
+}
+.glass-rim{
+  position:absolute;left:50%;top:30%;
+  transform:translateX(-50%);
+  width:58%;height:4%;
+  background:linear-gradient(180deg,rgba(255,255,255,.6) 0%,rgba(255,255,255,.2) 100%);
+  border-radius:50%;
+  z-index:3;
+}
+.glass-stem{
+  position:absolute;left:50%;top:78%;
+  transform:translateX(-50%);
+  width:8%;height:12%;
+  background:linear-gradient(90deg,rgba(255,255,255,.3),rgba(255,255,255,.7),rgba(255,255,255,.3));
+  z-index:2;
+}
+.glass-base{
+  position:absolute;left:50%;top:88%;
+  transform:translateX(-50%);
+  width:35%;height:6%;
+  background:linear-gradient(180deg,rgba(255,255,255,.5),rgba(255,255,255,.2));
+  border-radius:50%;
+  z-index:2;
+}
+.ice-cube{
+  position:absolute;
+  background:linear-gradient(135deg,rgba(255,255,255,.9),rgba(200,220,240,.6));
+  border-radius:8px;
+  box-shadow:inset 2px 2px 8px rgba(255,255,255,.8);
+  animation:float 4s ease-in-out infinite;
+}
+.ice-cube:nth-child(1){width:14%;height:10%;top:8%;left:30%;animation-delay:0s}
+.ice-cube:nth-child(2){width:12%;height:8%;top:12%;left:55%;animation-delay:.5s}
+.ice-cube:nth-child(3){width:10%;height:7%;top:6%;left:45%;animation-delay:1s}
+
+.fruit{position:absolute;border-radius:50%;animation:floatFruit 6s ease-in-out infinite}
+.fruit-strawberry{
+  width:8%;height:10%;
+  background:radial-gradient(circle at 30% 30%,#ff4757,#c0392b);
+  clip-path:polygon(50% 0,100% 30%,80% 100%,20% 100%,0 30%);
+}
+.fruit-blueberry{
+  width:5%;height:5%;
+  background:radial-gradient(circle at 30% 30%,#5b7fd6,#2c3e8f);
+}
+.fruit-raspberry{
+  width:6%;height:6%;
+  background:radial-gradient(circle at 30% 30%,#e74c6f,#a8324a);
+}
+.fruit-citrus{
+  width:12%;height:12%;
+  background:radial-gradient(circle,#ffeaa7 0%,#fdcb6e 50%,#e17055 100%);
+  border-radius:50%;
+  border:2px solid #e17055;
+}
+.fruit-mint{
+  width:7%;height:9%;
+  background:radial-gradient(ellipse at 30% 30%,#7bed9f,#2d5016);
+  clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);
+}
+.fruit:nth-child(1){top:15%;left:25%;animation-delay:0s}
+.fruit:nth-child(2){top:25%;left:60%;animation-delay:.8s}
+.fruit:nth-child(3){top:40%;left:30%;animation-delay:1.5s}
+.fruit:nth-child(4){top:50%;left:65%;animation-delay:2s}
+.fruit:nth-child(5){top:20%;left:45%;animation-delay:.3s}
+.fruit:nth-child(6){top:60%;left:40%;animation-delay:1.2s}
+.fruit:nth-child(7){top:35%;left:70%;animation-delay:2.5s}
+.fruit:nth-child(8){top:10%;left:55%;animation-delay:1.8s}
+
+.droplet{
+  position:absolute;
+  width:3px;height:6px;
+  background:rgba(255,255,255,.7);
+  border-radius:50%;
+  animation:drip 3s ease-in infinite;
+}
+.droplet:nth-child(1){top:40%;left:20%;animation-delay:0s}
+.droplet:nth-child(2){top:55%;left:75%;animation-delay:1s}
+.droplet:nth-child(3){top:65%;left:35%;animation-delay:2s}
+
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes floatFruit{
+  0%,100%{transform:translate(0,0) rotate(0deg)}
+  25%{transform:translate(10px,-15px) rotate(90deg)}
+  50%{transform:translate(-5px,-25px) rotate(180deg)}
+  75%{transform:translate(-15px,-10px) rotate(270deg)}
+}
+@keyframes drip{
+  0%{transform:translateY(0);opacity:1}
+  100%{transform:translateY(30px);opacity:0}
+}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+/* SCROLL SECTION */
+.scroll-intro{
+  min-height:100vh;
+  background:var(--cream);
+  position:relative;
+  display:flex;align-items:center;justify-content:center;
+  padding:6rem 3rem;
+  overflow:hidden;
+}
+.scroll-intro::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(circle at 50% 50%,var(--cream-light),var(--cream-dark));
+}
+.scroll-content{
+  position:relative;z-index:2;
+  text-align:center;max-width:900px;
+}
+.scroll-content .tag{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;font-size:1.2rem;
+  color:var(--berry);margin-bottom:1rem;
+}
+.scroll-content h2{
+  font-size:clamp(2.5rem,5vw,4.5rem);
+  color:var(--green-deep);
+  line-height:1.1;margin-bottom:1.5rem;
+}
+.scroll-content p{
+  font-size:1.15rem;color:var(--text-light);
+  max-width:600px;margin:0 auto 2rem;
+}
+.croissant-float{
+  width:280px;height:280px;
+  margin:0 auto 3rem;
+  position:relative;
+  animation:croissantBob 4s ease-in-out infinite;
+}
+.croissant-svg{width:100%;height:100%;filter:drop-shadow(0 30px 40px rgba(61,40,23,.3))}
+@keyframes croissantBob{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-20px) rotate(5deg)}}
+
+/* SECTIONS */
+section{padding:6rem 3rem}
+.section-header{text-align:center;margin-bottom:4rem}
+.section-header .tag{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;font-size:1.1rem;
+  color:var(--berry);margin-bottom:.8rem;
+  display:block;
+}
+.section-header h2{
+  font-size:clamp(2.2rem,4vw,3.5rem);
+  color:var(--green-deep);
+  margin-bottom:1rem;
+}
+.section-header p{
+  font-size:1.05rem;color:var(--text-light);
+  max-width:600px;margin:0 auto;
+}
+
+/* MENU */
+.menu-section{background:var(--cream-light)}
+.menu-filters{
+  display:flex;justify-content:center;gap:.8rem;
+  flex-wrap:wrap;margin-bottom:3rem;
+}
+.filter-btn{
+  padding:.7rem 1.6rem;
+  background:transparent;
+  border:1.5px solid var(--cream-dark);
+  border-radius:30px;
+  font-size:.85rem;font-weight:500;
+  color:var(--text-light);
+  cursor:pointer;transition:all .3s;
+  font-family:'Inter',sans-serif;
+}
+.filter-btn:hover{border-color:var(--green);color:var(--green)}
+.filter-btn.active{
+  background:var(--green);color:var(--cream);
+  border-color:var(--green);
+}
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
+  gap:2rem;
+  max-width:1400px;margin:0 auto;
+}
+.product-card{
+  background:var(--white);
+  border-radius:20px;
+  overflow:hidden;
+  transition:all .4s cubic-bezier(.2,.8,.2,1);
+  cursor:pointer;
+  box-shadow:0 4px 20px rgba(0,0,0,.04);
+}
+.product-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 20px 50px rgba(0,0,0,.1);
+}
+.product-image{
+  aspect-ratio:4/3;
+  overflow:hidden;
+  position:relative;
+  background:linear-gradient(135deg,var(--cream) 0%,var(--cream-dark) 100%);
+}
+.product-image svg{
+  width:100%;height:100%;
+  transition:transform .6s cubic-bezier(.2,.8,.2,1);
+}
+.product-card:hover .product-image svg{transform:scale(1.08)}
+.product-badge{
+  position:absolute;top:1rem;left:1rem;
+  padding:.4rem 1rem;
+  background:var(--berry);color:var(--cream);
+  border-radius:20px;
+  font-size:.75rem;font-weight:600;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+}
+.product-info{padding:1.5rem}
+.product-info h3{
+  font-size:1.3rem;
+  color:var(--green-deep);
+  margin-bottom:.5rem;
+}
+.product-info p{
+  font-size:.9rem;color:var(--text-light);
+  line-height:1.5;
+}
+.product-info .product-tag{
+  display:inline-block;margin-top:.8rem;
+  font-size:.75rem;color:var(--green);
+  font-weight:600;letter-spacing:.05em;
+  text-transform:uppercase;
+}
+
+/* GALLERY */
+.gallery-section{background:var(--cream)}
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  grid-auto-rows:250px;
+  gap:1rem;
+  max-width:1400px;margin:0 auto;
+}
+.gallery-item{
+  border-radius:16px;overflow:hidden;
+  position:relative;
+  cursor:pointer;
+  transition:all .4s;
+}
+.gallery-item:hover{transform:scale(1.02)}
+.gallery-item:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gallery-item:nth-child(4){grid-column:span 2}
+.gallery-item:nth-child(6){grid-row:span 2}
+.gallery-item svg{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gallery-item:hover svg{transform:scale(1.1)}
+.gallery-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 50%,rgba(30,58,14,.8) 100%);
+  opacity:0;transition:opacity .4s;
+  display:flex;align-items:flex-end;padding:1.5rem;
+}
+.gallery-item:hover .gallery-overlay{opacity:1}
+.gallery-overlay span{color:var(--cream);font-family:'Playfair Display',serif;font-size:1.2rem}
+
+/* ABOUT */
+.about-section{
+  background:var(--green-deep);
+  color:var(--cream);
+  position:relative;
+  overflow:hidden;
+}
+.about-section::before{
+  content:'';position:absolute;top:-50%;right:-20%;
+  width:600px;height:600px;
+  background:radial-gradient(circle,rgba(201,169,110,.15),transparent 70%);
+  border-radius:50%;
+}
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:4rem;align-items:center;
+  max-width:1200px;margin:0 auto;
+  position:relative;z-index:2;
+}
+.about-image{
+  aspect-ratio:4/5;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 30px 60px rgba(0,0,0,.3);
+}
+.about-image svg{width:100%;height:100%}
+.about-text .tag{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;font-size:1.2rem;
+  color:var(--gold);margin-bottom:1rem;
+  display:block;
+}
+.about-text h2{
+  font-size:clamp(2rem,4vw,3.2rem);
+  margin-bottom:1.5rem;
+  line-height:1.1;
+}
+.about-text p{
+  font-size:1.05rem;line-height:1.8;
+  color:rgba(245,240,232,.85);
+  margin-bottom:1.2rem;
+}
+.about-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:2rem;margin-top:2.5rem;
+  padding-top:2.5rem;
+  border-top:1px solid rgba(245,240,232,.2);
+}
+.stat .number{
+  font-family:'Playfair Display',serif;
+  font-size:2.5rem;font-weight:700;
+  color:var(--gold);
+  display:block;
+}
+.stat .label{
+  font-size:.85rem;
+  color:rgba(245,240,232,.7);
+  text-transform:uppercase;
+  letter-spacing:.1em;
+}
+
+/* CONTACT */
+.contact-section{background:var(--cream-light)}
+.contact-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:4rem;max-width:1200px;margin:0 auto;
+}
+.contact-info h3{
+  font-size:1.8rem;color:var(--green-deep);
+  margin-bottom:1.5rem;
+}
+.contact-item{
+  display:flex;gap:1rem;margin-bottom:1.5rem;
+  align-items:flex-start;
+}
+.contact-icon{
+  width:48px;height:48px;
+  background:var(--green);color:var(--cream);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  flex-shrink:0;
+}
+.contact-item h4{font-size:1rem;margin-bottom:.3rem;color:var(--green-deep)}
+.contact-item p{font-size:.95rem;color:var(--text-light)}
+.contact-item a{color:var(--green);text-decoration:none}
+.contact-item a:hover{text-decoration:underline}
+.contact-map{
+  border-radius:20px;overflow:hidden;
+  aspect-ratio:1;
+  background:var(--cream-dark);
+  box-shadow:0 20px 50px rgba(0,0,0,.08);
+  position:relative;
+}
+.contact-map iframe{width:100%;height:100%;border:0}
+.social-links{
+  display:flex;gap:.8rem;margin-top:2rem;
+}
+.social-link{
+  width:44px;height:44px;
+  background:var(--cream-dark);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  color:var(--green-deep);
+  text-decoration:none;
+  transition:all .3s;
+}
+.social-link:hover{background:var(--green);color:var(--cream);transform:translateY(-3px)}
+
+/* FOOTER */
+footer{
+  background:var(--green-deep);
+  color:var(--cream);
+  padding:3rem;
+  text-align:center;
+}
+.footer-logo{
+  font-family:'Playfair Display',serif;
+  font-size:1.8rem;margin-bottom:1rem;
+}
+footer p{font-size:.9rem;color:rgba(245,240,232,.7)}
+.footer-links{
+  display:flex;justify-content:center;gap:2rem;
+  margin:1.5rem 0;flex-wrap:wrap;
+}
+.footer-links a{color:rgba(245,240,232,.8);text-decoration:none;font-size:.9rem}
+.footer-links a:hover{color:var(--gold)}
+
+/* REVEAL ANIMATION */
+.reveal{opacity:0;transform:translateY(40px);transition:all .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* RESPONSIVE */
+@media(max-width:968px){
+  nav{padding:1rem 1.5rem}
+  nav.scrolled{padding:.8rem 1.5rem}
+  .nav-links{display:none}
+  .mobile-toggle{display:block}
+  section{padding:4rem 1.5rem}
+  .hero{padding:0 1.5rem}
+  .hero::before{width:100%;clip-path:none;opacity:.15}
+  .hero-visual{position:relative;right:auto;top:auto;transform:none;width:100%;max-width:400px;margin:2rem auto 0}
+  .about-grid,.contact-grid{grid-template-columns:1fr;gap:2rem}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:200px}
+  .gallery-item:nth-child(1){grid-column:span 2;grid-row:span 1}
+  .gallery-item:nth-child(4){grid-column:span 1}
+  .gallery-item:nth-child(6){grid-row:span 1}
+  .about-stats{grid-template-columns:1fr;gap:1rem}
+  .menu-grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+}
+@media(max-width:480px){
+  .hero h1{font-size:2.5rem}
+  .gallery-grid{grid-template-columns:1fr;grid-auto-rows:250px}
+  .gallery-item:nth-child(1){grid-column:span 1}
+}
+
+/* MOBILE NAV */
+.mobile-menu{
+  position:fixed;top:0;right:-100%;
+  width:80%;max-width:320px;height:100vh;
+  background:var(--cream-light);
+  z-index:1001;
+  padding:5rem 2rem;
+  transition:right .4s;
+  box-shadow:-10px 0 30px rgba(0,0,0,.1);
+}
+.mobile-menu.open{right:0}
+.mobile-menu a{
+  display:block;padding:1rem 0;
+  text-decoration:none;color:var(--text);
+  font-size:1.1rem;font-weight:500;
+  border-bottom:1px solid var(--cream-dark);
+}
+.mobile-close{
+  position:absolute;top:1.5rem;right:1.5rem;
+  background:none;border:none;font-size:1.5rem;
+  cursor:pointer;color:var(--green);
+}
+.mobile-overlay{
+  position:fixed;inset:0;
+  background:rgba(0,0,0,.5);
+  z-index:1000;opacity:0;pointer-events:none;
+  transition:opacity .3s;
+}
+.mobile-overlay.open{opacity:1;pointer-events:auto}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="#" class="nav-logo">
+    <span class="logo-mark">B</span>
+    Bakery
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Visit Us</a>
+  <button class="mobile-toggle" onclick="toggleMenu()">☰</button>
+</nav>
+
+<div class="mobile-overlay" id="overlay" onclick="toggleMenu()"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" onclick="toggleMenu()">✕</button>
+  <a href="#home" onclick="toggleMenu()">Home</a>
+  <a href="#menu" onclick="toggleMenu()">Menu</a>
+  <a href="#gallery" onclick="toggleMenu()">Gallery</a>
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="hero-tag">— Since 2020 · Yerevan, Armenia</span>
+    <h1>Think Big.<br><span class="italic">Indulge Bigger.</span></h1>
+    <p class="hero-desc">Discover oversized croissants, handcrafted lemonades, and artisan coffee in the heart of Yerevan. Where every bite tells a story.</p>
+    <div class="hero-buttons">
+      <a href="#menu" class="btn-primary">Explore Our Menu →</a>
+      <a href="#about" class="btn-secondary">Our Story</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="lemonade-scene">
+      <div class="lemonade-glass">
+        <div class="ice-cube"></div>
+        <div class="ice-cube"></div>
+        <div class="ice-cube"></div>
+        <div class="fruit fruit-strawberry"></div>
+        <div class="fruit fruit-blueberry"></div>
+        <div class="fruit fruit-raspberry"></div>
+        <div class="fruit fruit-citrus"></div>
+        <div class="fruit fruit-strawberry"></div>
+        <div class="fruit fruit-blueberry"></div>
+        <div class="fruit fruit-mint"></div>
+        <div class="fruit fruit-raspberry"></div>
+      </div>
+      <div class="glass-rim"></div>
+      <div class="glass-stem"></div>
+      <div class="glass-base"></div>
+      <div class="droplet"></div>
+      <div class="droplet"></div>
+      <div class="droplet"></div>
+    </div>
+  </div>
+</section>
+
+<!-- SCROLL INTRO -->
+<section class="scroll-intro">
+  <div class="scroll-content reveal">
+    <div class="croissant-float">
+      <svg class="croissant-svg" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="croissantGrad" cx="40%" cy="40%">
+            <stop offset="0%" stop-color="#f4c97a"/>
+            <stop offset="50%" stop-color="#d4943a"/>
+            <stop offset="100%" stop-color="#8b5a2b"/>
+          </radialGradient>
+          <radialGradient id="chocGrad" cx="50%" cy="50%">
+            <stop offset="0%" stop-color="#5a3825"/>
+            <stop offset="100%" stop-color="#2d1810"/>
+          </radialGradient>
+        </defs>
+        <ellipse cx="150" cy="270" rx="80" ry="10" fill="rgba(0,0,0,.15)"/>
+        <path d="M 60 180 Q 80 100 150 90 Q 220 100 240 180 Q 220 220 150 210 Q 80 220 60 180 Z" fill="url(#croissantGrad)"/>
+        <path d="M 80 170 Q 100 130 150 120 Q 200 130 220 170" stroke="#8b5a2b" stroke-width="2" fill="none" opacity=".5"/>
+        <path d="M 90 190 Q 110 150 150 145 Q 190 150 210 190" stroke="#8b5a2b" stroke-width="1.5" fill="none" opacity=".4"/>
+        <ellipse cx="150" cy="170" rx="60" ry="25" fill="url(#chocGrad)"/>
+        <path d="M 110 175 Q 130 165 150 170 Q 170 165 190 175" stroke="#3d2817" stroke-width="1" fill="none"/>
+        <path d="M 70 160 Q 90 120 150 110 Q 210 120 230 160" fill="none" stroke="#f4c97a" stroke-width="3" opacity=".3"/>
+      </svg>
+    </div>
+    <span class="tag">— Signature Collection</span>
+    <h2>The Art of the<br><em class="serif-italic">Oversized Croissant</em></h2>
+    <p>Hand-laminated with French butter, filled with premium ingredients, and baked to golden perfection. Every croissant is a masterpiece.</p>
+    <a href="#menu" class="btn-primary">Discover the Menu →</a>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu-section" id="menu">
+  <div class="section-header reveal">
+    <span class="tag">— Our Craft</span>
+    <h2>The Menu</h2>
+    <p>Every item is crafted with passion, using premium ingredients and time-honored techniques.</p>
+  </div>
+  <div class="menu-filters reveal">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="big">Big Croissants</button>
+    <button class="filter-btn" data-filter="classic">Classic Croissants</button>
+    <button class="filter-btn" data-filter="coffee">Coffee</button>
+    <button class="filter-btn" data-filter="lemonade">Lemonades</button>
+    <button class="filter-btn" data-filter="dessert">Desserts</button>
+    <button class="filter-btn" data-filter="roll">Croissant Rolls</button>
+  </div>
+  <div class="menu-grid" id="menuGrid"></div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section" id="gallery">
+  <div class="section-header reveal">
+    <span class="tag">— Moments</span>
+    <h2>Gallery</h2>
+    <p>A glimpse into the Bakery experience — where craft meets comfort.</p>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gallery-item">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="400" fill="#f5f0e8"/>
+        <circle cx="200" cy="200" r="120" fill="#2d5016" opacity=".1"/>
+        <path d="M 100 250 Q 150 150 200 140 Q 250 150 300 250 Q 250 280 200 270 Q 150 280 100 250 Z" fill="#d4943a"/>
+        <ellipse cx="200" cy="230" rx="50" ry="20" fill="#3d2817"/>
+        <text x="200" y="350" text-anchor="middle" font-family="Playfair Display" font-size="18" fill="#2d5016">Signature Croissant</text>
+      </svg>
+      <div class="gallery-overlay"><span>Signature Croissant</span></div>
+    </div>
+    <div class="gallery-item">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="400" fill="#a8324a"/>
+        <rect x="150" y="100" width="100" height="200" rx="10" fill="#fff" opacity=".2"/>
+        <rect x="160" y="110" width="80" height="180" rx="8" fill="#d4567a"/>
+        <circle cx="180" cy="150" r="15" fill="#ff4757"/>
+        <circle cx="220" cy="180" r="12" fill="#5b7fd6"/>
+        <circle cx="200" cy="220" r="14" fill="#e74c6f"/>
+        <text x="200" y="350" text-anchor="middle" font-family="Playfair Display" font-size="18" fill="#fff">Berry Lemonade</text>
+      </svg>
+      <div class="gallery-overlay"><span>Berry Lemonade</span></div>
+    </div>
+    <div class="gallery-item">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="400" fill="#3d2817"/>
+        <circle cx="200" cy="200" r="80" fill="#f5f0e8"/>
+        <circle cx="200" cy="200" r="70" fill="#8b5a2b"/>
+        <path d="M 170 200 Q 185 180 200 195 Q 215 180 230 200 Q 215 215 200 205 Q 185 215 170 200" fill="#f5f0e8"/>
+        <text x="200" y="350" text-anchor="middle" font-family="Playfair Display" font-size="18" fill="#f5f0e8">Latte Art</text>
+      </svg>
+      <div class="gallery-overlay"><span>Latte Art</span></div>
+    </div>
+    <div class="gallery-item">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="400" fill="#faf6ef"/>
+        <rect x="80" y="150" width="240" height="100" rx="8" fill="#8b5a2b"/>
+        <path d="M 120 200 Q 150 150 200 145 Q 250 150 280 200 Q 250 220 200 215 Q 150 220 120 200" fill="#d4943a"/>
+        <ellipse cx="200" cy="195" rx="40" ry="15" fill="#5a3825"/>
+        <text x="200" y="320" text-anchor="middle" font-family="Playfair Display" font-size="18" fill="#2d5016">Cafe Interior</text>
+      </svg>
+      <div class="gallery-overlay"><span>Cafe Interior</span></div>
+    </div>
+    <div class="gallery-item">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="400" fill="#4a7a2a"/>
+        <circle cx="200" cy="200" r="90" fill="#f5f0e8" opacity=".9"/>
+        <circle cx="200" cy="200" r="80" fill="#d4943a"/>
+        <path d="M 150 200 Q 170 160 200 155 Q 230 160 250 200 Q 230 220 200 215 Q 170 220 150 200" fill="#7bed9f"/>
+        <text x="200" y="350" text-anchor="middle" font-family="Playfair Display" font-size="18" fill="#fff">Pistachio Delight</text>
+      </svg>
+      <div class="gallery-overlay"><span>Pistachio Delight</span></div>
+    </div>
+    <div class="gallery-item">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="400" fill="#c9a96e"/>
+        <rect x="140" y="120" width="120" height="160" rx="10" fill="#f5f0e8"/>
+        <rect x="150" y="130" width="100" height="140" rx="6" fill="#3d2817"/>
+        <rect x="160" y="140" width="80" height="30" fill="#f5f0e8" opacity=".8"/>
+        <text x="200" y="350" text-anchor="middle" font-family="Playfair Display" font-size="18" fill="#fff">Tiramisu</text>
+      </svg>
+      <div class="gallery-overlay"><span>Tiramisu</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <div class="about-grid">
+    <div class="about-image reveal">
+      <svg viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+        <rect width="400" height="500" fill="#2d5016"/>
+        <rect x="50" y="100" width="300" height="300" rx="20" fill="#faf6ef" opacity=".95"/>
+        <rect x="80" y="150" width="100" height="150" rx="8" fill="#8b5a2b"/>
+        <rect x="220" y="150" width="100" height="150" rx="8" fill="#d4943a"/>
+        <rect x="80" y="320" width="240" height="60" rx="8" fill="#4a7a2a"/>
+        <circle cx="130" cy="225" r="30" fill="#f5f0e8"/>
+        <circle cx="270" cy="225" r="30" fill="#f5f0e8"/>
+        <text x="200" y="430" text-anchor="middle" font-family="Playfair Display" font-size="24" fill="#f5f0e8">Bakery – Cafe & More</text>
+        <text x="200" y="460" text-anchor="middle" font-family="Cormorant Garamond" font-style="italic" font-size="16" fill="#c9a96e">Est. 2020 · Yerevan</text>
+      </svg>
+    </div>
+    <div class="about-text reveal">
+      <span class="tag">— Our Story</span>
+      <h2>Crafted with Love<br>Since 2020</h2>
+      <p>Bakery – Cafe & More was born from a simple belief: that extraordinary moments deserve extraordinary food. Nestled in the heart of Yerevan, we've been crafting oversized croissants, artisan coffee, and refreshing lemonades that have become a beloved part of the city's culinary scene.</p>
+      <p>Every morning, our bakers begin their work before dawn — laminating butter into flaky layers, brewing coffee with precision, and preparing fresh ingredients for our signature creations. It's a craft we take seriously, and a passion we share with every guest who walks through our doors.</p>
+      <p>From our famous Big Croissants to our vibrant Berry Lemonades, each item is a celebration of quality, creativity, and the simple joy of indulgence.</p>
+      <div class="about-stats">
+        <div class="stat"><span class="number">2020</span><span class="label">Established</span></div>
+        <div class="stat"><span class="number">50+</span><span class="label">Products</span></div>
+        <div class="stat"><span class="number">10K+</span><span class="label">Happy Guests</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="section-header reveal">
+    <span class="tag">— Visit Us</span>
+    <h2>Get in Touch</h2>
+    <p>We'd love to welcome you to our cafe. Come taste the difference.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info reveal">
+      <h3>Find Us in Yerevan</h3>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div>
+          <h4>Address</h4>
+          <p>Yerevan, Armenia<br><em style="color:var(--text-light);font-size:.85rem">(Please verify exact address)</em></p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div>
+          <h4>Opening Hours</h4>
+          <p>Monday – Sunday<br>8:00 AM – 10:00 PM</p>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div>
+          <h4>Phone</h4>
+          <p><a href="tel:+37400000000">+374 (0) 00 00 00 00</a><br><em style="color:var(--text-light);font-size:.85rem">(Please verify number)</em></p>
+        </div>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="social-link" aria-label="TikTok">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="contact-map reveal">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d44.3907654!3d40.1872021!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x406abc4d8b0e8b5f%3A0x8e0e4f0e0e0e0e0e!2sYerevan%2C%20Armenia!5e0!3m2!1sen!2s!4v1700000000000" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Bakery – Cafe & More</div>
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <p>© 2026 Bakery – Cafe & More. All rights reserved. · Yerevan, Armenia</p>
+</footer>
+
+<script>
+// PRODUCT DATA
+const products = [
+  {id:1,name:'Nutella Big Croissant',category:'big',desc:'Oversized croissant filled with rich Nutella chocolate hazelnut spread.',badge:'Signature',color:'#3d2817',accent:'#5a3825'},
+  {id:2,name:'Pistachio Big Croissant',category:'big',desc:'Flaky oversized croissant with creamy pistachio filling.',badge:'Bestseller',color:'#4a7a2a',accent:'#7bed9f'},
+  {id:3,name:'Berry Big Croissant',category:'big',desc:'Golden croissant filled with fresh berry compote and cream.',badge:'New',color:'#a8324a',accent:'#d4567a'},
+  {id:4,name:'Classic Butter Croissant',category:'classic',desc:'Traditional French-style butter croissant, perfectly laminated.',badge:'Classic',color:'#d4943a',accent:'#f4c97a'},
+  {id:5,name:'Almond Croissant',category:'classic',desc:'Buttery croissant filled with almond cream and topped with sliced almonds.',badge:'Favorite',color:'#c9a96e',accent:'#f4e4bc'},
+  {id:6,name:'Chocolate Croissant',category:'classic',desc:'Flaky croissant with rich dark chocolate filling.',badge:'',color:'#3d2817',accent:'#5a3825'},
+  {id:7,name:'Espresso',category:'coffee',desc:'Bold, rich single or double shot of premium espresso.',badge:'',color:'#2d1810',accent:'#5a3825'},
+  {id:8,name:'Cappuccino',category:'coffee',desc:'Espresso with steamed milk and velvety foam.',badge:'Popular',color:'#8b5a2b',accent:'#d4943a'},
+  {id:9,name:'Latte',category:'coffee',desc:'Smooth espresso with silky steamed milk and latte art.',badge:'',color:'#6b4423',accent:'#c9a96e'},
+  {id:10,name:'Big Berry Lemonade',category:'lemonade',desc:'Our signature oversized lemonade with strawberries, blueberries, raspberries and citrus.',badge:'Signature',color:'#a8324a',accent:'#d4567a'},
+  {id:11,name:'Classic Lemonade',category:'lemonade',desc:'Fresh-squeezed lemons with a touch of mint and honey.',badge:'',color:'#f4c97a',accent:'#ffeaa7'},
+  {id:12,name:'Tiramisu',category:'dessert',desc:'Classic Italian dessert with espresso-soaked ladyfingers and mascarpone.',badge:'Chef\'s Pick',color:'#3d2817',accent:'#8b5a2b'},
+  {id:13,name:'Cheesecake',category:'dessert',desc:'Creamy New York-style cheesecake with berry topping.',badge:'',color:'#f5f0e8',accent:'#d4567a'},
+  {id:14,name:'Chocolate Croissant Roll',category:'roll',desc:'Rolled croissant pastry with generous chocolate filling.',badge:'New',color:'#3d2817',accent:'#5a3825'},
+  {id:15,name:'Ham & Cheese Roll',category:'roll',desc:'Savory croissant roll with premium ham and melted cheese.',badge:'',color:'#d4943a',accent:'#f4c97a'},
+  {id:16,name:'Spinach & Feta Roll',category:'roll',desc:'Flaky roll filled with fresh spinach and creamy feta.',badge:'Vegetarian',color:'#4a7a2a',accent:'#7bed9f'}
+];
+
+// RENDER MENU
+const menuGrid = document.getElementById('menuGrid');
+function renderProducts(filter='all'){
+  menuGrid.innerHTML='';
+  const filtered = filter==='all'?products:products.filter(p=>p.category===filter);
+  filtered.forEach((p,i)=>{
+    const card = document.createElement('div');
+    card.className='product-card reveal';
+    card.style.animationDelay=`${i*.05}s`;
+    card.innerHTML=`
+      <div class="product-image">
+        ${p.badge?`<span class="product-badge">${p.badge}</span>`:''}
+        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+          <rect width="400" height="300" fill="${p.color}" opacity=".15"/>
+          <ellipse cx="200" cy="260" rx="120" ry="15" fill="rgba(0,0,0,.1)"/>
+          <path d="M 100 200 Q 130 130 200 120 Q 270 130 300 200 Q 270 230 200 220 Q 130 230 100 200 Z" fill="${p.color}"/>
+          <path d="M 120 190 Q 150 150 200 145 Q 250 150 280 190" stroke="${p.accent}" stroke-width="2" fill="none" opacity=".6"/>
+          <path d="M 130 205 Q 160 170 200 168 Q 240 170 270 205" stroke="${p.accent}" stroke-width="1.5" fill="none" opacity=".4"/>
+          <ellipse cx="200" cy="195" rx="70" ry="25" fill="${p.accent}" opacity=".7"/>
+        </svg>
+      </div>
+      <div class="product-info">
+        <h3>${p.name}</h3>
+        <p>${p.desc}</p>
+        <span class="product-tag">${p.category.replace('big','Big Croissant').replace('classic','Classic Croissant').replace('coffee','Coffee').replace('lemonade','Lemonade').replace('dessert','Dessert').replace('roll','Croissant Roll')}</span>
+      </div>
+    `;
+    menuGrid.appendChild(card);
+    setTimeout(()=>card.classList.add('visible'),50+i*50);
+  });
+}
+renderProducts();
+
+// FILTERS
+document.querySelectorAll('.filter-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    renderProducts(btn.dataset.filter);
+  });
+});
+
+// NAV SCROLL
+const nav = document.getElementById('nav');
+window.addEventListener('scroll',()=>{
+  if(window.scrollY>50) nav.classList.add('scrolled');
+  else nav.classList.remove('scrolled');
+});
+
+// MOBILE MENU
+function toggleMenu(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+  document.getElementById('overlay').classList.toggle('open');
+}
+
+// REVEAL ON SCROLL
+const observer = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.classList.add('visible');
+    }
+  });
+},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+// PARALLAX LEMONADE
+document.addEventListener('mousemove',(e)=>{
+  const lemonade = document.querySelector('.lemonade-scene');
+  if(!lemonade) return;
+  const x = (e.clientX/window.innerWidth - .5)*20;
+  const y = (e.clientY/window.innerHeight - .5)*20;
+  lemonade.style.transform=`translate(${x}px,${y}px)`;
+});
+
+// SMOOTH SCROLL
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',(e)=>{
+    e.preventDefault();
+    const target = document.querySelector(a.getAttribute('href'));
+    if(target) target.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
+</script>
+</body>
+</html>
