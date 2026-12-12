@@ -204,7 +204,11 @@ button {
 }
 
 .hero-stage {
-  height: 440px;
+  height: 530px;
+  position: relative;
+  z-index: 2;
+  display: grid;
+  place-items: center;
 }
 
 
@@ -251,10 +255,6 @@ button {
   filter: drop-shadow(0 12px 12px rgba(42, 25, 18, 0.12));
 }
 
-  animation:
-    fruitLaunch 0.4s cubic-bezier(0.12, 0.8, 0.18, 1) forwards,
-    orbitAroundGlass 18s linear 0.4s infinite;
-}
 
 .fruit-strawberry {
   width: 135px;
@@ -715,23 +715,23 @@ button {
   }
   
 @keyframes orbitStrawberry {
-  from { opacity: 1; transform: translate(-50%, -50%) rotate(0deg) translateX(245px) rotate(0deg); }
-  to   { opacity: 1; transform: translate(-50%, -50%) rotate(360deg) translateX(245px) rotate(-360deg); }
+  from { opacity: 1; transform: translate(-50%, -50%) rotate(0deg) translateX(185px) rotate(0deg); }
+  to   { opacity: 1; transform: translate(-50%, -50%) rotate(360deg) translateX(185px) rotate(-360deg); }
 }
 
 @keyframes orbitBlueberry {
-  from { opacity: 1; transform: translate(-50%, -50%) rotate(90deg) translateX(245px) rotate(-90deg); }
-  to   { opacity: 1; transform: translate(-50%, -50%) rotate(450deg) translateX(245px) rotate(-450deg); }
+  from { opacity: 1; transform: translate(-50%, -50%) rotate(90deg) translateX(185px) rotate(-90deg); }
+  to   { opacity: 1; transform: translate(-50%, -50%) rotate(450deg) translateX(185px) rotate(-450deg); }
 }
 
 @keyframes orbitOrange {
-  from { opacity: 1; transform: translate(-50%, -50%) rotate(180deg) translateX(245px) rotate(-180deg); }
-  to   { opacity: 1; transform: translate(-50%, -50%) rotate(540deg) translateX(245px) rotate(-540deg); }
+  from { opacity: 1; transform: translate(-50%, -50%) rotate(180deg) translateX(185px) rotate(-180deg); }
+  to   { opacity: 1; transform: translate(-50%, -50%) rotate(540deg) translateX(185px) rotate(-540deg); }
 }
 
 @keyframes orbitGrapefruit {
-  from { opacity: 1; transform: translate(-50%, -50%) rotate(270deg) translateX(245px) rotate(-270deg); }
-  to   { opacity: 1; transform: translate(-50%, -50%) rotate(630deg) translateX(245px) rotate(-630deg); }
+  from { opacity: 1; transform: translate(-50%, -50%) rotate(270deg) translateX(185px) rotate(-270deg); }
+  to   { opacity: 1; transform: translate(-50%, -50%) rotate(630deg) translateX(185px) rotate(-630deg); }
 }
 
 /* TABLET */
@@ -821,26 +821,22 @@ button {
 
 .fruit-strawberry {
   width: 82px;
-  top: 5%;
-  left: 0;
+ 
 }
 
 .fruit-blueberry {
   width: 68px;
-  top: 10%;
-  right: 0;
+  
 }
 
 .fruit-orange {
   width: 88px;
-  bottom: 9%;
-  left: 0;
+  
 }
 
 .fruit-grapefruit {
   width: 90px;
-  bottom: 6%;
-  right: 0;
+  
 }
 
 
