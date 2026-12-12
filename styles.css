@@ -845,7 +845,37 @@ button {
   }
 
   .hero-product-wrap {
-    height: 330px;
+  height: 330px;
+  width: 100%;
+}
+
+.hero-fruit {
+  width: 75px;
+}
+
+.fruit-strawberry {
+  width: 82px;
+  top: 5%;
+  left: 0;
+}
+
+.fruit-blueberry {
+  width: 68px;
+  top: 10%;
+  right: 0;
+}
+
+.fruit-orange {
+  width: 88px;
+  bottom: 9%;
+  left: 0;
+}
+
+.fruit-grapefruit {
+  width: 90px;
+  bottom: 6%;
+  right: 0;
+}
   }
 
   .hero:after {
