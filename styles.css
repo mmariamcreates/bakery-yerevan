@@ -273,9 +273,11 @@ button {
 
 .fruit-blueberry {
   width: 160px;
-  --enter-delay: 0.15s;
-  --orbit-start: 25%;
-  animation-name: launchRight, orbitAroundGlass;
+  top: 13%;
+  right: 3%;
+  opacity: 1;
+  offset-path: none;
+  animation: none;
 }
 
 .fruit-orange {
