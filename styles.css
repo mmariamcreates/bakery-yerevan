@@ -250,8 +250,7 @@ button {
   pointer-events: none;
   opacity: 0;
 
-  offset-path: ellipse(245px 205px at 50% 50%);
-  offset-rotate: 0deg;
+  offset-path: none;
 
   filter: drop-shadow(0 12px 12px rgba(42, 25, 18, 0.12));
 
@@ -275,9 +274,9 @@ button {
   width: 160px;
   top: 13%;
   right: 3%;
-  opacity: 1;
-  offset-path: none;
-  animation: none;
+  --enter-delay: 0.15s;
+  --orbit-start: 25%;
+  animation-name: launchRight, orbitAroundGlass;
 }
 
 .fruit-orange {
