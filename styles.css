@@ -730,6 +730,7 @@ button {
     opacity: 1;
     transform: translateY(0);
   }
+  }
   
 @keyframes flyFromLeft {
   from {
@@ -876,7 +877,7 @@ button {
   bottom: 6%;
   right: 0;
 }
-  }
+
 
   .hero:after {
     width: 80vw;
