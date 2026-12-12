@@ -246,7 +246,7 @@ button {
   pointer-events: none;
   opacity: 0;
 
-  offset-path: ellipse(310px 250px at 50% 50%);
+  offset-path: ellipse(220px 220px at 50% 50%);
   offset-anchor: center;
   offset-rotate: 0deg;
 
