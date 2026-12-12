@@ -204,11 +204,7 @@ button {
 }
 
 .hero-stage {
-  height: 530px;
-  position: relative;
-  z-index: 2;
-  display: grid;
-  place-items: center;
+  height: 440px;
 }
 
 
