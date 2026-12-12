@@ -1,4 +1,3 @@
-
 * {
   box-sizing: border-box;
 }
@@ -114,7 +113,6 @@ button {
   font-size: 22px;
 }
 
-
 /* HERO */
 
 .hero {
@@ -140,11 +138,12 @@ button {
   right: 8%;
   top: 10%;
   opacity: 0.65;
+  pointer-events: none;
 }
 
 .hero-copy {
   position: relative;
-  z-index: 2;
+  z-index: 4;
   max-width: 550px;
 }
 
@@ -203,40 +202,81 @@ button {
   background: var(--green-dark);
 }
 
+/* HERO PRODUCT AND FRUIT */
+
 .hero-stage {
   height: 530px;
+  min-width: 0;
+  position: relative;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+}
+
+.hero-product-wrap {
+  width: min(100%, 570px);
+  height: 500px;
   position: relative;
   z-index: 2;
   display: grid;
   place-items: center;
 }
 
-
-.hero-product-wrap {
-  height: 330px;
+.hero-product {
+  display: block;
   width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 28px 22px rgba(42, 25, 18, 0.16));
+  animation: heroFloat 5s ease-in-out infinite;
 }
 
+/* Fruit orbit around the centre of the glass */
+
 .hero-fruit {
-  width: 75px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+  z-index: 3;
+  opacity: 1;
+  transform-origin: center;
+  filter: drop-shadow(0 12px 12px rgba(42, 25, 18, 0.12));
 }
 
 .fruit-strawberry {
-  width: 82px;
+  width: 112px;
+  animation: orbitStrawberry 18s linear infinite;
 }
 
 .fruit-blueberry {
-  width: 68px;
+  width: 96px;
+  animation: orbitBlueberry 18s linear infinite;
 }
 
 .fruit-orange {
-  width: 88px;
+  width: 122px;
+  animation: orbitOrange 18s linear infinite;
 }
 
 .fruit-grapefruit {
-  width: 90px;
+  width: 126px;
+  animation: orbitGrapefruit 18s linear infinite;
 }
 
+.stage-note {
+  position: absolute;
+  bottom: 0;
+  right: 4%;
+  z-index: 4;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  color: var(--muted);
+  pointer-events: none;
+}
 
 .hero-bottom {
   position: absolute;
@@ -248,9 +288,8 @@ button {
   font-size: 8px;
   letter-spacing: 0.18em;
   color: var(--muted);
-  z-index: 4;
+  z-index: 5;
 }
-
 
 /* CROISSANT STORY */
 
@@ -327,7 +366,6 @@ button {
   letter-spacing: 0.18em;
   color: var(--muted);
 }
-
 
 /* MENU */
 
@@ -439,7 +477,6 @@ button {
   margin-top: 34px;
 }
 
-
 /* BRAND MESSAGE */
 
 .manifesto {
@@ -466,7 +503,6 @@ button {
   font-size: 13px;
   color: #e0d8ca;
 }
-
 
 /* ABOUT */
 
@@ -514,7 +550,6 @@ button {
   text-shadow: 0 1px 8px #333;
 }
 
-
 /* GALLERY */
 
 .gallery-section {
@@ -539,7 +574,6 @@ button {
   margin-top: 35px;
   height: calc(100% - 35px);
 }
-
 
 /* VISIT */
 
@@ -614,7 +648,6 @@ button {
   line-height: 1.8;
 }
 
-
 /* FOOTER */
 
 .site-footer {
@@ -636,7 +669,6 @@ button {
   letter-spacing: 0.12em;
 }
 
-
 /* ANIMATIONS */
 
 @keyframes heroFloat {
@@ -646,16 +678,6 @@ button {
 
   50% {
     transform: translateY(-13px) rotate(1deg);
-  }
-}
-
-@keyframes drift {
-  0%, 100% {
-    transform: translate3d(0, 0, 0) rotate(0);
-  }
-
-  50% {
-    transform: translate3d(12px, -18px, 0) rotate(18deg);
   }
 }
 
@@ -669,38 +691,55 @@ button {
     opacity: 1;
     transform: translateY(0);
   }
-  }
-  
-@keyframes flyFromLeft {
+}
+
+/* Fruit orbit around the glass */
+
+@keyframes orbitStrawberry {
   from {
-    opacity: 0;
-    transform: translateX(-220px) translateY(30px) rotate(-80deg) scale(0.3);
+    opacity: 1;
+    transform: translate(-50%, -50%) rotate(0deg) translateX(215px) rotate(0deg);
   }
+
   to {
     opacity: 1;
-    transform: translateX(0) translateY(0) rotate(0) scale(1);
+    transform: translate(-50%, -50%) rotate(360deg) translateX(215px) rotate(-360deg);
   }
 }
 
-@keyframes flyFromRight {
+@keyframes orbitBlueberry {
   from {
-    opacity: 0;
-    transform: translateX(220px) translateY(30px) rotate(80deg) scale(0.3);
+    opacity: 1;
+    transform: translate(-50%, -50%) rotate(90deg) translateX(215px) rotate(-90deg);
   }
+
   to {
     opacity: 1;
-    transform: translateX(0) translateY(0) rotate(0) scale(1);
+    transform: translate(-50%, -50%) rotate(450deg) translateX(215px) rotate(-450deg);
   }
 }
 
-@keyframes fruitFloat {
-  0%, 100% {
-    translate: 0 0;
-    rotate: 0deg;
+@keyframes orbitOrange {
+  from {
+    opacity: 1;
+    transform: translate(-50%, -50%) rotate(180deg) translateX(215px) rotate(-180deg);
   }
-  50% {
-    translate: 8px -16px;
-    rotate: 9deg;
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) rotate(540deg) translateX(215px) rotate(-540deg);
+  }
+}
+
+@keyframes orbitGrapefruit {
+  from {
+    opacity: 1;
+    transform: translate(-50%, -50%) rotate(270deg) translateX(215px) rotate(-270deg);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) rotate(630deg) translateX(215px) rotate(-630deg);
   }
 }
 
@@ -720,16 +759,66 @@ button {
     height: 440px;
   }
 
+  .hero-product-wrap {
+    height: 420px;
+  }
+
   .product-image {
     height: 220px;
   }
-}
 
+  @keyframes orbitStrawberry {
+    from {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(0deg) translateX(175px) rotate(0deg);
+    }
+
+    to {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(360deg) translateX(175px) rotate(-360deg);
+    }
+  }
+
+  @keyframes orbitBlueberry {
+    from {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(90deg) translateX(175px) rotate(-90deg);
+    }
+
+    to {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(450deg) translateX(175px) rotate(-450deg);
+    }
+  }
+
+  @keyframes orbitOrange {
+    from {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(180deg) translateX(175px) rotate(-180deg);
+    }
+
+    to {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(540deg) translateX(175px) rotate(-540deg);
+    }
+  }
+
+  @keyframes orbitGrapefruit {
+    from {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(270deg) translateX(175px) rotate(-270deg);
+    }
+
+    to {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(630deg) translateX(175px) rotate(-630deg);
+    }
+  }
+}
 
 /* MOBILE */
 
 @media (max-width: 700px) {
-
   .announcement {
     font-size: 8px;
   }
@@ -776,51 +865,110 @@ button {
   }
 
   .hero-stage {
-    height: 340px;
+    width: 100%;
+    height: 390px;
     margin-top: 12px;
+    position: relative;
   }
 
   .hero-product-wrap {
-  height: 330px;
-  width: 100%;
-}
+    width: 100%;
+    height: 390px;
+  }
 
-.hero-fruit {
-  width: 75px;
-}
+  .hero-product {
+    width: 100%;
+    height: 100%;
+  }
 
-.fruit-strawberry {
-  width: 82px;
- 
-}
+  .hero-fruit {
+    z-index: 3;
+  }
 
-.fruit-blueberry {
-  width: 68px;
-  
-}
+  .fruit-strawberry {
+    width: 76px;
+  }
 
-.fruit-orange {
-  width: 88px;
-  
-}
+  .fruit-blueberry {
+    width: 66px;
+  }
 
-.fruit-grapefruit {
-  width: 90px;
-  
-}
+  .fruit-orange {
+    width: 82px;
+  }
 
+  .fruit-grapefruit {
+    width: 86px;
+  }
+
+  .stage-note {
+    right: 2%;
+    bottom: -4px;
+    font-size: 7px;
+  }
 
   .hero:after {
     width: 80vw;
     height: 80vw;
     right: 0;
-    top: 42%;
+    top: auto;
+    bottom: 5%;
   }
 
   .hero-bottom {
     left: 6vw;
     right: 6vw;
     font-size: 7px;
+  }
+
+  /* Smaller orbit so fruit stays near the glass on phones */
+
+  @keyframes orbitStrawberry {
+    from {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(0deg) translateX(145px) rotate(0deg);
+    }
+
+    to {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(360deg) translateX(145px) rotate(-360deg);
+    }
+  }
+
+  @keyframes orbitBlueberry {
+    from {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(90deg) translateX(145px) rotate(-90deg);
+    }
+
+    to {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(450deg) translateX(145px) rotate(-450deg);
+    }
+  }
+
+  @keyframes orbitOrange {
+    from {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(180deg) translateX(145px) rotate(-180deg);
+    }
+
+    to {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(540deg) translateX(145px) rotate(-540deg);
+    }
+  }
+
+  @keyframes orbitGrapefruit {
+    from {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(270deg) translateX(145px) rotate(-270deg);
+    }
+
+    to {
+      opacity: 1;
+      transform: translate(-50%, -50%) rotate(630deg) translateX(145px) rotate(-630deg);
+    }
   }
 
   .croissant-story {
@@ -943,7 +1091,6 @@ button {
     width: 100%;
   }
 }
-
 
 /* ACCESSIBILITY */
 
