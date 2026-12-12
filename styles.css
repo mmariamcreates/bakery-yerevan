@@ -213,71 +213,28 @@ button {
 
 
 .hero-product-wrap {
-  width: min(100%, 570px);
-  height: 500px;
-  display: grid;
-  place-items: center;
-  position: relative;
-  z-index: 2;
-}
-
-.hero-product {
+  height: 330px;
   width: 100%;
-  height: 100%;
-  object-fit: contain;
-  filter: drop-shadow(0 28px 22px rgba(42, 25, 18, 0.16));
-  animation: heroFloat 5s ease-in-out infinite;
 }
-
-
-.stage-note {
-  position: absolute;
-  bottom: 0;
-  right: 4%;
-  font-size: 9px;
-  letter-spacing: 0.2em;
-  color: var(--muted);
-}
-
-
-/* REAL FLOATING FRUIT */
 
 .hero-fruit {
-  position: absolute;
-  z-index: 3;
-  left: 50%;
-  top: 50%;
-  height: auto;
-  object-fit: contain;
-  pointer-events: none;
-  opacity: 0;
-  transform-origin: center;
-  filter: drop-shadow(0 12px 12px rgba(42, 25, 18, 0.12));
+  width: 75px;
 }
 
-
 .fruit-strawberry {
-  width: 135px;
-  --start-angle: 0deg;
-  animation: orbitStrawberry 16s linear 0.4s infinite;
+  width: 82px;
 }
 
 .fruit-blueberry {
-  width: 115px;
-  --start-angle: 90deg;
-  animation: orbitBlueberry 16s linear 0.55s infinite;
+  width: 68px;
 }
 
 .fruit-orange {
-  width: 150px;
-  --start-angle: 180deg;
-  animation: orbitOrange 16s linear 0.7s infinite;
+  width: 88px;
 }
 
 .fruit-grapefruit {
-  width: 155px;
-  --start-angle: 270deg;
-  animation: orbitGrapefruit 16s linear 0.85s infinite;
+  width: 90px;
 }
 
 
@@ -714,24 +671,37 @@ button {
   }
   }
   
-@keyframes orbitStrawberry {
-  from { opacity: 1; transform: translate(-50%, -50%) rotate(0deg) translateX(185px) rotate(0deg); }
-  to   { opacity: 1; transform: translate(-50%, -50%) rotate(360deg) translateX(185px) rotate(-360deg); }
+@keyframes flyFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-220px) translateY(30px) rotate(-80deg) scale(0.3);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) translateY(0) rotate(0) scale(1);
+  }
 }
 
-@keyframes orbitBlueberry {
-  from { opacity: 1; transform: translate(-50%, -50%) rotate(90deg) translateX(185px) rotate(-90deg); }
-  to   { opacity: 1; transform: translate(-50%, -50%) rotate(450deg) translateX(185px) rotate(-450deg); }
+@keyframes flyFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(220px) translateY(30px) rotate(80deg) scale(0.3);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) translateY(0) rotate(0) scale(1);
+  }
 }
 
-@keyframes orbitOrange {
-  from { opacity: 1; transform: translate(-50%, -50%) rotate(180deg) translateX(185px) rotate(-180deg); }
-  to   { opacity: 1; transform: translate(-50%, -50%) rotate(540deg) translateX(185px) rotate(-540deg); }
-}
-
-@keyframes orbitGrapefruit {
-  from { opacity: 1; transform: translate(-50%, -50%) rotate(270deg) translateX(185px) rotate(-270deg); }
-  to   { opacity: 1; transform: translate(-50%, -50%) rotate(630deg) translateX(185px) rotate(-630deg); }
+@keyframes fruitFloat {
+  0%, 100% {
+    translate: 0 0;
+    rotate: 0deg;
+  }
+  50% {
+    translate: 8px -16px;
+    rotate: 9deg;
+  }
 }
 
 /* TABLET */
