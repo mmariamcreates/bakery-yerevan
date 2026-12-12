@@ -251,7 +251,7 @@ button {
   pointer-events: none;
   opacity: 0;
   filter: drop-shadow(0 12px 12px rgba(42, 25, 18, 0.12));
-  animation-duration: 1.4s, 6s;
+  animation-duration: 0.85s, 6s;
   animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1), ease-in-out;
   animation-fill-mode: forwards, both;
   animation-iteration-count: 1, infinite;
@@ -735,24 +735,24 @@ button {
 @keyframes flyFromLeft {
   from {
     opacity: 0;
-    transform: translateX(-220px) rotate(-35deg) scale(0.65);
+    transform: translateX(220px) translateY(30px) rotate(80deg) scale(0.3);
   }
 
   to {
     opacity: 1;
-    transform: translateX(0) rotate(0) scale(1);
+    transform: translateX(0) translateY(0) rotate(0) scale(1);
   }
 }
 
 @keyframes flyFromRight {
   from {
     opacity: 0;
-    transform: translateX(220px) rotate(35deg) scale(0.65);
+    transform: translateX(-220px) translateY(30px) rotate(-80deg) scale(0.3);
   }
 
   to {
     opacity: 1;
-    transform: translateX(0) rotate(0) scale(1);
+    transform: translateX(0) translateY(0) rotate(0) scale(1);
   }
 }
 
