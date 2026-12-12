@@ -245,57 +245,51 @@ button {
 .hero-fruit {
   position: absolute;
   z-index: 3;
-  width: 125px;
   height: auto;
   object-fit: contain;
   pointer-events: none;
   opacity: 0;
+
+  offset-path: ellipse(245px 205px at 50% 50%);
+  offset-rotate: 0deg;
+
   filter: drop-shadow(0 12px 12px rgba(42, 25, 18, 0.12));
-  animation-duration: 0.85s, 6s;
-  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1), ease-in-out;
+
+  animation-duration: 0.38s, 14s;
+  animation-timing-function:
+    cubic-bezier(0.12, 0.8, 0.18, 1),
+    linear;
   animation-fill-mode: forwards, both;
   animation-iteration-count: 1, infinite;
-  animation-delay: var(--enter-delay), 1.4s;
+  animation-delay: var(--enter-delay), 0.38s;
 }
-
-/* Strawberry enters from the left */
 
 .fruit-strawberry {
   width: 135px;
-  top: 9%;
-  left: 4%;
-  --enter-delay: 0.2s;
-  animation-name: flyFromLeft, fruitFloat;
+  --enter-delay: 0s;
+  --orbit-start: 0%;
+  animation-name: launchLeft, orbitAroundGlass;
 }
-
-/* Blueberry enters from the right */
 
 .fruit-blueberry {
   width: 115px;
-  top: 13%;
-  right: 3%;
-  --enter-delay: 0.45s;
-  animation-name: flyFromRight, fruitFloat;
+  --enter-delay: 0.15s;
+  --orbit-start: 25%;
+  animation-name: launchRight, orbitAroundGlass;
 }
-
-/* Orange slices enter from the left */
 
 .fruit-orange {
   width: 150px;
-  bottom: 12%;
-  left: 2%;
-  --enter-delay: 0.7s;
-  animation-name: flyFromLeft, fruitFloat;
+  --enter-delay: 0.3s;
+  --orbit-start: 50%;
+  animation-name: launchLeft, orbitAroundGlass;
 }
-
-/* Grapefruit slices enter from the right */
 
 .fruit-grapefruit {
   width: 155px;
-  bottom: 8%;
-  right: 1%;
-  --enter-delay: 0.9s;
-  animation-name: flyFromRight, fruitFloat;
+  --enter-delay: 0.45s;
+  --orbit-start: 75%;
+  animation-name: launchRight, orbitAroundGlass;
 }
 
 
@@ -732,39 +726,37 @@ button {
   }
   }
   
-@keyframes flyFromLeft {
+@keyframes launchLeft {
   from {
     opacity: 0;
-    transform: translateX(220px) translateY(30px) rotate(80deg) scale(0.3);
+    transform: translateX(0) scale(0.2) rotate(0);
   }
 
   to {
     opacity: 1;
-    transform: translateX(0) translateY(0) rotate(0) scale(1);
+    transform: translateX(-45px) scale(1) rotate(-20deg);
   }
 }
 
-@keyframes flyFromRight {
+@keyframes launchRight {
   from {
     opacity: 0;
-    transform: translateX(-220px) translateY(30px) rotate(-80deg) scale(0.3);
+    transform: translateX(0) scale(0.2) rotate(0);
   }
 
   to {
     opacity: 1;
-    transform: translateX(0) translateY(0) rotate(0) scale(1);
+    transform: translateX(45px) scale(1) rotate(20deg);
   }
 }
 
-@keyframes fruitFloat {
-  0%, 100% {
-    translate: 0 0;
-    rotate: 0deg;
+@keyframes orbitAroundGlass {
+  from {
+    offset-distance: var(--orbit-start);
   }
 
-  50% {
-    translate: 8px -16px;
-    rotate: 9deg;
+  to {
+    offset-distance: calc(var(--orbit-start) + 100%);
   }
 }
 
