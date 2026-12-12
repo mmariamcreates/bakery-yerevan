@@ -241,16 +241,15 @@ button {
 .hero-fruit {
   position: absolute;
   z-index: 3;
+  left: 50%;
+  top: 50%;
   height: auto;
   object-fit: contain;
   pointer-events: none;
   opacity: 0;
-
-  offset-path: ellipse(220px 220px at 50% 50%);
-  offset-anchor: center;
-  offset-rotate: 0deg;
-
+  transform-origin: center;
   filter: drop-shadow(0 12px 12px rgba(42, 25, 18, 0.12));
+}
 
   animation:
     fruitLaunch 0.4s cubic-bezier(0.12, 0.8, 0.18, 1) forwards,
@@ -259,30 +258,26 @@ button {
 
 .fruit-strawberry {
   width: 135px;
-  --orbit-start: 0%;
-  animation-delay: 0s, 0.4s;
-  offset-distance: 0%;
+  --start-angle: 0deg;
+  animation: orbitStrawberry 16s linear 0.4s infinite;
 }
 
 .fruit-blueberry {
   width: 115px;
-  --orbit-start: 25%;
-  animation-delay: 0.15s, 0.55s;
-  offset-distance: 25%;
+  --start-angle: 90deg;
+  animation: orbitBlueberry 16s linear 0.55s infinite;
 }
 
 .fruit-orange {
   width: 150px;
-  --orbit-start: 50%;
-  animation-delay: 0.3s, 0.7s;
-  offset-distance: 50%;
+  --start-angle: 180deg;
+  animation: orbitOrange 16s linear 0.7s infinite;
 }
 
 .fruit-grapefruit {
   width: 155px;
-  --orbit-start: 75%;
-  animation-delay: 0.45s, 0.85s;
-  offset-distance: 75%;
+  --start-angle: 270deg;
+  animation: orbitGrapefruit 16s linear 0.85s infinite;
 }
 
 
@@ -719,26 +714,24 @@ button {
   }
   }
   
-@keyframes fruitLaunch {
-  from {
-    opacity: 0;
-    transform: scale(0.2);
-  }
-
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
+@keyframes orbitStrawberry {
+  from { opacity: 1; transform: translate(-50%, -50%) rotate(0deg) translateX(245px) rotate(0deg); }
+  to   { opacity: 1; transform: translate(-50%, -50%) rotate(360deg) translateX(245px) rotate(-360deg); }
 }
 
-@keyframes orbitAroundGlass {
-  from {
-    offset-distance: var(--orbit-start);
-  }
+@keyframes orbitBlueberry {
+  from { opacity: 1; transform: translate(-50%, -50%) rotate(90deg) translateX(245px) rotate(-90deg); }
+  to   { opacity: 1; transform: translate(-50%, -50%) rotate(450deg) translateX(245px) rotate(-450deg); }
+}
 
-  to {
-    offset-distance: calc(var(--orbit-start) + 100%);
-  }
+@keyframes orbitOrange {
+  from { opacity: 1; transform: translate(-50%, -50%) rotate(180deg) translateX(245px) rotate(-180deg); }
+  to   { opacity: 1; transform: translate(-50%, -50%) rotate(540deg) translateX(245px) rotate(-540deg); }
+}
+
+@keyframes orbitGrapefruit {
+  from { opacity: 1; transform: translate(-50%, -50%) rotate(270deg) translateX(245px) rotate(-270deg); }
+  to   { opacity: 1; transform: translate(-50%, -50%) rotate(630deg) translateX(245px) rotate(-630deg); }
 }
 
 /* TABLET */
