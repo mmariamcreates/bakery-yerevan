@@ -271,12 +271,18 @@ button {
 }
 
 .fruit-blueberry {
+  position: absolute;
   width: 160px;
-  top: 13%;
-  right: 3%;
-  --enter-delay: 0.15s;
-  --orbit-start: 25%;
-  animation-name: launchRight, orbitAroundGlass;
+  height: auto;
+  top: 20px;
+  right: 20px;
+  left: auto;
+  bottom: auto;
+  opacity: 1;
+  transform: none;
+  offset-path: none;
+  animation: none;
+  z-index: 10;
 }
 
 .fruit-orange {
@@ -776,6 +782,7 @@ button {
 
   .hero-stage {
     height: 440px;
+    outline: 2px solid red;
   }
 
   .product-image {
