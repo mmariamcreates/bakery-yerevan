@@ -578,3 +578,60 @@ button {
     width: 42px;
   }
 }
+
+/* MADE TO SHARE — HERO DETAIL */
+
+.hero-share-badge {
+  position: absolute;
+  z-index: 7;
+  top: 43%;
+  right: -3%;
+  width: 145px;
+  height: 110px;
+  border: 2px solid #d9a9d2;
+  border-radius: 50%;
+  color: #f4efe6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(-9deg);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.hero-share-badge strong {
+  font-size: 19px;
+}
+
+@media (max-width: 900px) {
+  .hero-share-badge {
+    width: 110px;
+    height: 85px;
+    font-size: 11px;
+    right: -1%;
+  }
+
+  .hero-share-badge strong {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero-share-badge {
+    top: auto;
+    bottom: 5%;
+    right: 0;
+    width: 95px;
+    height: 72px;
+    font-size: 9px;
+  }
+
+  .hero-share-badge strong {
+    font-size: 12px;
+  }
+}
+
