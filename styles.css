@@ -3328,22 +3328,6 @@ section {
 
 
 
-/* HOMEPAGE MOBILE — KEEP HEADER CLEAR OF HERO TEXT */
-@media (max-width: 650px) {
-  body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .site-header {
-    top: 34px;
-    padding: 8px 6%;
-  }
-
-  body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .hero-dark {
-    padding-top: 165px;
-  }
-
-  body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .hero-copy {
-    margin-top: 0;
-  }
-}
-
 
 
 
