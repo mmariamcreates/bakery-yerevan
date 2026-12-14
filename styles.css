@@ -3327,6 +3327,24 @@ section {
 }
 
 
+/* MOBILE HOMEPAGE HEADER AND HERO SPACING FIX */
+@media (max-width: 650px) {
+  body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .site-header {
+    left: 0;
+    right: 0;
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .hero-dark {
+    padding-top: 95px;
+  }
+
+  body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .hero-copy {
+    margin-top: 0;
+  }
+}
+
 
 
 
