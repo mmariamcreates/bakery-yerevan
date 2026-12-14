@@ -3326,6 +3326,24 @@ section {
   }
 }
 
+/* FINAL HOMEPAGE MOBILE HEADER CLEARANCE */
+@media screen and (max-width: 650px) {
+  body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .hero-dark {
+    padding-top: 230px !important;
+  }
+
+  body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .hero-copy {
+    position: relative;
+    z-index: 5;
+    margin-top: 0 !important;
+  }
+
+  body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .site-header {
+    z-index: 100;
+  }
+}
+
+
 
 
 
