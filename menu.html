@@ -1,1 +1,561 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11110f">
+
+  <meta name="description" content="Explore the Bakery Cafe & More menu in Yerevan: oversized croissants, classic pastries, coffee, lemonades and desserts.">
+
+  <title>Our Menu | Bakery – Cafe & More</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+
+<body class="menu-page">
+
+  <!-- ANNOUNCEMENT -->
+  <div class="announcement">
+    A little more to enjoy · Yerevan · Since 2020
+  </div>
+
+
+  <!-- HEADER -->
+  <header class="site-header" id="top">
+
+    <a class="wordmark" href="index.html" aria-label="Bakery home">
+
+      <img
+        src="images/bakery-yerevanlogo.jpg"
+        alt="Bakery Cafe & More logo"
+        class="brand-logo"
+      >
+
+      <span class="wordmark-text">
+        <span class="wordmark-main">Bakery</span>
+        <span class="wordmark-sub">CAFE & MORE · SINCE 2020</span>
+      </span>
+
+    </a>
+
+
+    <button
+      class="menu-toggle"
+      aria-label="Open navigation"
+      aria-expanded="false"
+      aria-controls="main-navigation"
+      type="button"
+    >
+      ☰
+    </button>
+
+
+    <nav class="main-nav" id="main-navigation">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="about.html">Our story</a>
+      <a href="locations.html">Locations</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+
+    <a class="header-cta" href="locations.html">
+      Visit us <span>↗</span>
+    </a>
+
+  </header>
+
+
+  <main>
+
+    <!-- ==================================
+         01. MENU INTRODUCTION
+         ================================== -->
+
+    <section class="menu-page-hero">
+
+      <div class="menu-hero-copy">
+
+        <p class="eyebrow">
+          BAKERY · CAFE & MORE · YEREVAN
+        </p>
+
+        <h1>
+          A menu full<br>
+          of <em>good things.</em>
+        </h1>
+
+        <p>
+          From our oversized signature croissants
+          to coffee, refreshing drinks and desserts.
+          Find your next favourite.
+        </p>
+
+        <span class="menu-hero-note">
+          MADE TO BE ENJOYED · SINCE 2020
+        </span>
+
+      </div>
+
+      <div class="menu-hero-image">
+
+        <img
+          src="images/Big Pistachio Croissant.png"
+          alt="Bakery Big Pistachio Croissant"
+          fetchpriority="high"
+        >
+
+      </div>
+
+      <div class="menu-hero-bottom">
+        <span>THE BAKERY COLLECTION</span>
+        <span>EXPLORE BELOW ↓</span>
+      </div>
+
+    </section>
+
+
+    <!-- ==================================
+         02. MENU CATEGORIES AND PRODUCTS
+         ================================== -->
+
+    <section class="menu-catalog section-pad" id="menu-catalog">
+
+      <div class="menu-catalog-heading">
+
+        <p class="eyebrow">
+          SOMETHING FOR EVERY CRAVING
+        </p>
+
+        <h2>
+          Find your<br>
+          <em>favourite.</em>
+        </h2>
+
+        <p>
+          Explore our collection of pastries, drinks
+          and desserts, prepared for your little
+          moments of enjoyment.
+        </p>
+
+      </div>
+
+
+      <!-- CATEGORY FILTERS -->
+
+      <div class="menu-category-bar" aria-label="Filter menu by category">
+
+        <button
+          class="category-tab active"
+          type="button"
+          data-filter="all"
+          aria-selected="true"
+        >
+          All favourites
+        </button>
+
+        <button
+          class="category-tab"
+          type="button"
+          data-filter="big-croissants"
+          aria-selected="false"
+        >
+          Big Croissants
+        </button>
+
+        <button
+          class="category-tab"
+          type="button"
+          data-filter="classic-croissants"
+          aria-selected="false"
+        >
+          Classic Croissants
+        </button>
+
+        <button
+          class="category-tab"
+          type="button"
+          data-filter="croissant-rolls"
+          aria-selected="false"
+        >
+          Croissant Rolls
+        </button>
+
+        <button
+          class="category-tab"
+          type="button"
+          data-filter="coffee"
+          aria-selected="false"
+        >
+          Coffee
+        </button>
+
+        <button
+          class="category-tab"
+          type="button"
+          data-filter="drinks"
+          aria-selected="false"
+        >
+          Drinks
+        </button>
+
+        <button
+          class="category-tab"
+          type="button"
+          data-filter="desserts"
+          aria-selected="false"
+        >
+          Desserts
+        </button>
+
+      </div>
+
+
+      <!-- PRODUCT GRID -->
+
+      <div
+        class="product-grid"
+        id="product-grid"
+        aria-live="polite"
+      ></div>
+
+
+      <p class="menu-catalog-note">
+        Visit us in Yerevan and discover your next favourite.
+      </p>
+
+    </section>
+
+
+    <!-- ==================================
+         03. MENU CLOSING
+         ================================== -->
+
+    <section class="menu-closing">
+
+      <p class="eyebrow">A LITTLE MORE TO ENJOY</p>
+
+      <h2>
+        Your table<br>
+        is <em>waiting.</em>
+      </h2>
+
+      <a class="button button-outline" href="locations.html">
+        FIND YOUR BAKERY <span>↗</span>
+      </a>
+
+    </section>
+
+  </main>
+
+
+  <!-- ==================================
+       FOOTER
+       ================================== -->
+
+  <footer class="site-footer">
+
+    <div class="footer-main">
+
+      <a class="footer-brand" href="index.html">
+        Bakery
+      </a>
+
+      <span>CAFE & MORE · YEREVAN · SINCE 2020</span>
+
+    </div>
+
+
+    <nav class="footer-nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Our story</a>
+      <a href="locations.html">Locations</a>
+      <a href="contact.html">Contact</a>
+
+      <a
+        href="https://www.instagram.com/bakery_yerevan/"
+        target="_blank"
+        rel="noopener"
+      >
+        Instagram ↗
+      </a>
+    </nav>
+
+
+    <div class="footer-bottom">
+
+      <span>© 2026 Bakery – Cafe & More</span>
+
+      <a href="#top">Back to top ↑</a>
+
+    </div>
+
+  </footer>
+
+
+  <!-- ==================================
+       PRODUCT DATA
+       Real Bakery products and image files
+       ================================== -->
+
+  <script>
+
+    window.BAKERY_PRODUCTS = [
+
+      /* BIG CROISSANTS */
+
+      {
+        name: "Big Pistachio Croissant",
+        image: "Big Pistachio Croissant.png",
+        category: "big-croissants"
+      },
+      {
+        name: "Choco Royale",
+        image: "Choco Royale.png",
+        category: "big-croissants"
+      },
+      {
+        name: "Chocolate & Vanilla Dream",
+        image: "Chocolate & Vanilla Dream.png",
+        category: "big-croissants"
+      },
+      {
+        name: "Christmas Big Croissant",
+        image: "Christmas Big Croissant.png",
+        category: "big-croissants"
+      },
+      {
+        name: "Nutella Big Croissant",
+        image: "Nutella Big Croissant YB.png",
+        category: "big-croissants"
+      },
+      {
+        name: "Raffaello and Bueno Mixed Big Croissant",
+        image: "Raffaello and Bueno Mixed Big Croissant.png",
+        category: "big-croissants"
+      },
+      {
+        name: "Strawberry & Chocolate Big Croissant",
+        image: "Strawberry & Chocolate Big Croissant.png",
+        category: "big-croissants"
+      },
+
+
+      /* CLASSIC CROISSANTS */
+
+      {
+        name: "Regular-Size Nutella Croissant",
+        image: "Regular-Size Nutella Croissant.png",
+        category: "classic-croissants"
+      },
+      {
+        name: "Regular-Size Pistachio Croissant",
+        image: "Regular-size Pistachio Croissant.png",
+        category: "classic-croissants"
+      },
+      {
+        name: "Croissant with Raisins",
+        image: "Croissant with Raisins.png",
+        category: "classic-croissants"
+      },
+      {
+        name: "Valentine Croissant",
+        image: "Valentine Croissant.png",
+        category: "classic-croissants"
+      },
+
+
+      /* CROISSANT ROLLS */
+
+      {
+        name: "Croissant Rolls",
+        image: "Croissant Rolls.png",
+        category: "croissant-rolls"
+      },
+
+
+      /* COFFEE */
+
+      {
+        name: "Big Coffee",
+        image: "Big Coffee.png",
+        category: "coffee"
+      },
+      {
+        name: "Big Creamy Coffee",
+        image: "BIg Creamy Coffee.png",
+        category: "coffee"
+      },
+      {
+        name: "Big Cappuccino",
+        image: "Big Cappuccino.png",
+        category: "coffee"
+      },
+      {
+        name: "Cappuccino with Milk Foam",
+        image: "Cappuccino with Milk Foam.png",
+        category: "coffee"
+      },
+      {
+        name: "Classic Black Coffee",
+        image: "Classic Black Coffee.png",
+        category: "coffee"
+      },
+      {
+        name: "Classic Cappuccino with Latte",
+        image: "Classic Cappuccino with Latte.png",
+        category: "coffee"
+      },
+      {
+        name: "Iced Big Cappuccino",
+        image: "Iced Big Cappucino.png",
+        category: "coffee"
+      },
+
+
+      /* DRINKS */
+
+      {
+        name: "Berry Lemonade",
+        image: "Berry Lemonade.png",
+        category: "drinks"
+      },
+      {
+        name: "Big Lemonade",
+        image: "Big Lemonade.png",
+        category: "drinks"
+      },
+      {
+        name: "Big Aperol Spritz",
+        image: "Big Aperol Spritz.png",
+        category: "drinks"
+      },
+      {
+        name: "Extra Large Bubble Tea",
+        image: "Extra Large Bubble Tea.png",
+        category: "drinks"
+      },
+      {
+        name: "Giant Citrus Lemonade",
+        image: "Giant Citrus Lemonade.png",
+        category: "drinks"
+      },
+      {
+        name: "Hot Chocolate with Marshmallows",
+        image: "Hot Chocolate with Marshmallows.png",
+        category: "drinks"
+      },
+
+
+      /* DESSERTS */
+
+      {
+        name: "Almond Corpus Cake",
+        image: "Almond Corpus Cake.png",
+        category: "desserts"
+      },
+      {
+        name: "Apricot Corpus Cake",
+        image: "Apricot Corpus Cake.png",
+        category: "desserts"
+      },
+      {
+        name: "Banana Corpus Cake",
+        image: "Banana Corpus Cake.png",
+        category: "desserts"
+      },
+      {
+        name: "Cheese Corpus Cake",
+        image: "Cheese Corpus Cake.png",
+        category: "desserts"
+      },
+      {
+        name: "Coffee Corpus Cake",
+        image: "Coffee Corpus Cake.png",
+        category: "desserts"
+      },
+      {
+        name: "Mango Corpus Cake",
+        image: "Mango Corpus Cake.png",
+        category: "desserts"
+      },
+      {
+        name: "Marakuya Corpus Cake",
+        image: "Marakuya Corpus Cake.png",
+        category: "desserts"
+      },
+      {
+        name: "Pear Corpus Cake",
+        image: "Pear Corpus Cake.png",
+        category: "desserts"
+      },
+      {
+        name: "Pistachio Corpus Cake",
+        image: "Pistachio Corpus Cake.png",
+        category: "desserts"
+      },
+      {
+        name: "Pumpkin Corpus Cake",
+        image: "Pumpkin Corpus Cake.png",
+        category: "desserts"
+      },
+      {
+        name: "Raspberry Corpus Cake",
+        image: "Raspberry Corpus Cake.png",
+        category: "desserts"
+      },
+      {
+        name: "Christmas Bauble Cake – Green Edition",
+        image: "Christmas Bauble Cake – Green Edition.png",
+        category: "desserts"
+      },
+      {
+        name: "Christmas Bauble Cake – Red Edition",
+        image: "Christmas Bauble Cake – Red Edition.png",
+        category: "desserts"
+      },
+      {
+        name: "Red Velvet Love Mousse",
+        image: "Red Velvet Love Mousse.png",
+        category: "desserts"
+      },
+      {
+        name: "Valentine's Pink Raspberry Mousse",
+        image: "Valentine's Pink Raspberry Mousse.png",
+        category: "desserts"
+      },
+      {
+        name: "San Sebastian Cheesecake",
+        image: "San Sebastian Cheesecake.png",
+        category: "desserts"
+      },
+      {
+        name: "Strawberry Crepe",
+        image: "Strawberry Crepe.png",
+        category: "desserts"
+      },
+      {
+        name: "Honey Cake",
+        image: "Honey Cake.png",
+        category: "desserts"
+      }
+
+    ];
+
+  </script>
+
+</body>
+</html>
