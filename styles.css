@@ -3345,6 +3345,14 @@ section {
   }
 }
 
+/* HOMEPAGE MOBILE — MOVE HEADER INTO EMPTY SPACE */
+@media screen and (max-width: 650px) {
+  body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .site-header {
+    transform: translateY(-75px) !important;
+  }
+}
+
+
 
 
 
