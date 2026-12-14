@@ -17,7 +17,6 @@ const products = window.BAKERY_PRODUCTS || [];
 
 function renderProducts(filter = "all") {
 
-  // Do nothing if this page has no product catalog.
   if (!grid) return;
 
   grid.innerHTML = "";
@@ -47,12 +46,10 @@ function renderProducts(filter = "all") {
 
     img.src = `images/${product.image}`;
 
-    img.alt = product.name;
+    img.alt = product.name || "Bakery product";
 
     img.loading = "lazy";
 
-
-    // Remove products with incorrect image paths.
 
     img.onerror = () => {
 
@@ -75,12 +72,13 @@ function renderProducts(filter = "all") {
 
     const title = document.createElement("h3");
 
-    title.textContent = product.name;
+    title.textContent = product.name || "Bakery favourite";
 
 
     const category = document.createElement("span");
 
-    category.textContent = product.category.replaceAll("-", " ");
+    category.textContent = (product.category || "other")
+      .replaceAll("-", " ");
 
 
     meta.append(title, category);
@@ -91,8 +89,6 @@ function renderProducts(filter = "all") {
 
   });
 
-
-  // Refresh ScrollTrigger after products are rendered.
 
   if (window.ScrollTrigger) {
 
@@ -140,7 +136,7 @@ if (categoryButtons.length) {
       button.setAttribute("aria-selected", "true");
 
 
-      renderProducts(button.dataset.filter);
+      renderProducts(button.dataset.filter || "all");
 
     });
 
@@ -162,6 +158,16 @@ const nav = document.querySelector(".main-nav");
 
 if (toggle && nav) {
 
+  function closeNavigation() {
+
+    nav.classList.remove("open");
+
+    toggle.setAttribute("aria-expanded", "false");
+
+    toggle.setAttribute("aria-label", "Open navigation");
+
+  }
+
 
   // OPEN / CLOSE MENU
 
@@ -179,44 +185,29 @@ if (toggle && nav) {
   });
 
 
-
   // CLOSE AFTER CLICKING A LINK
 
   nav.querySelectorAll("a").forEach(link => {
 
-    link.addEventListener("click", () => {
-
-      nav.classList.remove("open");
-
-      toggle.setAttribute("aria-expanded", "false");
-
-      toggle.setAttribute("aria-label", "Open navigation");
-
-    });
+    link.addEventListener("click", closeNavigation);
 
   });
 
 
-
-  // CLOSE WITH ESCAPE KEY
+  // CLOSE WITH ESCAPE
 
   document.addEventListener("keydown", event => {
 
     if (event.key === "Escape") {
 
-      nav.classList.remove("open");
-
-      toggle.setAttribute("aria-expanded", "false");
-
-      toggle.setAttribute("aria-label", "Open navigation");
+      closeNavigation();
 
     }
 
   });
 
 
-
-  // CLOSE WHEN CLICKING OUTSIDE NAVIGATION
+  // CLOSE WHEN CLICKING OUTSIDE
 
   document.addEventListener("click", event => {
 
@@ -226,11 +217,7 @@ if (toggle && nav) {
       !toggle.contains(event.target)
     ) {
 
-      nav.classList.remove("open");
-
-      toggle.setAttribute("aria-expanded", "false");
-
-      toggle.setAttribute("aria-label", "Open navigation");
+      closeNavigation();
 
     }
 
@@ -245,7 +232,8 @@ if (toggle && nav) {
    Automatically identifies current page
    ========================================== */
 
-const currentPage = window.location.pathname.split("/").pop() || "index.html";
+const currentPage =
+  window.location.pathname.split("/").pop() || "index.html";
 
 
 document.querySelectorAll(".main-nav a").forEach(link => {
@@ -267,7 +255,56 @@ document.querySelectorAll(".main-nav a").forEach(link => {
 
 
 /* ==========================================
-   05. SCROLL ANIMATIONS
+   05. CROISSANT PAGE TRANSITION
+   Nutella Big Croissant
+   ========================================== */
+
+const croissantLaunch =
+  document.querySelector(".croissant-launch");
+
+const croissantTransition =
+  document.getElementById("croissant-transition");
+
+
+if (croissantLaunch && croissantTransition) {
+
+  croissantLaunch.addEventListener("click", event => {
+
+    // Respect reduced-motion preferences.
+
+    if (
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+
+      return;
+
+    }
+
+
+    event.preventDefault();
+
+    const destination = croissantLaunch.href;
+
+
+    croissantTransition.classList.add("active");
+
+
+    // Navigate after the transition animation.
+
+    window.setTimeout(() => {
+
+      window.location.href = destination;
+
+    }, 1350);
+
+  });
+
+}
+
+
+
+/* ==========================================
+   06. SCROLL ANIMATIONS
    GSAP + ScrollTrigger
    ========================================== */
 
@@ -330,9 +367,11 @@ window.addEventListener("load", () => {
      EXISTING ANIMATION PRESERVED
      ---------------------------------------- */
 
-  const fallingCroissant = document.querySelector(".falling-croissant");
+  const fallingCroissant =
+    document.querySelector(".falling-croissant");
 
-  const croissantStory = document.querySelector(".croissant-story");
+  const croissantStory =
+    document.querySelector(".croissant-story");
 
 
   if (fallingCroissant && croissantStory) {
@@ -390,7 +429,8 @@ window.addEventListener("load", () => {
      EXISTING ANIMATION PRESERVED
      ---------------------------------------- */
 
-  const landingShadow = document.querySelector(".landing-shadow");
+  const landingShadow =
+    document.querySelector(".landing-shadow");
 
 
   if (landingShadow && croissantStory) {
@@ -439,7 +479,8 @@ window.addEventListener("load", () => {
      SIGNATURE COLLECTION APPEARANCE
      ---------------------------------------- */
 
-  const signatureCards = document.querySelectorAll(".signature-card");
+  const signatureCards =
+    document.querySelectorAll(".signature-card");
 
 
   if (signatureCards.length) {
@@ -474,7 +515,8 @@ window.addEventListener("load", () => {
      GALLERY APPEARANCE
      ---------------------------------------- */
 
-  const galleryImages = document.querySelectorAll(".gallery-grid img");
+  const galleryImages =
+    document.querySelectorAll(".gallery-grid img");
 
 
   if (galleryImages.length) {
@@ -542,9 +584,31 @@ window.addEventListener("load", () => {
 
 
 
-  // Recalculate scroll positions after page assets load.
+  // Refresh after the page has loaded.
 
   ScrollTrigger.refresh();
 
+
+  // Refresh again when images finish loading.
+
+  document.querySelectorAll("img").forEach(img => {
+
+    if (!img.complete) {
+
+      img.addEventListener("load", () => {
+
+        ScrollTrigger.refresh();
+
+      }, { once: true });
+
+      img.addEventListener("error", () => {
+
+        ScrollTrigger.refresh();
+
+      }, { once: true });
+
+    }
+
+  });
 
 });
