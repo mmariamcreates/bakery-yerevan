@@ -632,3 +632,152 @@ button {
   }
 }
 
+/* =================================
+   HERO FRUIT — BALANCED COMPOSITION
+   ================================= */
+
+.hero-stage .hero-orbit {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.hero-stage .hero-fruit {
+  position: absolute;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Keep the glass in front of background fruit */
+.hero-stage .orbit-back {
+  z-index: 1;
+}
+
+.hero-stage .hero-product {
+  position: relative;
+  z-index: 3;
+}
+
+.hero-stage .orbit-front {
+  z-index: 4;
+}
+
+/* LARGE FRUIT */
+.hero-stage .fruit-orange-one {
+  width: 190px;
+  top: 4%;
+  left: 4%;
+}
+
+.hero-stage .fruit-grapefruit-two {
+  width: 210px;
+  right: -4%;
+  bottom: 2%;
+}
+
+.hero-stage .fruit-strawberry-one {
+  width: 145px;
+  top: 8%;
+  right: 8%;
+}
+
+/* MEDIUM FRUIT */
+.hero-stage .fruit-orange-two {
+  width: 115px;
+  bottom: 15%;
+  left: 2%;
+}
+
+.hero-stage .fruit-grapefruit-one {
+  width: 125px;
+  top: 43%;
+  left: 13%;
+}
+
+.hero-stage .fruit-strawberry-two {
+  width: 110px;
+  bottom: 18%;
+  right: 12%;
+}
+
+/* SMALL FRUIT */
+.hero-stage .fruit-orange-three {
+  width: 65px;
+  top: 36%;
+  right: 1%;
+}
+
+.hero-stage .fruit-blueberry-one {
+  width: 65px;
+  top: 22%;
+  left: 23%;
+}
+
+.hero-stage .fruit-blueberry-two {
+  width: 48px;
+  bottom: 10%;
+  left: 27%;
+}
+
+.hero-stage .fruit-strawberry-back {
+  width: 65px;
+  top: 65%;
+  left: 5%;
+  opacity: 0.65;
+  filter: blur(2px);
+}
+
+.hero-stage .fruit-blueberry-back {
+  width: 55px;
+  top: 8%;
+  left: 45%;
+  opacity: 0.55;
+  filter: blur(2px);
+}
+
+/* RESPONSIVE SIZES */
+@media (max-width: 900px) {
+  .hero-stage .fruit-orange-one,
+  .hero-stage .fruit-grapefruit-two {
+    width: 145px;
+  }
+
+  .hero-stage .fruit-strawberry-one {
+    width: 110px;
+  }
+
+  .hero-stage .fruit-orange-two,
+  .hero-stage .fruit-grapefruit-one,
+  .hero-stage .fruit-strawberry-two {
+    width: 90px;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero-stage .fruit-orange-one,
+  .hero-stage .fruit-grapefruit-two {
+    width: 100px;
+  }
+
+  .hero-stage .fruit-strawberry-one {
+    width: 85px;
+  }
+
+  .hero-stage .fruit-orange-two,
+  .hero-stage .fruit-grapefruit-one,
+  .hero-stage .fruit-strawberry-two {
+    width: 65px;
+  }
+
+  .hero-stage .fruit-orange-three,
+  .hero-stage .fruit-blueberry-one,
+  .hero-stage .fruit-blueberry-two,
+  .hero-stage .fruit-strawberry-back,
+  .hero-stage .fruit-blueberry-back {
+    width: 42px;
+  }
+}
+
+
