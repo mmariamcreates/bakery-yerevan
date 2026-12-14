@@ -665,8 +665,8 @@ button {
 
   /* Move the giant glass left without changing its animation */
   .hero-stage > img.hero-product {
-    left: -65px;
-  }
+  margin-left: -130px;
+}
 
   /* Slightly reduce the headline */
   .hero-copy h1 {
