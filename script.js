@@ -129,7 +129,7 @@ function activateCategory(filter) {
     const isActive = button.dataset.filter === selectedFilter;
 
     button.classList.toggle("active", isActive);
-    button.setAttribute("aria-selected", String(isActive));
+    button.setAttribute("aria-pressed", String(isActive));
   });
 
   renderProducts(selectedFilter);
