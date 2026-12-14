@@ -1,1 +1,389 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4efe6">
+
+  <meta name="description" content="Find Bakery Cafe & More in Yerevan. Visit our Cafe-Bakery at Tumanyan 18 or our Pastry Shop at Sebastia 78.">
+
+  <title>Our Locations | Bakery – Cafe & More</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+
+<body class="locations-page">
+
+  <!-- ANNOUNCEMENT -->
+  <div class="announcement">
+    A little more to enjoy · Yerevan · Since 2020
+  </div>
+
+
+  <!-- HEADER -->
+  <header class="site-header" id="top">
+
+    <a class="wordmark" href="index.html" aria-label="Bakery home">
+
+      <img
+        src="images/bakery-yerevanlogo.jpg"
+        alt="Bakery Cafe & More logo"
+        class="brand-logo"
+      >
+
+      <span class="wordmark-text">
+        <span class="wordmark-main">Bakery</span>
+        <span class="wordmark-sub">CAFE & MORE · SINCE 2020</span>
+      </span>
+
+    </a>
+
+
+    <button
+      class="menu-toggle"
+      aria-label="Open navigation"
+      aria-expanded="false"
+      aria-controls="main-navigation"
+      type="button"
+    >
+      ☰
+    </button>
+
+
+    <nav class="main-nav" id="main-navigation">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Our story</a>
+      <a href="locations.html" class="active">Locations</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+
+    <a class="header-cta" href="contact.html">
+      Get in touch <span>↗</span>
+    </a>
+
+  </header>
+
+
+  <main>
+
+    <!-- ==================================
+         01. LOCATIONS HERO
+         ================================== -->
+
+    <section class="locations-hero">
+
+      <div class="locations-hero-copy">
+
+        <p class="eyebrow">
+          TWO LOCATIONS · ONE BAKERY
+        </p>
+
+        <h1>
+          Find your<br>
+          <em>Bakery.</em>
+        </h1>
+
+        <p>
+          Two places in Yerevan, bringing together
+          your favourite pastries, coffee and
+          little moments of enjoyment.
+        </p>
+
+        <a class="button button-outline" href="#our-locations">
+          FIND US IN YEREVAN <span>↓</span>
+        </a>
+
+      </div>
+
+
+      <div class="locations-hero-image">
+
+        <img
+          src="images/Big Cappuccino.png"
+          alt="Bakery Big Cappuccino"
+          fetchpriority="high"
+        >
+
+      </div>
+
+
+      <div class="locations-hero-bottom">
+        <span>BAKERY · YEREVAN</span>
+        <span>COME SAY HELLO ↓</span>
+      </div>
+
+    </section>
+
+
+    <!-- ==================================
+         02. OUR LOCATIONS
+         ================================== -->
+
+    <section class="locations-list section-pad" id="our-locations">
+
+      <div class="locations-heading">
+
+        <p class="eyebrow">
+          WE LOOK FORWARD TO SEEING YOU
+        </p>
+
+        <h2>
+          Choose your<br>
+          <em>place.</em>
+        </h2>
+
+        <p>
+          Whether you're stopping by for coffee
+          or picking up something sweet, there's
+          a Bakery location waiting for you.
+        </p>
+
+      </div>
+
+
+      <div class="location-cards">
+
+
+        <!-- TUMANYAN 18 -->
+
+        <article class="location-card">
+
+          <div class="location-card-image">
+
+            <img
+              src="images/Big Cappuccino.png"
+              alt="Bakery Cafe-Bakery coffee"
+              loading="lazy"
+            >
+
+            <span class="location-number">01</span>
+
+          </div>
+
+
+          <div class="location-card-content">
+
+            <p class="eyebrow">CAFE-BAKERY</p>
+
+            <h3>Tumanyan 18</h3>
+
+            <p class="location-address">
+              Yerevan, Armenia
+            </p>
+
+
+            <div class="location-hours">
+
+              <span>OPENING HOURS</span>
+
+              <strong>Daily</strong>
+
+              <strong>08:00–01:00</strong>
+
+            </div>
+
+
+            <a
+              class="location-map-link"
+              href="https://www.google.com/maps/search/?api=1&query=Bakery+Cafe+Tumanyan+18+Yerevan+Armenia"
+              target="_blank"
+              rel="noopener"
+            >
+              GET DIRECTIONS <span>↗</span>
+            </a>
+
+          </div>
+
+        </article>
+
+
+
+        <!-- SEBASTIA 78 -->
+
+        <article class="location-card">
+
+          <div class="location-card-image">
+
+            <img
+              src="images/Big Pistachio Croissant.png"
+              alt="Bakery pastry selection"
+              loading="lazy"
+            >
+
+            <span class="location-number">02</span>
+
+          </div>
+
+
+          <div class="location-card-content">
+
+            <p class="eyebrow">PASTRY SHOP</p>
+
+            <h3>Sebastia 78</h3>
+
+            <p class="location-address">
+              Yerevan, Armenia
+            </p>
+
+
+            <div class="location-hours">
+
+              <span>OPENING HOURS</span>
+
+              <strong>Daily</strong>
+
+              <strong>10:00–22:00</strong>
+
+            </div>
+
+
+            <a
+              class="location-map-link"
+              href="https://www.google.com/maps/search/?api=1&query=Bakery+Pastry+Shop+Sebastia+78+Yerevan+Armenia"
+              target="_blank"
+              rel="noopener"
+            >
+              GET DIRECTIONS <span>↗</span>
+            </a>
+
+          </div>
+
+        </article>
+
+
+      </div>
+
+    </section>
+
+
+    <!-- ==================================
+         03. A LITTLE MORE TO ENJOY
+         ================================== -->
+
+    <section class="locations-message">
+
+      <p class="eyebrow">
+        YOUR NEXT FAVOURITE IS WAITING
+      </p>
+
+      <h2>
+        Make a little<br>
+        time for <em>Bakery.</em>
+      </h2>
+
+      <a class="button button-outline" href="menu.html">
+        EXPLORE OUR MENU <span>↗</span>
+      </a>
+
+    </section>
+
+
+    <!-- ==================================
+         04. INSTAGRAM
+         ================================== -->
+
+    <section class="locations-social section-pad">
+
+      <div>
+
+        <p class="eyebrow">
+          FOLLOW ALONG
+        </p>
+
+        <h2>
+          Stay close<br>
+          to <em>Bakery.</em>
+        </h2>
+
+        <p>
+          Discover our products and follow
+          what's happening at Bakery.
+        </p>
+
+        <a
+          class="button button-outline"
+          href="https://www.instagram.com/bakery_yerevan/"
+          target="_blank"
+          rel="noopener"
+        >
+          FOLLOW ON INSTAGRAM <span>↗</span>
+        </a>
+
+      </div>
+
+
+      <div class="locations-social-image">
+
+        <img
+          src="images/Strawberry Crepe.png"
+          alt="Bakery Strawberry Crepe"
+          loading="lazy"
+        >
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- ==================================
+       FOOTER
+       ================================== -->
+
+  <footer class="site-footer">
+
+    <div class="footer-main">
+
+      <a class="footer-brand" href="index.html">
+        Bakery
+      </a>
+
+      <span>CAFE & MORE · YEREVAN · SINCE 2020</span>
+
+    </div>
+
+
+    <nav class="footer-nav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">Our story</a>
+      <a href="locations.html">Locations</a>
+      <a href="contact.html">Contact</a>
+
+      <a
+        href="https://www.instagram.com/bakery_yerevan/"
+        target="_blank"
+        rel="noopener"
+      >
+        Instagram ↗
+      </a>
+    </nav>
+
+
+    <div class="footer-bottom">
+
+      <span>© 2026 Bakery – Cafe & More</span>
+
+      <a href="#top">Back to top ↑</a>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
