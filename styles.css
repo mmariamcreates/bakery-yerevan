@@ -369,3 +369,266 @@ button {
     scroll-behavior: auto !important;
   }
 }
+
+/* =================================
+   BAKERY HERO — FRUIT ARRANGEMENT
+   ================================= */
+
+/* Keep the existing glass animation untouched */
+.hero-product {
+  animation: product-float 5s ease-in-out infinite;
+}
+
+/* Fruit positioning */
+.hero-stage .hero-fruit {
+  position: absolute;
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* ORANGE SLICES */
+
+.hero-stage .fruit-orange-one {
+  width: 145px;
+  top: 9%;
+  left: 2%;
+  opacity: 0.9;
+  filter: blur(2px) drop-shadow(0 12px 18px rgba(0,0,0,0.3));
+  animation: fruit-drift-one 8s ease-in-out infinite;
+}
+
+.hero-stage .fruit-orange-two {
+  width: 85px;
+  top: 42%;
+  right: 0;
+  opacity: 0.95;
+  filter: drop-shadow(0 12px 18px rgba(0,0,0,0.3));
+  animation: fruit-drift-two 7s ease-in-out infinite;
+}
+
+.hero-stage .fruit-orange-three {
+  width: 105px;
+  bottom: 5%;
+  left: 12%;
+  opacity: 0.95;
+  filter: drop-shadow(0 12px 18px rgba(0,0,0,0.3));
+  animation: fruit-drift-three 9s ease-in-out infinite;
+}
+
+/* GRAPEFRUIT SLICES */
+
+.hero-stage .fruit-grapefruit-one {
+  width: 155px;
+  right: 0;
+  bottom: 10%;
+  opacity: 0.65;
+  filter: blur(3px) drop-shadow(0 12px 18px rgba(0,0,0,0.3));
+  animation: fruit-drift-two 10s ease-in-out infinite;
+}
+
+.hero-stage .fruit-grapefruit-two {
+  width: 90px;
+  top: 27%;
+  left: 0;
+  opacity: 0.95;
+  filter: drop-shadow(0 12px 18px rgba(0,0,0,0.3));
+  animation: fruit-drift-one 7s ease-in-out infinite reverse;
+}
+
+/* STRAWBERRIES */
+
+.hero-stage .fruit-strawberry-back {
+  width: 75px;
+  top: 8%;
+  right: 22%;
+  opacity: 0.55;
+  filter: blur(3px);
+  animation: fruit-drift-three 9s ease-in-out infinite;
+}
+
+.hero-stage .fruit-strawberry-one {
+  width: 115px;
+  top: 12%;
+  right: 2%;
+  opacity: 1;
+  animation: fruit-drift-two 6s ease-in-out infinite;
+}
+
+.hero-stage .fruit-strawberry-two {
+  width: 85px;
+  bottom: 13%;
+  right: 10%;
+  opacity: 0.95;
+  animation: fruit-drift-one 8s ease-in-out infinite reverse;
+}
+
+/* BLUEBERRIES */
+
+.hero-stage .fruit-blueberry-back {
+  width: 65px;
+  top: 33%;
+  right: 5%;
+  opacity: 0.45;
+  filter: blur(4px);
+  animation: fruit-drift-two 10s ease-in-out infinite;
+}
+
+.hero-stage .fruit-blueberry-one {
+  width: 75px;
+  bottom: 17%;
+  left: 4%;
+  opacity: 1;
+  animation: fruit-drift-three 7s ease-in-out infinite;
+}
+
+.hero-stage .fruit-blueberry-two {
+  width: 48px;
+  top: 18%;
+  left: 24%;
+  opacity: 0.9;
+  animation: fruit-drift-one 6s ease-in-out infinite reverse;
+}
+
+/* LOGO */
+
+.hero-logo {
+  position: absolute;
+  z-index: 7;
+  width: 135px;
+  max-height: 90px;
+  object-fit: contain;
+  top: 2%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* FLOATING MOTION */
+
+@keyframes fruit-drift-one {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-8deg);
+  }
+  50% {
+    transform: translate3d(8px, -20px, 0) rotate(8deg);
+  }
+}
+
+@keyframes fruit-drift-two {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(7deg);
+  }
+  50% {
+    transform: translate3d(-12px, 16px, 0) rotate(-7deg);
+  }
+}
+
+@keyframes fruit-drift-three {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-5deg);
+  }
+  50% {
+    transform: translate3d(10px, -15px, 0) rotate(10deg);
+  }
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .hero-stage .fruit-orange-one,
+  .hero-stage .fruit-grapefruit-one {
+    width: 115px;
+  }
+
+  .hero-stage .fruit-orange-two,
+  .hero-stage .fruit-grapefruit-two {
+    width: 75px;
+  }
+
+  .hero-stage .fruit-strawberry-one {
+    width: 90px;
+  }
+
+  .hero-logo {
+    width: 110px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .hero-logo {
+    top: 0;
+    left: auto;
+    right: 0;
+    transform: none;
+    width: 90px;
+    max-height: 65px;
+  }
+
+  .hero-stage .fruit-orange-one {
+    width: 90px;
+    top: 5%;
+    left: 0;
+  }
+
+  .hero-stage .fruit-orange-two {
+    width: 65px;
+    top: 35%;
+    right: 0;
+  }
+
+  .hero-stage .fruit-orange-three {
+    width: 75px;
+    bottom: 3%;
+    left: 5%;
+  }
+
+  .hero-stage .fruit-grapefruit-one {
+    width: 95px;
+    bottom: 5%;
+    right: -3%;
+  }
+
+  .hero-stage .fruit-grapefruit-two {
+    width: 65px;
+    top: 25%;
+    left: -2%;
+  }
+
+  .hero-stage .fruit-strawberry-back {
+    width: 55px;
+    top: 5%;
+    right: 20%;
+  }
+
+  .hero-stage .fruit-strawberry-one {
+    width: 75px;
+    top: 10%;
+    right: 0;
+  }
+
+  .hero-stage .fruit-strawberry-two {
+    width: 60px;
+    bottom: 12%;
+    right: 5%;
+  }
+
+  .hero-stage .fruit-blueberry-back {
+    width: 45px;
+  }
+
+  .hero-stage .fruit-blueberry-one {
+    width: 55px;
+    bottom: 15%;
+    left: 0;
+  }
+
+  .hero-stage .fruit-blueberry-two {
+    width: 38px;
+    top: 18%;
+    left: 20%;
+  }
+}
+
