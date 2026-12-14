@@ -285,12 +285,12 @@ button {
 
 @media (max-width: 650px) {
   .hero-dark {
-    min-height: 900px;
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    padding: 125px 6% 90px;
-  }
+  min-height: 900px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  padding: 125px 6% 90px;
+}
 
   .hero-copy {
     width: 100%;
@@ -1613,8 +1613,8 @@ section {
 @media (max-width: 650px) {
 
   .site-header {
-    top: 34px;
-    padding: 14px 6%;
+    top: 0;
+    padding: 8px 6%;
   }
 
   .brand-logo {
@@ -3327,30 +3327,6 @@ section {
 }
 
 
-/* HOMEPAGE MOBILE — TIGHTER HEADER SPACING */
-@media screen and (max-width: 650px) {
-  body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .site-header {
-    top: 0 !important;
-    z-index: 100;
-  }
-
-  body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .hero-dark {
-    padding-top: 155px !important;
-  }
-
-  body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .hero-copy {
-    position: relative;
-    z-index: 5;
-    margin-top: 0 !important;
-  }
-}
-
-/* HOMEPAGE MOBILE — MOVE HEADER INTO EMPTY SPACE */
-@media screen and (max-width: 650px) {
-  body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .site-header {
-    transform: translateY(-75px) !important;
-  }
-}
 
 
 
