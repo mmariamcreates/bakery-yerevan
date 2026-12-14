@@ -3327,23 +3327,23 @@ section {
 }
 
 
-/* MOBILE HOMEPAGE HEADER AND HERO SPACING FIX */
+
+/* HOMEPAGE MOBILE — KEEP HEADER CLEAR OF HERO TEXT */
 @media (max-width: 650px) {
   body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .site-header {
-    left: 0;
-    right: 0;
-    width: 100%;
-    justify-content: space-between;
+    top: 34px;
+    padding: 8px 6%;
   }
 
   body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .hero-dark {
-    padding-top: 95px;
+    padding-top: 165px;
   }
 
   body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .hero-copy {
     margin-top: 0;
   }
 }
+
 
 
 
