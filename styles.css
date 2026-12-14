@@ -1831,6 +1831,25 @@ section {
   }
 
 }
+/* NAVIGATION CLICKABILITY FIX */
+
+.site-header {
+  z-index: 100;
+  pointer-events: auto;
+}
+
+.main-nav {
+  position: relative;
+  z-index: 101;
+  pointer-events: auto;
+}
+
+.main-nav a {
+  position: relative;
+  z-index: 102;
+  pointer-events: auto;
+  cursor: pointer;
+}
 
 
 
