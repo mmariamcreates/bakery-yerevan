@@ -109,39 +109,69 @@ if (grid) {
 
 
 
+
 /* ==========================================
    02. PRODUCT CATEGORY FILTERS
+   Supports category links from other pages
    ========================================== */
 
 const categoryButtons = document.querySelectorAll(".category-tab");
 
+function activateCategory(filter) {
+  const matchingButton = Array.from(categoryButtons).find(
+    button => button.dataset.filter === filter
+  );
 
-if (categoryButtons.length) {
+  // If the URL contains an unknown category, show all products.
+  const selectedFilter = matchingButton ? filter : "all";
 
   categoryButtons.forEach(button => {
+    const isActive = button.dataset.filter === selectedFilter;
 
-    button.addEventListener("click", () => {
-
-      categoryButtons.forEach(btn => {
-
-        btn.classList.remove("active");
-
-        btn.setAttribute("aria-selected", "false");
-
-      });
-
-
-      button.classList.add("active");
-
-      button.setAttribute("aria-selected", "true");
-
-
-      renderProducts(button.dataset.filter || "all");
-
-    });
-
+    button.classList.toggle("active", isActive);
+    button.setAttribute("aria-selected", String(isActive));
   });
 
+  renderProducts(selectedFilter);
+}
+
+
+// Read a category from the URL hash when the menu page opens.
+if (grid) {
+  const requestedCategory = window.location.hash.slice(1);
+
+  const validCategories = [
+    "all",
+    "big-croissants",
+    "classic-croissants",
+    "croissant-rolls",
+    "coffee",
+    "drinks",
+    "desserts"
+  ];
+
+  if (validCategories.includes(requestedCategory)) {
+    activateCategory(requestedCategory);
+
+    if (requestedCategory !== "all") {
+      window.addEventListener("load", () => {
+        document.getElementById("menu-catalog")?.scrollIntoView({
+          behavior: "smooth",
+          block: "start"
+        });
+      }, { once: true });
+    }
+  }
+}
+
+
+// Handle clicks on the category buttons.
+if (categoryButtons.length) {
+  categoryButtons.forEach(button => {
+    button.addEventListener("click", () => {
+      activateCategory(button.dataset.filter || "all");
+    });
+  });
 }
 
 
