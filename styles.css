@@ -2158,6 +2158,529 @@ section {
 }
 
 
+/* ==========================================
+   ABOUT PAGE
+   ========================================== */
+
+.about-hero {
+  position: relative;
+  min-height: 680px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+  padding: 155px 8% 100px;
+  overflow: hidden;
+  background: var(--bakery-dark);
+  color: var(--bakery-cream);
+}
+
+.about-hero-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 550px;
+}
+
+.about-hero-copy h1 {
+  margin: 25px 0;
+  font-size: clamp(58px, 7.5vw, 100px);
+  line-height: 0.92;
+  letter-spacing: -0.08em;
+}
+
+.about-hero-copy h1 em {
+  color: #d9a9d2;
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+.about-hero-copy > p:not(.eyebrow) {
+  max-width: 390px;
+  color: #b8b4ac;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.about-hero-note {
+  display: block;
+  margin-top: 35px;
+  color: #a7a39b;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.17em;
+}
+
+.about-hero-image {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-hero-image img {
+  width: 100%;
+  max-width: 550px;
+  max-height: 480px;
+  object-fit: contain;
+  filter: drop-shadow(0 25px 35px rgba(0,0,0,.3));
+}
+
+.about-image-caption {
+  position: absolute;
+  right: 0;
+  bottom: 5%;
+  color: #c9c2b5;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .15em;
+}
+
+.about-hero-bottom {
+  position: absolute;
+  bottom: 25px;
+  left: 8%;
+  right: 8%;
+  display: flex;
+  justify-content: space-between;
+  color: #8d887f;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .15em;
+}
+
+
+/* OUR BEGINNING */
+
+.about-beginning {
+  background: var(--bakery-cream);
+}
+
+.about-section-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 55px;
+}
+
+.about-section-label > span {
+  color: #888177;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .15em;
+}
+
+.about-beginning-content {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 70px;
+  align-items: start;
+}
+
+.about-beginning-content h2 {
+  margin: 0;
+  font-size: clamp(48px, 6.5vw, 80px);
+  line-height: .98;
+  letter-spacing: -.075em;
+}
+
+.about-beginning-content h2 em {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+.about-beginning-text {
+  max-width: 450px;
+}
+
+.about-beginning-text p {
+  color: #69655e;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.about-beginning-text .text-link {
+  margin-top: 15px;
+}
+
+
+/* SIGNATURE CROISSANT */
+
+.about-signature {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: center;
+  background: #e9e1d4;
+}
+
+.about-signature-image {
+  min-width: 0;
+  padding: 65px 7%;
+}
+
+.about-signature-image img {
+  width: 100%;
+  max-height: 620px;
+  object-fit: contain;
+}
+
+.about-signature-copy {
+  padding: 75px 12% 75px 5%;
+}
+
+.about-signature-copy h2 {
+  margin: 25px 0;
+  font-size: clamp(48px, 6vw, 78px);
+  line-height: .96;
+  letter-spacing: -.075em;
+}
+
+.about-signature-copy h2 em {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+.about-signature-copy > p:not(.eyebrow) {
+  max-width: 380px;
+  margin-bottom: 30px;
+  color: #69655e;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+
+/* COLLECTION */
+
+.about-collection {
+  background: var(--bakery-cream);
+}
+
+.about-collection-heading {
+  max-width: 650px;
+  margin-bottom: 50px;
+}
+
+.about-collection-heading h2 {
+  margin: 20px 0;
+  font-size: clamp(48px, 6.5vw, 80px);
+  line-height: .95;
+  letter-spacing: -.075em;
+}
+
+.about-collection-heading h2 em {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+.about-collection-heading > p:last-child {
+  max-width: 430px;
+  color: #69655e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.about-collection-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.about-collection-card {
+  min-width: 0;
+}
+
+.about-collection-card img {
+  width: 100%;
+  aspect-ratio: .9 / 1;
+  object-fit: cover;
+  background: #e9e1d4;
+  transition: transform .5s ease;
+}
+
+.about-collection-card:hover img {
+  transform: translateY(-5px);
+}
+
+.about-collection-card > div {
+  display: grid;
+  grid-template-columns: 25px 1fr 20px;
+  align-items: center;
+  gap: 5px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--bakery-line);
+}
+
+.about-collection-card > div > span:first-child {
+  color: #888177;
+  font-size: 9px;
+}
+
+.about-collection-card h3 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.about-card-arrow {
+  font-size: 17px;
+  text-align: right;
+}
+
+.about-collection-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 30px;
+}
+
+
+/* ABOUT BRAND FILM */
+
+.about-film-section {
+  background: #e9e1d4;
+}
+
+.about-film-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.about-film-heading h2 {
+  margin: 20px 0 0;
+  font-size: clamp(55px, 7vw, 85px);
+  line-height: .95;
+  letter-spacing: -.075em;
+}
+
+.about-film-heading h2 em {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+.about-film-heading > p {
+  max-width: 350px;
+  color: #69655e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.about-film-container {
+  position: relative;
+  overflow: hidden;
+  background: #11110f;
+}
+
+.about-film-container .brand-film {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+
+/* ABOUT MANIFESTO */
+
+.about-manifesto {
+  padding: 115px 20px;
+  background: var(--bakery-green);
+  color: var(--bakery-cream);
+  text-align: center;
+}
+
+.about-manifesto h2 {
+  margin: 28px 0;
+  font-size: clamp(50px, 8vw, 100px);
+  line-height: .95;
+  letter-spacing: -.075em;
+}
+
+.about-manifesto h2 em {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+.about-manifesto > p:last-child {
+  color: rgba(244,239,230,.75);
+  font-size: 13px;
+}
+
+
+/* ABOUT VISIT */
+
+.about-visit {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+  background: var(--bakery-cream);
+}
+
+.about-visit h2 {
+  margin: 25px 0;
+  font-size: clamp(55px, 7vw, 85px);
+  line-height: .95;
+  letter-spacing: -.075em;
+}
+
+.about-visit h2 em {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+}
+
+.about-visit > div:first-child > p:not(.eyebrow) {
+  margin-bottom: 30px;
+  color: #69655e;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.about-visit-mark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.about-visit-mark img {
+  width: min(70%, 270px);
+  border-radius: 50%;
+}
+
+.about-visit-mark span {
+  color: #77736c;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .15em;
+  text-align: center;
+}
+
+
+/* ABOUT TABLET */
+
+@media (max-width: 900px) {
+
+  .about-hero {
+    min-height: 590px;
+    padding: 145px 6% 90px;
+  }
+
+  .about-beginning-content {
+    gap: 35px;
+  }
+
+  .about-signature-copy {
+    padding-right: 7%;
+  }
+
+  .about-collection-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+  }
+
+}
+
+
+/* ABOUT MOBILE */
+
+@media (max-width: 650px) {
+
+  .about-hero {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    min-height: 760px;
+    padding: 145px 6% 75px;
+  }
+
+  .about-hero-copy h1 {
+    font-size: clamp(55px, 14vw, 78px);
+  }
+
+  .about-hero-image img {
+    max-height: 300px;
+  }
+
+  .about-hero-bottom {
+    left: 6%;
+    right: 6%;
+    font-size: 7px;
+  }
+
+  .about-section-label {
+    margin-bottom: 30px;
+  }
+
+  .about-beginning-content {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .about-beginning-content h2 {
+    font-size: 55px;
+  }
+
+  .about-signature {
+    grid-template-columns: 1fr;
+  }
+
+  .about-signature-image {
+    padding: 45px 6% 10px;
+  }
+
+  .about-signature-copy {
+    padding: 35px 6% 65px;
+  }
+
+  .about-signature-copy h2 {
+    font-size: 55px;
+  }
+
+  .about-collection-grid {
+    gap: 20px 12px;
+  }
+
+  .about-collection-card h3 {
+    font-size: 12px;
+  }
+
+  .about-collection-card > div {
+    grid-template-columns: 18px 1fr 16px;
+  }
+
+  .about-film-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .about-film-container .brand-film {
+    aspect-ratio: 4 / 5;
+  }
+
+  .about-manifesto {
+    padding: 85px 15px;
+  }
+
+  .about-manifesto h2 {
+    font-size: 55px;
+  }
+
+  .about-visit {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .about-visit h2 {
+    font-size: 60px;
+  }
+
+  .about-visit-mark img {
+    width: 180px;
+  }
+
+}
+
+
+
 
 
 
