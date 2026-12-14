@@ -3228,6 +3228,104 @@ section {
   }
 }
 
+/* ==========================================
+   ABOUT PAGE — FINAL SUPPORTING FIXES
+   ========================================== */
+
+/* Shared section spacing */
+.section-pad {
+  padding: 105px 8%;
+}
+
+/* Text links */
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid currentColor;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  transition: gap .3s ease;
+}
+
+.text-link:hover {
+  gap: 26px;
+}
+
+/* Shared buttons */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  padding: 16px 23px;
+  border-radius: 100px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  transition: background .3s ease, color .3s ease;
+}
+
+.button-outline {
+  border: 1px solid var(--bakery-dark);
+  color: var(--bakery-dark);
+}
+
+.button-outline:hover {
+  background: var(--bakery-dark);
+  color: var(--bakery-cream);
+}
+
+/* Video caption */
+.about-film-container {
+  position: relative;
+}
+
+.film-caption {
+  position: absolute;
+  left: 25px;
+  right: 25px;
+  bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .15em;
+  pointer-events: none;
+  text-shadow: 0 1px 8px rgba(0,0,0,.6);
+}
+
+/* Keep the About page video responsive */
+.about-film-container .brand-film {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* About page responsive spacing */
+@media (max-width: 900px) {
+  .section-pad {
+    padding: 85px 6%;
+  }
+}
+
+@media (max-width: 650px) {
+  .section-pad {
+    padding: 70px 6%;
+  }
+
+  .film-caption {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    font-size: 7px;
+  }
+}
+
 
 
 
