@@ -156,8 +156,8 @@ button {
 .hero-product {
   position: relative;
   z-index: 3;
-  width: min(62%, 390px);
-  max-height: 540px;
+  width: min(72%, 450px);
+  max-height: 600px;
   object-fit: contain;
   filter: drop-shadow(0 35px 45px rgba(0,0,0,0.45));
   animation: product-float 5s ease-in-out infinite;
