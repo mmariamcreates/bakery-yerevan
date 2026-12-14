@@ -3335,7 +3335,7 @@ section {
   }
 
   body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .hero-dark {
-    padding-top: 230px !important;
+    padding-top: 155px !important;
   }
 
   body:not(.menu-page):not(.about-page):not(.locations-page):not(.contact-page) .hero-copy {
