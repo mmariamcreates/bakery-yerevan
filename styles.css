@@ -609,22 +609,24 @@ button {
 
 /* GIANT BERRY LEMONADE — FINAL SIZE */
 
+
+/* GIANT BERRY LEMONADE — DESKTOP */
+
 @media (min-width: 901px) {
   .hero-stage > img.hero-product {
-    width: 115%;
-    max-width: 620px;
-    max-height: none;
+    width: 740px !important;
+    max-width: none !important;
+    max-height: none !important;
     flex-shrink: 0;
   }
 }
 
-/* Preserve mobile sizing */
+/* TABLET AND MOBILE */
 @media (max-width: 900px) {
   .hero-stage > img.hero-product {
     width: 58%;
     max-width: 450px;
     max-height: 380px;
-    flex-shrink: 1;
   }
 }
 
