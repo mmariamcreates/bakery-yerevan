@@ -607,6 +607,28 @@ button {
   font-size: 19px;
 }
 
+/* GIANT BERRY LEMONADE — FINAL SIZE */
+
+@media (min-width: 901px) {
+  .hero-stage > img.hero-product {
+    width: 115%;
+    max-width: 620px;
+    max-height: none;
+    flex-shrink: 0;
+  }
+}
+
+/* Preserve mobile sizing */
+@media (max-width: 900px) {
+  .hero-stage > img.hero-product {
+    width: 58%;
+    max-width: 450px;
+    max-height: 380px;
+    flex-shrink: 1;
+  }
+}
+
+
 @media (max-width: 900px) {
   .hero-share-badge {
     width: 110px;
