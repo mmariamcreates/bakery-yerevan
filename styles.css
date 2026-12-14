@@ -659,3 +659,19 @@ button {
   }
 }
 
+/* FINAL HERO BALANCE — KEEP GLASS SIZE AND MOTION */
+
+@media (min-width: 901px) {
+
+  /* Move the giant glass left without changing its animation */
+  .hero-stage > img.hero-product {
+    left: -65px;
+  }
+
+  /* Slightly reduce the headline */
+  .hero-copy h1 {
+    font-size: clamp(58px, 7.5vw, 115px);
+  }
+}
+
+
