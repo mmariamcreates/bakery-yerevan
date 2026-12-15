@@ -3348,7 +3348,16 @@ section {
     margin-top: 55px;
   }
 }
+/* MOBILE — reduce unnecessary space above the header */
+@media (max-width: 650px) {
+  .hero-dark {
+    padding-top: 65px !important;
+  }
 
+  .hero-copy {
+    margin-top: 0 !important;
+  }
+}
 
 
 
