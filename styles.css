@@ -3342,7 +3342,12 @@ section {
     z-index: 100 !important;
   }
 
-
+/* MOBILE — separate header from hero text */
+@media (max-width: 650px) {
+  .hero-copy {
+    margin-top: 55px;
+  }
+}
 
 
 
