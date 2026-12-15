@@ -3342,6 +3342,7 @@ MOBILE HEADER POSITION — FINAL FIX
     padding: 8px 6% !important;
     z-index: 100 !important;
   }
+  } /* CLOSE MOBILE HEADER MEDIA QUERY */
 
 /* MOBILE — separate header from hero text */
 @media (max-width: 650px) {
