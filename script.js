@@ -642,3 +642,118 @@ window.addEventListener("load", () => {
   });
 
 });
+
+/* ==========================================
+   BIG CROISSANT SHOWCASE
+   ========================================== */
+
+(() => {
+  const croissants = [
+    {
+      name: "Big Pistachio",
+      image: "Big Pistachio.png",
+      description: "A generous pistachio-filled favourite."
+    },
+    {
+      name: "Choco Royale",
+      image: "Choco Royale Croissant.png",
+      description: "A rich chocolate indulgence."
+    },
+    {
+      name: "Chocolate & Vanilla",
+      image: "Chocolate & Vanilla.png",
+      description: "Two delicious flavours in one."
+    },
+    {
+      name: "Christmas Croissant",
+      image: "Christmas Croissant.png",
+      description: "A festive oversized favourite."
+    },
+    {
+      name: "Big Nutella",
+      image: "Big Nutella.png",
+      description: "Generously filled with chocolate hazelnut spread."
+    },
+    {
+      name: "Raffaello & Bueno Mix",
+      image: "Raffaello and Bueno Mix.png",
+      description: "A delicious combination of two favourites."
+    },
+    {
+      name: "Strawberry & Chocolate",
+      image: "Strawberry & Chocolate.png",
+      description: "Strawberry sweetness meets rich chocolate."
+    }
+  ];
+
+  const image = document.getElementById("big-croissant-image");
+  const name = document.getElementById("big-croissant-name");
+  const description = document.getElementById("big-croissant-description");
+  const counter = document.getElementById("croissant-counter");
+  const wrap = document.getElementById("croissant-3d");
+  const dots = document.querySelectorAll(".croissant-dot");
+  const previous = document.querySelector(".croissant-prev");
+  const next = document.querySelector(".croissant-next");
+
+  if (!image || !wrap || !previous || !next) return;
+
+  let current = 0;
+
+  function showCroissant(index) {
+    current = (index + croissants.length) % croissants.length;
+
+    const item = croissants[current];
+
+    image.style.opacity = "0";
+    image.style.transform = "scale(.94)";
+
+    setTimeout(() => {
+      image.src = "images/" + item.image;
+      image.alt = item.name + " Croissant";
+      name.textContent = item.name;
+      description.textContent = item.description;
+      counter.textContent =
+        String(current + 1).padStart(2, "0") +
+        " / " +
+        String(croissants.length).padStart(2, "0");
+
+      image.onload = () => {
+        image.style.opacity = "1";
+        image.style.transform = "scale(1)";
+      };
+
+      dots.forEach((dot, i) => {
+        dot.classList.toggle("active", i === current);
+      });
+    }, 180);
+  }
+
+  previous.addEventListener("click", () => showCroissant(current - 1));
+  next.addEventListener("click", () => showCroissant(current + 1));
+
+  dots.forEach((dot, i) => {
+    dot.addEventListener("click", () => showCroissant(i));
+  });
+
+  /* Mouse-driven 3D tilt */
+  wrap.addEventListener("mousemove", event => {
+    if (window.matchMedia("(max-width: 650px)").matches) return;
+
+    const rect = wrap.getBoundingClientRect();
+    const x = (event.clientX - rect.left) / rect.width;
+    const y = (event.clientY - rect.top) / rect.height;
+
+    const rotateY = (x - .5) * 18;
+    const rotateX = (.5 - y) * 12;
+
+    wrap.style.transform =
+      `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+  });
+
+  wrap.addEventListener("mouseleave", () => {
+    wrap.style.transform = "rotateX(0deg) rotateY(0deg)";
+  });
+
+  /* Touch-friendly selection is provided by the arrows and dots. */
+})();
+
