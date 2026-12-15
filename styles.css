@@ -3360,6 +3360,17 @@ MOBILE HEADER POSITION — FINAL FIX
   }
 }
 
+/* FINAL MOBILE HEADER / TITLE SPACING FIX */
+@media (max-width: 650px) {
+  .hero-dark {
+    padding-top: 165px !important;
+  }
+
+  .hero-copy {
+    margin-top: 0 !important;
+  }
+}
+
 
 
 
