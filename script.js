@@ -643,3 +643,140 @@ window.addEventListener("load", () => {
 
 });
 
+
+/* ==========================================
+   07. BIG CROISSANT CIRCULAR SHOWCASE
+   ========================================== */
+
+(() => {
+
+  const featuredImage = document.getElementById("orbit-featured-image");
+  const featuredName = document.getElementById("orbit-featured-name");
+  const orbitItems = document.querySelectorAll(".orbit-item");
+  const featured = document.getElementById("orbit-featured");
+
+  // Only run on the page containing this showcase.
+  if (!featuredImage || !featuredName || !featured || !orbitItems.length) {
+    return;
+  }
+
+  const croissants = [
+    {
+      name: "Big Pistachio",
+      image: "Big Pistachio.png"
+    },
+    {
+      name: "Choco Royale",
+      image: "Choco Royale Croissant.png"
+    },
+    {
+      name: "Chocolate & Vanilla",
+      image: "Chocolate & Vanilla.png"
+    },
+    {
+      name: "Christmas Croissant",
+      image: "Christmas Croissant.png"
+    },
+    {
+      name: "Big Nutella",
+      image: "Big Nutella.png"
+    },
+    {
+      name: "Raffaello & Bueno Mix",
+      image: "Raffaello and Bueno Mix.png"
+    },
+    {
+      name: "Strawberry & Chocolate",
+      image: "Strawberry & Chocolate.png"
+    }
+  ];
+
+  let featuredIndex = 0;
+  let changing = false;
+
+  orbitItems.forEach(button => {
+
+    button.addEventListener("click", () => {
+
+      if (changing) return;
+
+      const selectedIndex = Number(button.dataset.croissant);
+
+      if (
+        !Number.isInteger(selectedIndex) ||
+        !croissants[selectedIndex] ||
+        selectedIndex === featuredIndex
+      ) {
+        return;
+      }
+
+      changing = true;
+
+      const oldIndex = featuredIndex;
+      const oldProduct = croissants[oldIndex];
+      const newProduct = croissants[selectedIndex];
+
+      const orbitImage = button.querySelector("img");
+      const orbitLabel = button.querySelector("span");
+
+      featuredImage.style.opacity = "0";
+      featuredImage.style.transform = "scale(.85)";
+
+      setTimeout(() => {
+
+        // Move the selected croissant to the centre.
+        featuredImage.src = "images/" + newProduct.image;
+        featuredImage.alt = newProduct.name + " Croissant";
+        featuredName.textContent = newProduct.name;
+
+        // Move the previous centre croissant to the selected position.
+        orbitImage.src = "images/" + oldProduct.image;
+        orbitImage.alt = oldProduct.name + " Croissant";
+        orbitLabel.textContent = oldProduct.name;
+
+        button.dataset.croissant = oldIndex;
+        featuredIndex = selectedIndex;
+
+        featuredImage.onload = () => {
+          featuredImage.style.opacity = "1";
+          featuredImage.style.transform = "scale(1)";
+          changing = false;
+        };
+
+        featuredImage.onerror = () => {
+          featuredImage.style.opacity = "1";
+          changing = false;
+          console.warn("Could not load croissant:", newProduct.image);
+        };
+
+      }, 250);
+
+    });
+
+  });
+
+
+  // Gentle 3D movement on desktop.
+  featured.addEventListener("pointermove", event => {
+
+    if (event.pointerType !== "mouse") return;
+
+    const rect = featured.getBoundingClientRect();
+
+    const x = (event.clientX - rect.left) / rect.width - .5;
+    const y = (event.clientY - rect.top) / rect.height - .5;
+
+    featuredImage.style.transform =
+      `scale(1.04) rotateX(${-y * 10}deg) rotateY(${x * 10}deg)`;
+
+  });
+
+  featured.addEventListener("pointerleave", () => {
+
+    featuredImage.style.transform = "scale(1) rotateX(0deg) rotateY(0deg)";
+
+  });
+
+})();
+
+
