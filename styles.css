@@ -3344,21 +3344,6 @@ section {
 
 }
 
-/* MOBILE HERO — REMOVE EXCESS EMPTY SPACE */
-
-@media (max-width: 650px) {
-  .hero-dark {
-    min-height: auto;
-    padding-bottom: 45px;
-  }
-
-  .hero-stage {
-    min-height: 300px;
-    margin-top: 0;
-  }
-}
-
-
 
 
 
