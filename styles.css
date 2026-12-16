@@ -3362,6 +3362,25 @@ MOBILE HEADER POSITION — FINAL FIX
 }
 
 
+/* HEADER LOGO — PREVENT DUPLICATE WORDMARK */
+.site-header .wordmark {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.site-header .brand-logo {
+  display: block;
+  width: 150px;
+  height: 58px;
+  object-fit: contain;
+  border-radius: 0;
+}
+
+.site-header .wordmark-text {
+  display: none;
+}
+
 
 
 
