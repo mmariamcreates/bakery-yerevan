@@ -3484,6 +3484,121 @@ MOBILE HEADER POSITION — FINAL FIX
   }
 }
 
+/* ==========================================
+   CHRISTMAS HERO — READABILITY REFINEMENT
+   ========================================== */
+
+/* HEADER LOGO POSITION */
+
+.site-header {
+  padding-left: 2%;
+  padding-right: 4%;
+}
+
+.site-header .wordmark {
+  margin-left: 0;
+}
+
+.site-header .brand-logo {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+}
+
+
+/* NAVIGATION VISIBILITY */
+
+.site-header .main-nav a {
+  color: #fff8ed;
+  font-size: 13px;
+  font-weight: 600;
+  text-shadow: 0 1px 8px rgba(0,0,0,.65);
+  transition: color .25s ease;
+}
+
+.site-header .main-nav a:hover,
+.site-header .main-nav a.active {
+  color: #e8bd72;
+}
+
+
+/* HERO TEXT */
+
+.hero-christmas .hero-copy {
+  width: 42%;
+  padding-left: 5%;
+}
+
+.hero-christmas .hero-eyebrow {
+  color: #fff4dc;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-shadow: 0 2px 8px rgba(0,0,0,.8);
+}
+
+.hero-christmas .hero-copy h1 {
+  font-size: clamp(38px, 3.5vw, 55px);
+  line-height: 1.02;
+  letter-spacing: -.045em;
+  color: #fff8ed;
+  text-shadow: 0 3px 15px rgba(0,0,0,.4);
+}
+
+.hero-christmas .hero-copy h1 span {
+  color: #f04445;
+}
+
+.hero-christmas .hero-copy h1 em {
+  color: #e3a8d4;
+}
+
+.hero-christmas .hero-intro {
+  color: #fff8ed;
+  font-size: 14px;
+  line-height: 1.7;
+  font-weight: 500;
+  text-shadow: 0 2px 9px rgba(0,0,0,.9);
+  max-width: 340px;
+  margin-top: 22px;
+}
+
+
+/* HERO BUTTON */
+
+.hero-christmas .hero-copy .button {
+  color: #fff8ed;
+  border: 1px solid #fff8ed;
+  background: rgba(17,17,15,.35);
+  font-weight: 700;
+  margin-top: 24px;
+  text-shadow: none;
+}
+
+.hero-christmas .hero-copy .button:hover {
+  background: #fff8ed;
+  color: #11110f;
+}
+
+
+/* MOBILE NAVIGATION */
+
+@media (max-width: 900px) {
+  .site-header {
+    padding-left: 3%;
+    padding-right: 3%;
+  }
+}
+
+@media (max-width: 650px) {
+  .hero-christmas .hero-copy h1 {
+    font-size: clamp(38px, 9vw, 52px);
+  }
+
+  .hero-christmas .hero-intro {
+    font-size: 13px;
+  }
+}
+
 
 
 
