@@ -3382,6 +3382,79 @@ MOBILE HEADER POSITION — FINAL FIX
 }
 
 
+/* ==========================================
+   CHRISTMAS HERO — FULL IMAGE COMPOSITION
+   ========================================== */
+
+.hero-christmas {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: 760px;
+  overflow: hidden;
+  background: #11110f;
+}
+
+.hero-christmas .hero-artwork {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-christmas .hero-artwork-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-christmas .hero-copy {
+  position: relative;
+  z-index: 2;
+  width: 48%;
+  padding: 70px 0 70px 6%;
+}
+
+.hero-christmas .hero-copy h1 {
+  font-size: clamp(48px, 6.2vw, 94px);
+}
+
+.hero-christmas .hero-intro {
+  max-width: 430px;
+}
+
+.hero-christmas .hero-bottom {
+  z-index: 3;
+}
+
+@media (max-width: 650px) {
+  .hero-christmas {
+    min-height: 760px;
+    align-items: flex-start;
+  }
+
+  .hero-christmas .hero-artwork-image {
+    object-position: 60% center;
+  }
+
+  .hero-christmas .hero-copy {
+    width: 100%;
+    padding: 110px 6% 80px;
+  }
+
+  .hero-christmas .hero-copy h1 {
+    font-size: clamp(48px, 12vw, 76px);
+  }
+
+  .hero-christmas .hero-intro {
+    max-width: 310px;
+  }
+}
+
 
 
 
