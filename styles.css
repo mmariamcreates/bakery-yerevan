@@ -3583,42 +3583,45 @@ MOBILE HEADER POSITION — FINAL FIX
 }
 
 
-/* CHRISTMAS HERO — LEFT-ALIGNED TEXT */
+
+/* CHRISTMAS HERO — FINAL TEXT POSITION */
 
 @media (min-width: 651px) {
 
   .hero-christmas .hero-copy {
-    width: 39%;
-    max-width: 540px;
-    padding-left: 3.5%;
+    width: 36%;
+    max-width: 500px;
+    margin-left: 0;
+    padding-left: 2%;
     padding-right: 0;
+    transform: translateX(-35px);
   }
 
   .hero-christmas .hero-copy h1 {
-    font-size: clamp(40px, 3.6vw, 56px);
+    font-size: clamp(38px, 3.4vw, 52px);
   }
 
   .hero-christmas .hero-intro {
-    max-width: 315px;
+    max-width: 300px;
   }
 
   .hero-christmas .hero-artwork::after {
     background: linear-gradient(
       90deg,
-      rgba(12,19,13,.82) 0%,
-      rgba(12,19,13,.58) 25%,
-      rgba(12,19,13,.18) 43%,
-      transparent 62%
+      rgba(12,19,13,.92) 0%,
+      rgba(12,19,13,.70) 23%,
+      rgba(12,19,13,.25) 40%,
+      transparent 58%
     );
   }
-
 }
 
 @media (max-width: 650px) {
 
   .hero-christmas .hero-copy {
-    padding-left: 6%;
-    padding-right: 6%;
+    width: 100%;
+    padding-left: 20px;
+    padding-right: 20px;
   }
 
   .hero-christmas .hero-copy h1 {
@@ -3626,11 +3629,9 @@ MOBILE HEADER POSITION — FINAL FIX
   }
 
   .hero-christmas .hero-intro {
-    max-width: 270px;
+    max-width: 260px;
   }
-
 }
-
 
 
 
