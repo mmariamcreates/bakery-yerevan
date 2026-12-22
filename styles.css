@@ -3382,8 +3382,9 @@ MOBILE HEADER POSITION — FINAL FIX
 }
 
 
+
 /* ==========================================
-   CHRISTMAS HERO — FULL IMAGE COMPOSITION
+   CHRISTMAS HERO — FULL-SIZE ARTWORK
    ========================================== */
 
 .hero-christmas {
@@ -3391,15 +3392,15 @@ MOBILE HEADER POSITION — FINAL FIX
   isolation: isolate;
   display: flex;
   align-items: center;
-  min-height: 760px;
+  min-height: min(850px, 90vh);
   overflow: hidden;
   background: #11110f;
 }
 
 .hero-christmas .hero-artwork {
   position: absolute;
-  z-index: -1;
   inset: 0;
+  z-index: -1;
   width: 100%;
   height: 100%;
 }
@@ -3408,23 +3409,38 @@ MOBILE HEADER POSITION — FINAL FIX
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
 }
 
 .hero-christmas .hero-copy {
   position: relative;
   z-index: 2;
-  width: 48%;
-  padding: 70px 0 70px 6%;
+  width: 39%;
+  padding: 55px 0 65px 5%;
+}
+
+.hero-christmas .hero-eyebrow {
+  font-size: 10px;
+  margin-bottom: 20px;
 }
 
 .hero-christmas .hero-copy h1 {
-  font-size: clamp(48px, 6.2vw, 94px);
+  font-size: clamp(38px, 4.3vw, 66px);
+  line-height: 0.94;
+  letter-spacing: -0.055em;
 }
 
 .hero-christmas .hero-intro {
-  max-width: 430px;
+  max-width: 320px;
+  font-size: 13px;
+  line-height: 1.7;
+  margin-top: 20px;
+}
+
+.hero-christmas .hero-copy .button {
+  font-size: 10px;
+  margin-top: 18px;
 }
 
 .hero-christmas .hero-bottom {
@@ -3438,23 +3454,28 @@ MOBILE HEADER POSITION — FINAL FIX
   }
 
   .hero-christmas .hero-artwork-image {
-    object-position: 60% center;
+    object-fit: contain;
+    object-position: center bottom;
   }
 
   .hero-christmas .hero-copy {
     width: 100%;
-    padding: 110px 6% 80px;
+    padding: 105px 6% 0;
   }
 
   .hero-christmas .hero-copy h1 {
-    font-size: clamp(48px, 12vw, 76px);
+    font-size: clamp(38px, 10vw, 58px);
   }
 
   .hero-christmas .hero-intro {
-    max-width: 310px;
+    max-width: 270px;
+    font-size: 12px;
+  }
+
+  .hero-christmas .hero-bottom {
+    font-size: 7px;
   }
 }
-
 
 
 
