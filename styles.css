@@ -3695,19 +3695,16 @@ body:has(.hero-christmas) .site-header .wordmark {
 
 }
 
-/* MOBILE HERO — TEXT VISIBILITY TEST */
+/* FINAL MOBILE CHRISTMAS HERO SPACING FIX */
 
 @media (max-width: 650px) {
-  .hero-christmas .hero-copy {
-    display: block !important;
-    opacity: 1 !important;
-    visibility: visible !important;
-    height: auto !important;
-    min-height: 0 !important;
+
+  .hero-christmas {
+    padding-top: 0 !important;
   }
 
-  .hero-christmas .hero-copy > * {
-    opacity: 1 !important;
-    visibility: visible !important;
+  .hero-christmas .hero-copy {
+    padding-top: 12px !important;
   }
+
 }
