@@ -3382,8 +3382,9 @@ MOBILE HEADER POSITION — FINAL FIX
 }
 
 
+
 /* ==========================================
-   CHRISTMAS HERO — DESKTOP & MOBILE FINAL
+   CHRISTMAS HERO — CLEAN DESKTOP & MOBILE
    ========================================== */
 
 .hero-christmas {
@@ -3396,28 +3397,28 @@ MOBILE HEADER POSITION — FINAL FIX
   background: #11110f;
 }
 
-/* Full-bleed artwork */
+/* ==========================================
+   DESKTOP ARTWORK
+   ========================================== */
 
 .hero-christmas .hero-artwork {
-  position: absolute !important;
-  inset: 0 !important;
-  z-index: 0 !important;
-  width: 100% !important;
-  height: 100% !important;
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
   overflow: hidden;
 }
 
 .hero-christmas .hero-artwork-image {
-  position: absolute !important;
-  inset: 0;
   display: block;
-  width: 100% !important;
-  height: 100% !important;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
   object-position: center;
 }
 
-/* Dark gradient behind the text */
+/* Gradient to protect text readability */
 
 .hero-christmas .hero-artwork::after {
   content: "";
@@ -3425,22 +3426,25 @@ MOBILE HEADER POSITION — FINAL FIX
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(12, 19, 13, .94) 0%,
-    rgba(12, 19, 13, .82) 32%,
-    rgba(12, 19, 13, .48) 48%,
-    rgba(12, 19, 13, .08) 75%,
-    transparent 100%
+    rgba(12, 19, 13, .92) 0%,
+    rgba(12, 19, 13, .70) 23%,
+    rgba(12, 19, 13, .25) 40%,
+    transparent 65%
   );
 }
 
-/* Text composition */
+/* ==========================================
+   TEXT — DESKTOP
+   ========================================== */
 
 .hero-christmas .hero-copy {
   position: relative;
   z-index: 2;
-  width: 48%;
-  max-width: 650px;
-  padding: 65px 0 90px 6%;
+  width: 36%;
+  max-width: 500px;
+  margin: 0;
+  padding: 65px 0 90px 2%;
+  transform: translateX(-20px);
 }
 
 .hero-christmas .hero-eyebrow {
@@ -3454,7 +3458,7 @@ MOBILE HEADER POSITION — FINAL FIX
 
 .hero-christmas .hero-copy h1 {
   color: #fff8ed;
-  font-size: clamp(42px, 4.1vw, 64px);
+  font-size: clamp(38px, 3.4vw, 52px);
   line-height: .98;
   letter-spacing: -.045em;
   text-shadow: 0 3px 12px rgba(0,0,0,.35);
@@ -3470,7 +3474,7 @@ MOBILE HEADER POSITION — FINAL FIX
 
 .hero-christmas .hero-intro {
   color: #fff8ed;
-  max-width: 350px;
+  max-width: 300px;
   font-size: 14px;
   line-height: 1.75;
   font-weight: 500;
@@ -3492,14 +3496,9 @@ MOBILE HEADER POSITION — FINAL FIX
   color: #11110f;
 }
 
-.hero-christmas .hero-bottom {
-  position: absolute;
-  z-index: 3;
-  color: #fff8ed;
-  text-shadow: 0 2px 6px #000;
-}
-
-/* Header above the artwork */
+/* ==========================================
+   HEADER — DESKTOP
+   ========================================== */
 
 .site-header {
   z-index: 20;
@@ -3517,123 +3516,7 @@ MOBILE HEADER POSITION — FINAL FIX
   color: #f2c77e;
 }
 
-/* MOBILE */
-
-@media (max-width: 650px) {
-
-  .hero-christmas {
-    min-height: 780px;
-    align-items: flex-start;
-  }
-
-  .hero-christmas .hero-artwork {
-    position: absolute !important;
-    inset: 0 !important;
-    height: 100% !important;
-  }
-
-  .hero-christmas .hero-artwork-image {
-    object-position: 58% center;
-  }
-
-  .hero-christmas .hero-artwork::after {
-    background: linear-gradient(
-      180deg,
-      rgba(12,19,13,.96) 0%,
-      rgba(12,19,13,.88) 37%,
-      rgba(12,19,13,.48) 65%,
-      rgba(12,19,13,.12) 100%
-    );
-  }
-
-  .hero-christmas .hero-copy {
-    width: 100%;
-    max-width: none;
-    padding: 115px 7% 120px;
-  }
-
-  .hero-christmas .hero-eyebrow {
-    font-size: 9px;
-    margin-bottom: 18px;
-  }
-
-  .hero-christmas .hero-copy h1 {
-    font-size: clamp(39px, 10vw, 52px);
-    line-height: 1;
-  }
-
-  .hero-christmas .hero-intro {
-    max-width: 300px;
-    font-size: 13px;
-    line-height: 1.65;
-    margin-top: 20px;
-  }
-
-  .hero-christmas .hero-copy .button {
-    margin-top: 20px;
-    font-size: 10px;
-  }
-
-  .hero-christmas .hero-bottom {
-    left: 7%;
-    right: 7%;
-    bottom: 18px;
-    font-size: 7px;
-  }
-}
-
-
-
-/* CHRISTMAS HERO — FINAL TEXT POSITION */
-
-@media (min-width: 651px) {
-
-  .hero-christmas .hero-copy {
-    width: 36%;
-    max-width: 500px;
-    margin-left: 0;
-    padding-left: 2%;
-    padding-right: 0;
-    transform: translateX(-35px);
-  }
-
-  .hero-christmas .hero-copy h1 {
-    font-size: clamp(38px, 3.4vw, 52px);
-  }
-
-  .hero-christmas .hero-intro {
-    max-width: 300px;
-  }
-
-  .hero-christmas .hero-artwork::after {
-    background: linear-gradient(
-      90deg,
-      rgba(12,19,13,.92) 0%,
-      rgba(12,19,13,.70) 23%,
-      rgba(12,19,13,.25) 40%,
-      transparent 58%
-    );
-  }
-}
-
-@media (max-width: 650px) {
-
-  .hero-christmas .hero-copy {
-    width: 100%;
-    padding-left: 20px;
-    padding-right: 20px;
-  }
-
-  .hero-christmas .hero-copy h1 {
-    font-size: clamp(36px, 9vw, 48px);
-  }
-
-  .hero-christmas .hero-intro {
-    max-width: 260px;
-  }
-}
-
-/* HOMEPAGE — HIDE HEADER LOGO IN CHRISTMAS HERO */
+/* Hide the small square logo on this homepage hero */
 
 body:has(.hero-christmas) .site-header .brand-logo {
   display: none;
@@ -3646,119 +3529,169 @@ body:has(.hero-christmas) .site-header .wordmark {
   padding: 0;
 }
 
+/* ==========================================
+   HERO BOTTOM MESSAGE
+   ========================================== */
+
+.hero-christmas .hero-bottom {
+  position: absolute;
+  z-index: 3;
+  color: #fff8ed;
+  text-shadow: 0 2px 6px #000;
+}
 
 /* ==========================================
-   MOBILE CHRISTMAS HERO — FULL ARTWORK
+   MOBILE — TEXT ABOVE FULL ARTWORK
    ========================================== */
 
 @media (max-width: 650px) {
 
-  /* Stack the text and artwork vertically */
   .hero-christmas {
     display: flex;
     flex-direction: column;
     align-items: stretch;
-    min-height: auto;
+    min-height: 0;
     height: auto;
-    overflow: hidden;
     padding: 0;
+    overflow: hidden;
   }
 
   /* Text panel */
+
   .hero-christmas .hero-copy {
     order: 1;
     position: relative;
     width: 100%;
     max-width: none;
-    padding: 65px 24px 38px;
     margin: 0;
+    padding: 100px 24px 30px;
     transform: none;
     background: #11110f;
   }
 
   .hero-christmas .hero-eyebrow {
-    margin-bottom: 18px;
+    font-size: 9px;
+    margin-bottom: 16px;
   }
 
   .hero-christmas .hero-copy h1 {
-    font-size: clamp(37px, 10vw, 48px);
+    font-size: clamp(36px, 9vw, 46px);
     line-height: .98;
   }
 
   .hero-christmas .hero-intro {
     max-width: 310px;
-    margin-top: 18px;
+    margin-top: 17px;
     font-size: 13px;
+    line-height: 1.65;
   }
 
   .hero-christmas .hero-copy .button {
-    margin-top: 22px;
+    margin-top: 20px;
+    font-size: 10px;
   }
 
-  /* Complete artwork — no cropping */
+  /* Full image — preserve its original proportions */
+
   .hero-christmas .hero-artwork {
     order: 2;
-    position: relative !important;
-    inset: auto !important;
-    z-index: 1 !important;
+    position: relative;
+    inset: auto;
+    z-index: 1;
     width: 100%;
-    height: auto !important;
-    aspect-ratio: auto;
+    height: auto;
     overflow: visible;
   }
 
   .hero-christmas .hero-artwork-image {
-    position: relative !important;
+    position: relative;
     display: block;
-    width: 100% !important;
-    height: auto !important;
-    object-fit: contain !important;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
     object-position: center;
   }
 
-  /* Remove the dark overlay from the artwork */
+  /* No overlay on the mobile artwork */
+
   .hero-christmas .hero-artwork::after {
     display: none;
   }
 
-  /* Scroll message below the artwork */
+  /* Bottom message below the image */
+
   .hero-christmas .hero-bottom {
-    position: relative;
     order: 3;
+    position: relative;
     left: auto;
     right: auto;
     bottom: auto;
     width: 100%;
-    padding: 16px 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 15px 20px;
     background: #11110f;
+    color: #fff8ed;
     font-size: 7px;
   }
 
+  /* Mobile navigation */
+
+  .site-header {
+    position: absolute;
+    top: 34px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    margin: 0;
+    padding: 8px 6%;
+    z-index: 100;
+  }
+
+  .site-header .menu-toggle {
+    display: block;
+    position: relative;
+    z-index: 101;
+    color: #fff8ed;
+  }
+
+  .site-header .main-nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 15px 6% 25px;
+    background: #11110f;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition:
+      opacity .25s,
+      visibility .25s,
+      transform .25s;
+  }
+
+  .site-header .main-nav.open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .site-header .main-nav a {
+    padding: 15px 0;
+    color: #f4efe6;
+    font-size: 12px;
+    border-bottom: 1px solid rgba(255,255,255,.12);
+  }
+
+  .site-header .main-nav a.active::after {
+    display: none;
+  }
+
 }
-
-
-/* MOBILE — REMOVE EMPTY SPACE ABOVE HERO */
-
-@media (max-width: 650px) {
-
-  .hero-christmas {
-    padding-top: 0 !important;
-    min-height: 0 !important;
-  }
-
-  .hero-christmas .hero-copy {
-    padding-top: 32px !important;
-    padding-bottom: 32px !important;
-  }
-
-  .hero-christmas .hero-artwork {
-    margin-top: 0 !important;
-  }
-
-  .hero-christmas .hero-artwork-image {
-    margin-top: 0 !important;
-  }
-
-}
-
 
