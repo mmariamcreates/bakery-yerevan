@@ -3383,8 +3383,9 @@ MOBILE HEADER POSITION — FINAL FIX
 
 
 
+
 /* ==========================================
-   CHRISTMAS HERO — FULL-SIZE ARTWORK
+   CHRISTMAS HERO — FULL ARTWORK
    ========================================== */
 
 .hero-christmas {
@@ -3392,7 +3393,7 @@ MOBILE HEADER POSITION — FINAL FIX
   isolation: isolate;
   display: flex;
   align-items: center;
-  min-height: min(850px, 90vh);
+  min-height: 760px;
   overflow: hidden;
   background: #11110f;
 }
@@ -3400,7 +3401,7 @@ MOBILE HEADER POSITION — FINAL FIX
 .hero-christmas .hero-artwork {
   position: absolute;
   inset: 0;
-  z-index: -1;
+  z-index: 0;
   width: 100%;
   height: 100%;
 }
@@ -3409,38 +3410,45 @@ MOBILE HEADER POSITION — FINAL FIX
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
+}
+
+.hero-christmas .hero-artwork::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(17,17,15,.85) 0%,
+    rgba(17,17,15,.55) 32%,
+    rgba(17,17,15,.12) 60%,
+    transparent 100%
+  );
 }
 
 .hero-christmas .hero-copy {
   position: relative;
   z-index: 2;
-  width: 39%;
-  padding: 55px 0 65px 5%;
-}
-
-.hero-christmas .hero-eyebrow {
-  font-size: 10px;
-  margin-bottom: 20px;
+  width: 43%;
+  padding: 55px 0 80px 6%;
 }
 
 .hero-christmas .hero-copy h1 {
-  font-size: clamp(38px, 4.3vw, 66px);
-  line-height: 0.94;
-  letter-spacing: -0.055em;
+  font-size: clamp(36px, 3.5vw, 54px);
+  line-height: .98;
+  letter-spacing: -.045em;
+}
+
+.hero-christmas .hero-eyebrow {
+  font-size: 9px;
+  margin-bottom: 18px;
 }
 
 .hero-christmas .hero-intro {
-  max-width: 320px;
-  font-size: 13px;
+  max-width: 300px;
+  font-size: 12px;
   line-height: 1.7;
-  margin-top: 20px;
-}
-
-.hero-christmas .hero-copy .button {
-  font-size: 10px;
-  margin-top: 18px;
 }
 
 .hero-christmas .hero-bottom {
@@ -3454,26 +3462,25 @@ MOBILE HEADER POSITION — FINAL FIX
   }
 
   .hero-christmas .hero-artwork-image {
-    object-fit: contain;
-    object-position: center bottom;
+    object-position: 58% center;
+  }
+
+  .hero-christmas .hero-artwork::after {
+    background: linear-gradient(
+      180deg,
+      rgba(17,17,15,.88) 0%,
+      rgba(17,17,15,.5) 42%,
+      rgba(17,17,15,.05) 100%
+    );
   }
 
   .hero-christmas .hero-copy {
     width: 100%;
-    padding: 105px 6% 0;
+    padding: 100px 6% 0;
   }
 
   .hero-christmas .hero-copy h1 {
-    font-size: clamp(38px, 10vw, 58px);
-  }
-
-  .hero-christmas .hero-intro {
-    max-width: 270px;
-    font-size: 12px;
-  }
-
-  .hero-christmas .hero-bottom {
-    font-size: 7px;
+    font-size: clamp(36px, 9vw, 52px);
   }
 }
 
