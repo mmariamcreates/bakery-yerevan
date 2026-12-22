@@ -3647,5 +3647,94 @@ body:has(.hero-christmas) .site-header .wordmark {
 }
 
 
+/* ==========================================
+   MOBILE CHRISTMAS HERO — FULL ARTWORK
+   ========================================== */
+
+@media (max-width: 650px) {
+
+  /* Stack the text and artwork vertically */
+  .hero-christmas {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: auto;
+    height: auto;
+    overflow: hidden;
+    padding: 0;
+  }
+
+  /* Text panel */
+  .hero-christmas .hero-copy {
+    order: 1;
+    position: relative;
+    width: 100%;
+    max-width: none;
+    padding: 65px 24px 38px;
+    margin: 0;
+    transform: none;
+    background: #11110f;
+  }
+
+  .hero-christmas .hero-eyebrow {
+    margin-bottom: 18px;
+  }
+
+  .hero-christmas .hero-copy h1 {
+    font-size: clamp(37px, 10vw, 48px);
+    line-height: .98;
+  }
+
+  .hero-christmas .hero-intro {
+    max-width: 310px;
+    margin-top: 18px;
+    font-size: 13px;
+  }
+
+  .hero-christmas .hero-copy .button {
+    margin-top: 22px;
+  }
+
+  /* Complete artwork — no cropping */
+  .hero-christmas .hero-artwork {
+    order: 2;
+    position: relative !important;
+    inset: auto !important;
+    z-index: 1 !important;
+    width: 100%;
+    height: auto !important;
+    aspect-ratio: auto;
+    overflow: visible;
+  }
+
+  .hero-christmas .hero-artwork-image {
+    position: relative !important;
+    display: block;
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    object-position: center;
+  }
+
+  /* Remove the dark overlay from the artwork */
+  .hero-christmas .hero-artwork::after {
+    display: none;
+  }
+
+  /* Scroll message below the artwork */
+  .hero-christmas .hero-bottom {
+    position: relative;
+    order: 3;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    padding: 16px 20px;
+    background: #11110f;
+    font-size: 7px;
+  }
+
+}
+
 
 
