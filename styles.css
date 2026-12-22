@@ -3633,5 +3633,19 @@ MOBILE HEADER POSITION — FINAL FIX
   }
 }
 
+/* HOMEPAGE — HIDE HEADER LOGO IN CHRISTMAS HERO */
+
+body:has(.hero-christmas) .site-header .brand-logo {
+  display: none;
+}
+
+body:has(.hero-christmas) .site-header .wordmark {
+  width: 0;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+
 
 
