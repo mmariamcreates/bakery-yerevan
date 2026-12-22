@@ -3583,6 +3583,54 @@ MOBILE HEADER POSITION — FINAL FIX
 }
 
 
+/* CHRISTMAS HERO — LEFT-ALIGNED TEXT */
+
+@media (min-width: 651px) {
+
+  .hero-christmas .hero-copy {
+    width: 39%;
+    max-width: 540px;
+    padding-left: 3.5%;
+    padding-right: 0;
+  }
+
+  .hero-christmas .hero-copy h1 {
+    font-size: clamp(40px, 3.6vw, 56px);
+  }
+
+  .hero-christmas .hero-intro {
+    max-width: 315px;
+  }
+
+  .hero-christmas .hero-artwork::after {
+    background: linear-gradient(
+      90deg,
+      rgba(12,19,13,.82) 0%,
+      rgba(12,19,13,.58) 25%,
+      rgba(12,19,13,.18) 43%,
+      transparent 62%
+    );
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  .hero-christmas .hero-copy {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+
+  .hero-christmas .hero-copy h1 {
+    font-size: clamp(36px, 9vw, 48px);
+  }
+
+  .hero-christmas .hero-intro {
+    max-width: 270px;
+  }
+
+}
+
 
 
 
