@@ -3737,4 +3737,28 @@ body:has(.hero-christmas) .site-header .wordmark {
 }
 
 
+/* MOBILE — REMOVE EMPTY SPACE ABOVE HERO */
+
+@media (max-width: 650px) {
+
+  .hero-christmas {
+    padding-top: 0 !important;
+    min-height: 0 !important;
+  }
+
+  .hero-christmas .hero-copy {
+    padding-top: 32px !important;
+    padding-bottom: 32px !important;
+  }
+
+  .hero-christmas .hero-artwork {
+    margin-top: 0 !important;
+  }
+
+  .hero-christmas .hero-artwork-image {
+    margin-top: 0 !important;
+  }
+
+}
+
 
