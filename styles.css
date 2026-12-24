@@ -4570,7 +4570,7 @@ body:has(.hero-christmas) .site-header .wordmark {
 }
 
 /* ==========================================
-   NATURAL BIG CROISSANT FALL
+   CINEMATIC BIG CROISSANT FALL
    ========================================== */
 
 .falling-big-croissant {
@@ -4578,7 +4578,7 @@ body:has(.hero-christmas) .site-header .wordmark {
   z-index: 9999;
   top: 0;
   left: 50%;
-  width: clamp(300px, 48vw, 620px);
+  width: clamp(260px, 36vw, 480px);
   height: auto;
   max-height: none;
   object-fit: contain;
@@ -4586,48 +4586,59 @@ body:has(.hero-christmas) .site-header .wordmark {
   opacity: 0;
   will-change: transform, opacity;
 
-  animation: naturalCroissantFall 3.8s cubic-bezier(.45, 0, .75, .45) forwards;
+  animation: naturalCroissantFall 5.2s linear forwards;
 }
 
 @keyframes naturalCroissantFall {
+  /* Completely above the screen */
   0% {
     opacity: 0;
-    transform: translate(-50%, -120vh) rotate(-18deg);
+    transform: translate(-50%, -130vh) rotate(-22deg) scale(.88);
   }
 
+  /* Enters gently */
   12% {
     opacity: 1;
+    transform: translate(-48%, -85vh) rotate(-14deg) scale(.94);
   }
 
-  55% {
-    transform: translate(-44%, 35vh) rotate(12deg);
+  /* Builds falling momentum */
+  38% {
     opacity: 1;
+    transform: translate(-42%, 15vh) rotate(9deg) scale(1);
   }
 
-  72% {
-    transform: translate(-52%, 72vh) rotate(-5deg);
+  /* Approaches the landing */
+  58% {
+    transform: translate(-52%, 62vh) rotate(-6deg) scale(1);
+  }
+
+  /* Soft bounce upwards */
+  68% {
+    transform: translate(-50%, 54vh) rotate(3deg) scale(.99);
+  }
+
+  /* Settles */
+  76% {
+    transform: translate(-50%, 62vh) rotate(0deg) scale(1);
+  }
+
+  /* Brief cinematic pause */
+  87% {
     opacity: 1;
+    transform: translate(-50%, 62vh) rotate(0deg) scale(1);
   }
 
-  82% {
-    transform: translate(-50%, 66vh) rotate(2deg);
-    opacity: 1;
-  }
-
-  90% {
-    transform: translate(-50%, 72vh) rotate(5deg);
-    opacity: 1;
-  }
-
+  /* Exits below the screen */
   100% {
-    transform: translate(-45%, 120vh) rotate(16deg);
     opacity: 0;
+    transform: translate(-44%, 120vh) rotate(15deg) scale(.96);
   }
 }
 
 @media (max-width: 650px) {
   .falling-big-croissant {
-    width: 88vw;
+    width: 82vw;
   }
 }
 
