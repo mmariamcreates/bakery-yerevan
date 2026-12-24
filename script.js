@@ -117,6 +117,7 @@ if (grid) {
 
 const categoryButtons = document.querySelectorAll(".category-tab");
 
+
 function activateCategory(filter) {
   const matchingButton = Array.from(categoryButtons).find(
     button => button.dataset.filter === filter
@@ -124,13 +125,19 @@ function activateCategory(filter) {
 
   // If the URL contains an unknown category, show all products.
   const selectedFilter = matchingButton ? filter : "all";
-     // Show the lemonade animation only for the Drinks category.
+
+  // Control the menu hero experiences.
   const menuHero = document.querySelector(".menu-page-hero");
 
   if (menuHero) {
     menuHero.classList.toggle(
       "menu-drinks-view",
       selectedFilter === "drinks"
+    );
+
+    menuHero.classList.toggle(
+      "menu-orbit-view",
+      selectedFilter === "all"
     );
   }
 
@@ -144,6 +151,22 @@ function activateCategory(filter) {
   renderProducts(selectedFilter);
 }
 
+
+  categoryButtons.forEach(button => {
+    const isActive = button.dataset.filter === selectedFilter;
+
+    button.classList.toggle("active", isActive);
+    button.setAttribute("aria-pressed", String(isActive));
+  });
+
+  renderProducts(selectedFilter);
+}
+
+
+// Show the circular product orbit when Menu opens without a category.
+if (grid && !window.location.hash) {
+  activateCategory("all");
+}
 
 // Read a category from the URL hash when the menu page opens.
 if (grid) {
