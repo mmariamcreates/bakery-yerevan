@@ -4570,41 +4570,57 @@ body:has(.hero-christmas) .site-header .wordmark {
 }
 
 /* ==========================================
-   BIG CROISSANT FALLING ANIMATION
+   NATURAL BIG CROISSANT FALL
    ========================================== */
 
 .falling-big-croissant {
   position: fixed;
   z-index: 9999;
-  top: -420px;
+  top: 0;
   left: 50%;
   width: clamp(300px, 48vw, 620px);
   height: auto;
   max-height: none;
   object-fit: contain;
   pointer-events: none;
-  transform: translateX(-50%);
-  animation: bigCroissantFall 2s cubic-bezier(.2,.75,.3,1) forwards;
+  opacity: 0;
+  will-change: transform, opacity;
+
+  animation: naturalCroissantFall 3.8s cubic-bezier(.45, 0, .75, .45) forwards;
 }
 
-@keyframes bigCroissantFall {
+@keyframes naturalCroissantFall {
   0% {
-    top: -420px;
-    transform: translateX(-50%) rotate(-12deg);
     opacity: 0;
+    transform: translate(-50%, -120vh) rotate(-18deg);
   }
 
-  15% {
+  12% {
     opacity: 1;
   }
 
-  75% {
-    transform: translateX(-50%) rotate(9deg);
+  55% {
+    transform: translate(-44%, 35vh) rotate(12deg);
+    opacity: 1;
+  }
+
+  72% {
+    transform: translate(-52%, 72vh) rotate(-5deg);
+    opacity: 1;
+  }
+
+  82% {
+    transform: translate(-50%, 66vh) rotate(2deg);
+    opacity: 1;
+  }
+
+  90% {
+    transform: translate(-50%, 72vh) rotate(5deg);
+    opacity: 1;
   }
 
   100% {
-    top: 105vh;
-    transform: translateX(-50%) rotate(18deg);
+    transform: translate(-45%, 120vh) rotate(16deg);
     opacity: 0;
   }
 }
@@ -4621,4 +4637,3 @@ body:has(.hero-christmas) .site-header .wordmark {
     display: none;
   }
 }
-
