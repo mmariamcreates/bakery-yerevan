@@ -3992,3 +3992,19 @@ body:has(.hero-christmas) .site-header .wordmark {
     right: 3%;
   }
 }
+/* MENU LEMONADE — FINAL POSITION TWEAKS */
+
+@media (min-width: 901px) {
+
+  /* Lift the glass slightly */
+  .menu-lemonade-glass {
+    transform: translate(-15px, -18px);
+  }
+
+  /* Move the small blueberry away from the headline */
+  .menu-blueberry-one {
+    left: 14%;
+    top: 30%;
+  }
+
+}
