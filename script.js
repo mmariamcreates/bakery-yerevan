@@ -124,6 +124,15 @@ function activateCategory(filter) {
 
   // If the URL contains an unknown category, show all products.
   const selectedFilter = matchingButton ? filter : "all";
+     // Show the lemonade animation only for the Drinks category.
+  const menuHero = document.querySelector(".menu-page-hero");
+
+  if (menuHero) {
+    menuHero.classList.toggle(
+      "menu-drinks-view",
+      selectedFilter === "drinks"
+    );
+  }
 
   categoryButtons.forEach(button => {
     const isActive = button.dataset.filter === selectedFilter;
@@ -153,7 +162,10 @@ if (grid) {
   if (validCategories.includes(requestedCategory)) {
     activateCategory(requestedCategory);
 
-    if (requestedCategory !== "all") {
+    if (
+  requestedCategory !== "all" &&
+  requestedCategory !== "drinks"
+) {
       window.addEventListener("load", () => {
         document.getElementById("menu-catalog")?.scrollIntoView({
           behavior: "smooth",
