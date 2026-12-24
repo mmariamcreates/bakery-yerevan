@@ -191,7 +191,23 @@ if (grid) {
   }
 }
 
+// Handle clicks on the circular orbit items.
+document.querySelectorAll(".orbit-item").forEach(item => {
+  item.addEventListener("click", event => {
+    event.preventDefault();
 
+    const filter = item.getAttribute("href").slice(1);
+
+    activateCategory(filter);
+
+    history.replaceState(null, "", `#${filter}`);
+
+    document.getElementById("menu-catalog")?.scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+  });
+});
 // Handle clicks on the category buttons.
 if (categoryButtons.length) {
   categoryButtons.forEach(button => {
