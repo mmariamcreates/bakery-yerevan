@@ -4633,3 +4633,30 @@ body:has(.hero-christmas) .site-header .wordmark {
     display: none;
   }
 }
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: 18px;
+  font-size: 12px;
+  letter-spacing: .08em;
+}
+
+.language-option {
+  padding: 5px 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  opacity: .5;
+  font: inherit;
+  cursor: pointer;
+}
+
+.language-option.active {
+  opacity: 1;
+  font-weight: 700;
+}
+
+.language-option:hover {
+  opacity: 1;
+}
