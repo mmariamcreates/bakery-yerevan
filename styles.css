@@ -4310,3 +4310,262 @@ body:has(.hero-christmas) .site-header .wordmark {
 .menu-page-hero.menu-drinks-view .menu-lemonade-stage {
   display: block;
 }
+
+
+/* ==========================================
+   MENU — EDITORIAL CIRCULAR PRODUCT ORBIT
+   ========================================== */
+
+.menu-orbit-stage {
+  --orbit-radius: clamp(145px, 17vw, 205px);
+
+  display: none;
+  position: relative;
+  width: min(100%, 600px);
+  aspect-ratio: 1;
+  margin-inline: auto;
+  isolation: isolate;
+}
+
+/* ORBIT VIEW */
+
+.menu-page-hero.menu-orbit-view {
+  grid-template-columns: 0.78fr 1.22fr;
+  align-items: center;
+}
+
+.menu-page-hero.menu-orbit-view .menu-orbit-stage {
+  display: block;
+}
+
+/* CIRCULAR TRACK */
+
+.menu-orbit-track {
+  position: absolute;
+  inset: 13%;
+  border: 1px solid rgba(36, 76, 53, 0.22);
+  border-radius: 50%;
+}
+
+.menu-orbit-track::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px dashed rgba(36, 76, 53, 0.14);
+  border-radius: 50%;
+}
+
+/* CENTER TYPOGRAPHY */
+
+.menu-orbit-center {
+  position: absolute;
+  z-index: 2;
+  left: 50%;
+  top: 50%;
+  width: 43%;
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+
+.menu-orbit-center > span:first-child {
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: var(--bakery-green);
+}
+
+.menu-orbit-center h2 {
+  margin: 14px 0;
+  font-size: clamp(25px, 3vw, 38px);
+  line-height: 1.05;
+  letter-spacing: -0.06em;
+  font-weight: 500;
+}
+
+.menu-orbit-center h2 em {
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+}
+
+.menu-orbit-center p {
+  margin: 0 auto;
+  max-width: 190px;
+  color: #77736c;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.menu-orbit-since {
+  display: block;
+  margin-top: 15px;
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  color: #77736c;
+}
+
+/* MOVING PRODUCT ITEMS */
+
+.orbit-item {
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  top: 50%;
+  width: 112px;
+  height: 132px;
+  margin: -56px 0 0 -56px;
+  color: var(--bakery-dark);
+  text-decoration: none;
+
+  animation: menu-product-orbit 44s linear infinite;
+}
+
+.orbit-product {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  width: 112px;
+  text-align: center;
+}
+
+.orbit-product img {
+  display: block;
+  width: 94px;
+  height: 94px;
+  padding: 5px;
+  object-fit: cover;
+  border-radius: 50%;
+  background: var(--bakery-cream);
+  border: 1px solid rgba(36, 76, 53, 0.14);
+  box-shadow: 0 8px 24px rgba(17, 17, 15, 0.10);
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.orbit-product span {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  background: var(--bakery-cream);
+  padding: 3px 6px;
+  border-radius: 20px;
+}
+
+/* KEEP PRODUCT PHOTOGRAPHS UPRIGHT */
+
+@keyframes menu-product-orbit {
+  from {
+    transform:
+      rotate(var(--angle))
+      translateX(var(--orbit-radius))
+      rotate(calc(-1 * var(--angle)));
+  }
+
+  to {
+    transform:
+      rotate(calc(var(--angle) + 360deg))
+      translateX(var(--orbit-radius))
+      rotate(calc(-1 * (var(--angle) + 360deg)));
+  }
+}
+
+/* INTERACTION */
+
+.orbit-item:hover {
+  z-index: 5;
+  animation-play-state: paused;
+}
+
+.orbit-item:hover .orbit-product img {
+  transform: scale(1.12);
+  box-shadow: 0 14px 32px rgba(17, 17, 15, 0.18);
+}
+
+/* DRINKS VIEW */
+
+.menu-page-hero.menu-drinks-view .menu-orbit-stage {
+  display: none;
+}
+
+/* OTHER CATEGORY VIEWS */
+
+.menu-page-hero:not(.menu-orbit-view):not(.menu-drinks-view)
+.menu-orbit-stage {
+  display: none;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+  .menu-page-hero.menu-orbit-view {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-orbit-stage {
+    --orbit-radius: clamp(105px, 31vw, 145px);
+    width: min(100%, 430px);
+    margin-top: 25px;
+  }
+
+  .orbit-item {
+    width: 88px;
+    height: 105px;
+    margin: -44px 0 0 -44px;
+  }
+
+  .orbit-product {
+    width: 88px;
+  }
+
+  .orbit-product img {
+    width: 72px;
+    height: 72px;
+  }
+
+  .orbit-product span {
+    font-size: 7px;
+    padding: 3px 5px;
+  }
+
+  .menu-orbit-center {
+    width: 43%;
+  }
+
+  .menu-orbit-center h2 {
+    font-size: clamp(22px, 6vw, 29px);
+  }
+
+  .menu-orbit-center p {
+    font-size: 9px;
+    line-height: 1.5;
+  }
+
+  .menu-orbit-center > span:first-child {
+    font-size: 6px;
+  }
+
+  .menu-orbit-since {
+    font-size: 6px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit-item {
+    animation: none;
+    transform:
+      rotate(var(--angle))
+      translateX(var(--orbit-radius))
+      rotate(calc(-1 * var(--angle)));
+  }
+
+  .orbit-product img {
+    transition: none;
+  }
+}
+
