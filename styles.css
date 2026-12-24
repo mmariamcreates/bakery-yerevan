@@ -1573,16 +1573,21 @@ section {
 
 .film-container {
   position: relative;
+  width: min(100%, 520px);
+  aspect-ratio: 9 / 16;
+  margin-inline: auto;
   overflow: hidden;
-  background: #171713;
+  background: transparent;
 }
 
 .brand-film {
   display: block;
   width: 100%;
-  max-height: 680px;
-  aspect-ratio: 16 / 9;
+  height: 100%;
+  aspect-ratio: auto;
+  max-height: none;
   object-fit: cover;
+  object-position: center;
 }
 
 .film-caption {
