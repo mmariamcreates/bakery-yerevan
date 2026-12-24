@@ -4570,7 +4570,7 @@ body:has(.hero-christmas) .site-header .wordmark {
 }
 
 /* ==========================================
-   CINEMATIC BIG CROISSANT FALL
+   REFINED BIG CROISSANT FALL
    ========================================== */
 
 .falling-big-croissant {
@@ -4578,7 +4578,7 @@ body:has(.hero-christmas) .site-header .wordmark {
   z-index: 9999;
   top: 0;
   left: 50%;
-  width: clamp(260px, 36vw, 480px);
+  width: clamp(260px, 30vw, 380px);
   height: auto;
   max-height: none;
   object-fit: contain;
@@ -4586,53 +4586,38 @@ body:has(.hero-christmas) .site-header .wordmark {
   opacity: 0;
   will-change: transform, opacity;
 
-  animation: naturalCroissantFall 5.2s linear forwards;
+  animation: refinedCroissantFall 4.8s cubic-bezier(.35, 0, .65, 1) forwards;
 }
 
-@keyframes naturalCroissantFall {
-  /* Completely above the screen */
+@keyframes refinedCroissantFall {
   0% {
     opacity: 0;
-    transform: translate(-50%, -130vh) rotate(-22deg) scale(.88);
+    transform: translate(-50%, -130vh) rotate(-16deg);
   }
 
-  /* Enters gently */
   12% {
     opacity: 1;
-    transform: translate(-48%, -85vh) rotate(-14deg) scale(.94);
+    transform: translate(-48%, -85vh) rotate(-12deg);
   }
 
-  /* Builds falling momentum */
-  38% {
+  42% {
     opacity: 1;
-    transform: translate(-42%, 15vh) rotate(9deg) scale(1);
+    transform: translate(-44%, 12vh) rotate(7deg);
   }
 
-  /* Approaches the landing */
-  58% {
-    transform: translate(-52%, 62vh) rotate(-6deg) scale(1);
-  }
-
-  /* Soft bounce upwards */
   68% {
-    transform: translate(-50%, 54vh) rotate(3deg) scale(.99);
-  }
-
-  /* Settles */
-  76% {
-    transform: translate(-50%, 62vh) rotate(0deg) scale(1);
-  }
-
-  /* Brief cinematic pause */
-  87% {
     opacity: 1;
-    transform: translate(-50%, 62vh) rotate(0deg) scale(1);
+    transform: translate(-50%, 48vh) rotate(-2deg);
   }
 
-  /* Exits below the screen */
+  82% {
+    opacity: 1;
+    transform: translate(-50%, 48vh) rotate(0deg);
+  }
+
   100% {
     opacity: 0;
-    transform: translate(-44%, 120vh) rotate(15deg) scale(.96);
+    transform: translate(-45%, 115vh) rotate(9deg);
   }
 }
 
