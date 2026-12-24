@@ -152,7 +152,22 @@ function activateCategory(filter) {
     button.classList.toggle("active", isActive);
     button.setAttribute("aria-pressed", String(isActive));
   });
+// Show the falling signature croissant only in Big Croissants.
+if (selectedFilter === "big-croissants") {
+  document.querySelector(".falling-big-croissant")?.remove();
 
+  const fallingCroissant = document.createElement("img");
+
+  fallingCroissant.src = "images/Raffaello and Bueno Mix.png";
+  fallingCroissant.alt = "Raffaello and Bueno Mixed Big Croissant";
+  fallingCroissant.className = "falling-big-croissant";
+
+  document.body.appendChild(fallingCroissant);
+
+  fallingCroissant.addEventListener("animationend", () => {
+    fallingCroissant.remove();
+  }, { once: true });
+}
   renderProducts(selectedFilter);
 }
 
