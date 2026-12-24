@@ -3944,38 +3944,51 @@ body:has(.hero-christmas) .site-header .wordmark {
 }
 
 /* ==========================================
-   MENU HERO — WIDER LEMONADE COMPOSITION
+   MENU HERO — PRODUCT FIRST COMPOSITION
    ========================================== */
 
 @media (min-width: 901px) {
 
   .menu-page-hero {
-    grid-template-columns: 0.9fr 1.1fr;
+    grid-template-columns: 0.78fr 1.22fr;
     column-gap: 0;
   }
 
+  .menu-hero-copy {
+    max-width: 460px;
+  }
+
+  .menu-hero-copy h1 {
+    font-size: clamp(58px, 6.2vw, 82px);
+    line-height: 0.91;
+    letter-spacing: -0.075em;
+  }
+
+  .menu-hero-copy > p:not(.eyebrow) {
+    max-width: 340px;
+  }
+
   .menu-lemonade-stage {
-    width: calc(100% + 110px);
-    margin-left: -70px;
-    min-height: 620px;
+    width: calc(100% + 150px);
+    margin-left: -85px;
+    min-height: 650px;
   }
 
   .menu-lemonade-glass {
-    width: min(85%, 490px);
-    max-height: 590px;
-    transform: translateX(-25px);
+    width: min(100%, 590px);
+    max-height: 640px;
+    transform: translateX(-15px);
   }
 
   .menu-orange-one {
-    left: -4%;
+    left: -2%;
   }
 
   .menu-grapefruit-two {
-    right: -8%;
+    right: -5%;
   }
 
   .menu-lemonade-badge {
-    right: 2%;
+    right: 3%;
   }
-
 }
