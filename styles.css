@@ -3942,3 +3942,40 @@ body:has(.hero-christmas) .site-header .wordmark {
   }
 
 }
+
+/* ==========================================
+   MENU HERO — WIDER LEMONADE COMPOSITION
+   ========================================== */
+
+@media (min-width: 901px) {
+
+  .menu-page-hero {
+    grid-template-columns: 0.9fr 1.1fr;
+    column-gap: 0;
+  }
+
+  .menu-lemonade-stage {
+    width: calc(100% + 110px);
+    margin-left: -70px;
+    min-height: 620px;
+  }
+
+  .menu-lemonade-glass {
+    width: min(85%, 490px);
+    max-height: 590px;
+    transform: translateX(-25px);
+  }
+
+  .menu-orange-one {
+    left: -4%;
+  }
+
+  .menu-grapefruit-two {
+    right: -8%;
+  }
+
+  .menu-lemonade-badge {
+    right: 2%;
+  }
+
+}
