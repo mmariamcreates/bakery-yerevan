@@ -115,6 +115,11 @@ if (grid) {
    Supports category links from other pages
    ========================================== */
 
+/* ==========================================
+   02. PRODUCT CATEGORY FILTERS
+   Supports category links from other pages
+   ========================================== */
+
 const categoryButtons = document.querySelectorAll(".category-tab");
 
 
@@ -152,22 +157,6 @@ function activateCategory(filter) {
 }
 
 
-  categoryButtons.forEach(button => {
-    const isActive = button.dataset.filter === selectedFilter;
-
-    button.classList.toggle("active", isActive);
-    button.setAttribute("aria-pressed", String(isActive));
-  });
-
-  renderProducts(selectedFilter);
-}
-
-
-// Show the circular product orbit when Menu opens without a category.
-if (grid && !window.location.hash) {
-  activateCategory("all");
-}
-
 // Read a category from the URL hash when the menu page opens.
 if (grid) {
   const requestedCategory = window.location.hash.slice(1);
@@ -186,9 +175,9 @@ if (grid) {
     activateCategory(requestedCategory);
 
     if (
-  requestedCategory !== "all" &&
-  requestedCategory !== "drinks"
-) {
+      requestedCategory !== "all" &&
+      requestedCategory !== "drinks"
+    ) {
       window.addEventListener("load", () => {
         document.getElementById("menu-catalog")?.scrollIntoView({
           behavior: "smooth",
@@ -196,6 +185,9 @@ if (grid) {
         });
       }, { once: true });
     }
+  } else if (!window.location.hash) {
+    // Show the circular orbit when Menu opens without a category.
+    activateCategory("all");
   }
 }
 
@@ -208,7 +200,6 @@ if (categoryButtons.length) {
     });
   });
 }
-
 
 
 /* ==========================================
