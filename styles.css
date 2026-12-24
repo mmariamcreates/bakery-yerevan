@@ -4569,3 +4569,56 @@ body:has(.hero-christmas) .site-header .wordmark {
   }
 }
 
+/* ==========================================
+   BIG CROISSANT FALLING ANIMATION
+   ========================================== */
+
+.falling-big-croissant {
+  position: fixed;
+  z-index: 9999;
+  top: -420px;
+  left: 50%;
+  width: clamp(300px, 48vw, 620px);
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  pointer-events: none;
+  transform: translateX(-50%);
+  animation: bigCroissantFall 2s cubic-bezier(.2,.75,.3,1) forwards;
+}
+
+@keyframes bigCroissantFall {
+  0% {
+    top: -420px;
+    transform: translateX(-50%) rotate(-12deg);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 1;
+  }
+
+  75% {
+    transform: translateX(-50%) rotate(9deg);
+  }
+
+  100% {
+    top: 105vh;
+    transform: translateX(-50%) rotate(18deg);
+    opacity: 0;
+  }
+}
+
+@media (max-width: 650px) {
+  .falling-big-croissant {
+    width: 88vw;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .falling-big-croissant {
+    animation: none;
+    display: none;
+  }
+}
+
