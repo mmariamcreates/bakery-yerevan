@@ -4521,9 +4521,10 @@ body:has(.hero-christmas) .site-header .wordmark {
   }
 
   .orbit-product img {
-    width: 72px;
-    height: 72px;
-  }
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
 
   .orbit-product span {
     font-size: 7px;
