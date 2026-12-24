@@ -3708,3 +3708,237 @@ body:has(.hero-christmas) .site-header .wordmark {
   }
 
 }
+/* ==========================================
+   MENU PAGE — BIG BERRY LEMONADE ANIMATION
+   Separate from the original homepage hero
+   ========================================== */
+
+.menu-lemonade-stage {
+  position: relative;
+  width: 100%;
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.menu-lemonade-glass {
+  position: relative;
+  z-index: 3;
+  width: min(76%, 430px);
+  max-height: 540px;
+  object-fit: contain;
+  filter: drop-shadow(0 25px 35px rgba(0,0,0,.35));
+  animation: product-float 5s ease-in-out infinite;
+}
+
+.menu-lemonade-orbit {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.menu-orbit-back {
+  z-index: 1;
+}
+
+.menu-orbit-front {
+  z-index: 4;
+}
+
+.menu-fruit {
+  position: absolute;
+  height: auto;
+  object-fit: contain;
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* Large fruit */
+
+.menu-orange-one {
+  width: 190px;
+  top: 0;
+  left: -8%;
+  animation: fruit-drift-one 9s ease-in-out infinite;
+}
+
+.menu-grapefruit-two {
+  width: 200px;
+  top: 43%;
+  right: -15%;
+  animation: fruit-drift-two 11s ease-in-out infinite;
+}
+
+/* Medium fruit */
+
+.menu-orange-two {
+  width: 105px;
+  top: 58%;
+  left: -2%;
+  animation: fruit-drift-two 8s ease-in-out infinite;
+}
+
+.menu-grapefruit-one {
+  width: 115px;
+  top: 12%;
+  right: -2%;
+  animation: fruit-drift-three 10s ease-in-out infinite;
+}
+
+.menu-strawberry-one {
+  width: 115px;
+  top: 5%;
+  right: 9%;
+  animation: fruit-drift-one 7s ease-in-out infinite;
+}
+
+.menu-strawberry-two {
+  width: 85px;
+  top: 70%;
+  right: 3%;
+  animation: fruit-drift-two 9s ease-in-out infinite;
+}
+
+/* Small fruit */
+
+.menu-orange-three {
+  width: 50px;
+  top: 34%;
+  right: 0;
+  animation: fruit-drift-three 6s ease-in-out infinite;
+}
+
+.menu-blueberry-one {
+  width: 50px;
+  top: 28%;
+  left: 5%;
+  animation: fruit-drift-one 7s ease-in-out infinite;
+}
+
+.menu-blueberry-two {
+  width: 40px;
+  top: 80%;
+  left: 38%;
+  animation: fruit-drift-two 8s ease-in-out infinite;
+}
+
+/* Background depth */
+
+.menu-strawberry-back {
+  width: 60px;
+  top: 76%;
+  left: 12%;
+  opacity: .4;
+  filter: blur(4px);
+  animation: fruit-drift-three 10s ease-in-out infinite;
+}
+
+.menu-blueberry-back {
+  width: 50px;
+  top: 3%;
+  right: 35%;
+  opacity: .45;
+  filter: blur(4px);
+  animation: fruit-drift-one 11s ease-in-out infinite;
+}
+
+/* Badge */
+
+.menu-lemonade-badge {
+  position: absolute;
+  z-index: 7;
+  top: 43%;
+  right: 0;
+  width: 110px;
+  height: 85px;
+  border: 2px solid #d9a9d2;
+  border-radius: 50%;
+  color: #f4efe6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(-9deg);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.menu-lemonade-badge strong {
+  font-size: 15px;
+}
+
+.menu-lemonade-note {
+  position: absolute;
+  z-index: 6;
+  bottom: 12px;
+  right: 5px;
+  color: #c9c2b5;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .15em;
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+
+  .menu-lemonade-stage {
+    min-height: 420px;
+    margin-top: 25px;
+  }
+
+  .menu-lemonade-glass {
+    width: 65%;
+    max-height: 380px;
+  }
+
+  .menu-orange-one {
+    width: 125px;
+    left: -5%;
+  }
+
+  .menu-grapefruit-two {
+    width: 145px;
+    right: -10%;
+  }
+
+  .menu-orange-two,
+  .menu-grapefruit-one,
+  .menu-strawberry-two {
+    width: 75px;
+  }
+
+  .menu-strawberry-one {
+    width: 85px;
+  }
+
+  .menu-orange-three,
+  .menu-blueberry-one,
+  .menu-blueberry-two,
+  .menu-strawberry-back,
+  .menu-blueberry-back {
+    width: 42px;
+  }
+
+  .menu-lemonade-badge {
+    top: auto;
+    bottom: 45px;
+    right: 0;
+    width: 85px;
+    height: 65px;
+    font-size: 9px;
+  }
+
+  .menu-lemonade-badge strong {
+    font-size: 12px;
+  }
+
+}
