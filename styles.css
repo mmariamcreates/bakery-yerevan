@@ -4287,3 +4287,26 @@ body:has(.hero-christmas) .site-header .wordmark {
   }
 
 }
+
+/* ==========================================
+   MENU HERO — CATEGORY-BASED LEMONADE
+   ========================================== */
+
+/* Hide lemonade by default */
+.menu-page-hero .menu-lemonade-stage {
+  display: none;
+}
+
+/* Normal menu hero: text takes the full width */
+.menu-page-hero:not(.menu-drinks-view) {
+  grid-template-columns: 1fr;
+}
+
+/* Show lemonade only in the Drinks view */
+.menu-page-hero.menu-drinks-view {
+  grid-template-columns: 0.78fr 1.22fr;
+}
+
+.menu-page-hero.menu-drinks-view .menu-lemonade-stage {
+  display: block;
+}
