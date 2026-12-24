@@ -1224,8 +1224,8 @@ section {
   aspect-ratio: 1.38 / 1;
 }
 
-.signature-story-last .signature-story-image {
-  aspect-ratio: 1.2 / 1;
+.signature-story-drinks .signature-story-image {
+  aspect-ratio: 0.9 / 1;
 }
 
 .signature-story-image > img:first-child {
