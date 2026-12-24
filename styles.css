@@ -1139,12 +1139,10 @@ section {
 
 
 /* ==========================================
-   10. SIGNATURE COLLECTION
-   ========================================== */
-
-
+   
 /* ==========================================
-   SIGNATURE COLLECTION — EDITORIAL REDESIGN
+   10. SIGNATURE COLLECTION
+   EDITORIAL PRODUCT STORIES
    ========================================== */
 
 .signature-section {
@@ -1152,175 +1150,203 @@ section {
   overflow: hidden;
 }
 
-.section-heading {
+/* INTRO */
+
+.signature-intro {
   display: flex;
   justify-content: space-between;
   align-items: end;
-  gap: 50px;
-  margin-bottom: 65px;
+  gap: 60px;
+  margin-bottom: 95px;
 }
 
-.section-heading h2 {
-  margin-top: 20px;
+.signature-intro h2 {
+  margin-top: 22px;
 }
 
-.signature-description {
-  max-width: 350px;
+.signature-intro-copy {
+  max-width: 390px;
+  padding-bottom: 8px;
 }
 
-.signature-description .text-link {
-  margin-top: 12px;
+.signature-intro-copy p {
+  line-height: 1.85;
 }
 
-/* ASYMMETRICAL GRID */
+.signature-intro-copy .text-link {
+  display: inline-block;
+  margin-top: 15px;
+}
 
-.signature-grid {
+/* STORY LIST */
+
+.signature-stories {
+  display: flex;
+  flex-direction: column;
+  gap: 125px;
+}
+
+/* EACH STORY */
+
+.signature-story {
   display: grid;
-  grid-template-columns: 1.35fr 0.85fr 0.85fr;
-  grid-template-rows: auto auto;
-  gap: 28px;
-  align-items: start;
-}
-
-/* BASE CARD */
-
-.signature-card {
-  display: block;
-  min-width: 0;
-  cursor: pointer;
-  position: relative;
-  perspective: 1000px;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: clamp(45px, 8vw, 120px);
   color: var(--bakery-dark);
+  text-decoration: none;
 }
 
-.signature-card-large {
-  grid-column: 1;
-  grid-row: 1 / span 2;
+.signature-story-reverse {
+  grid-template-columns: 0.85fr 1.15fr;
 }
 
-.signature-card-coffee {
-  grid-column: 2;
-  grid-row: 1;
+.signature-story-reverse .signature-story-image {
+  order: 2;
 }
 
-.signature-card-desserts {
-  grid-column: 3;
-  grid-row: 1;
+.signature-story-reverse .signature-story-copy {
+  order: 1;
 }
 
-.signature-card-drinks {
-  grid-column: 2 / 4;
-  grid-row: 2;
-}
+/* IMAGE AREA */
 
-/* IMAGE FRAME */
-
-.signature-image {
+.signature-story-image {
   position: relative;
+  width: 100%;
+  aspect-ratio: 1.12 / 1;
   overflow: hidden;
-  background: #e9e1d4;
-  aspect-ratio: 1 / 1;
+  background: #e8dfd1;
   isolation: isolate;
 }
 
-.signature-card-large .signature-image {
-  aspect-ratio: 0.78 / 1;
-  background: #ded3bd;
+.signature-story-feature .signature-story-image {
+  aspect-ratio: 1.04 / 1;
 }
 
-.signature-card-coffee .signature-image,
-.signature-card-desserts .signature-image {
-  aspect-ratio: 0.88 / 1;
+.signature-story-last .signature-story-image {
+  aspect-ratio: 1.2 / 1;
 }
 
-.signature-card-drinks .signature-image {
-  aspect-ratio: 2.05 / 1;
-  background: #24251e;
-}
-
-.signature-image img {
+.signature-story-image > img:first-child {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
   transition:
-    transform 0.8s cubic-bezier(.2,.7,.2,1),
-    filter 0.6s ease;
+    transform 1s cubic-bezier(.2,.7,.2,1),
+    filter .7s ease;
 }
 
-/* PRODUCT EMPHASIS */
+/* IMAGE POSITIONING */
 
-.signature-card-large .signature-image img {
+.signature-story-feature .signature-story-image > img:first-child {
   object-position: center;
 }
 
-.signature-card-drinks .signature-image img {
-  object-position: center 48%;
+.signature-story-pastries > img:first-child {
+  object-position: center;
 }
 
-/* IMAGE LABELS */
+/* SECONDARY PASTRY IMAGE */
 
-.signature-image-label {
+.signature-secondary-image {
   position: absolute;
   z-index: 2;
-  left: 20px;
-  bottom: 20px;
-  padding: 10px 14px;
-  border: 1px solid rgba(255,255,255,.65);
-  background: rgba(17,17,15,.45);
-  backdrop-filter: blur(8px);
+  width: 34%;
+  height: 39%;
+  right: 5%;
+  bottom: 6%;
+  object-fit: cover;
+  border: 7px solid var(--bakery-cream);
+  box-shadow: 0 15px 40px rgba(17,17,15,.17);
+  transition: transform .7s cubic-bezier(.2,.7,.2,1);
+}
+
+/* IMAGE LABEL */
+
+.signature-image-index {
+  position: absolute;
+  z-index: 3;
+  left: 22px;
+  top: 22px;
+  padding: 10px 13px;
+  background: rgba(17,17,15,.48);
   color: #fff8ed;
   font-size: 9px;
-  font-weight: 800;
-  letter-spacing: .14em;
+  font-weight: 700;
+  letter-spacing: .15em;
+  backdrop-filter: blur(9px);
 }
 
-/* HOVER INTERACTION */
+/* STORY COPY */
 
-.signature-card:hover .signature-image img {
-  transform: scale(1.075);
-  filter: saturate(1.08);
+.signature-story-copy {
+  max-width: 490px;
+  padding: 25px 0;
 }
 
-.signature-card-large:hover .signature-image img {
-  transform: scale(1.045);
+.signature-story-copy .eyebrow {
+  margin-bottom: 24px;
 }
 
-/* CARD INFORMATION */
-
-.signature-meta {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 15px;
-  padding: 20px 0;
-  border-bottom: 1px solid var(--bakery-line);
+.signature-story-copy h3 {
+  margin: 0;
+  font-size: clamp(38px, 5vw, 68px);
+  line-height: .99;
+  letter-spacing: -.065em;
+  font-weight: 500;
 }
 
-.signature-meta span:first-child {
-  font-size: 8px;
-  font-weight: 800;
-  letter-spacing: .14em;
+.signature-story-copy h3 em {
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+}
+
+.signature-story-description {
+  max-width: 390px;
+  margin-top: 28px;
   color: #77736c;
+  font-size: 14px;
+  line-height: 1.9;
 }
 
-.signature-meta h3 {
-  margin: 8px 0 0;
-  font-size: clamp(18px, 1.7vw, 25px);
-  letter-spacing: -.045em;
+/* TEXT LINK */
+
+.signature-story-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 25px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid var(--bakery-dark);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  transition:
+    gap .35s ease,
+    opacity .35s ease;
 }
 
-.signature-card-large .signature-meta h3 {
-  font-size: clamp(25px, 2.5vw, 38px);
+.signature-story-link span {
+  font-size: 17px;
+  font-weight: 400;
 }
 
-.signature-arrow {
-  font-size: 23px;
-  transition: transform .3s ease;
+/* HOVER INTERACTIONS */
+
+.signature-story:hover .signature-story-image > img:first-child {
+  transform: scale(1.055);
+  filter: saturate(1.06);
 }
 
-.signature-card:hover .signature-arrow {
-  transform: translate(5px, -5px);
+.signature-story:hover .signature-secondary-image {
+  transform: translate(-7px, -7px) rotate(-2deg);
+}
+
+.signature-story:hover .signature-story-link {
+  gap: 22px;
 }
 
 /* FOOTER */
@@ -1328,123 +1354,160 @@ section {
 .signature-footer {
   display: flex;
   justify-content: center;
-  margin-top: 60px;
-}
-
-/* ACCESSIBILITY */
-
-@media (prefers-reduced-motion: reduce) {
-  .signature-image img,
-  .signature-arrow {
-    transition: none;
-  }
+  margin-top: 115px;
 }
 
 /* TABLET */
 
 @media (max-width: 900px) {
-  .signature-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 22px;
+
+  .signature-intro {
+    gap: 35px;
+    margin-bottom: 70px;
   }
 
-  .signature-card-large {
-    grid-column: 1 / 3;
-    grid-row: auto;
+  .signature-stories {
+    gap: 85px;
   }
 
-  .signature-card-large .signature-image {
-    aspect-ratio: 1.5 / 1;
+  .signature-story,
+  .signature-story-reverse {
+    grid-template-columns: 1fr 0.9fr;
+    gap: 35px;
   }
 
-  .signature-card-coffee,
-  .signature-card-desserts {
-    grid-column: auto;
-    grid-row: auto;
+  .signature-story-copy h3 {
+    font-size: clamp(34px, 5vw, 48px);
   }
 
-  .signature-card-drinks {
-    grid-column: 1 / 3;
-    grid-row: auto;
+  .signature-story-description {
+    font-size: 13px;
+    margin-top: 20px;
   }
 
-  .signature-card-drinks .signature-image {
-    aspect-ratio: 1.8 / 1;
+  .signature-story-link {
+    margin-top: 18px;
+  }
+
+  .signature-footer {
+    margin-top: 85px;
   }
 }
 
 /* MOBILE */
 
 @media (max-width: 650px) {
-  .section-heading {
+
+  .signature-intro {
     display: block;
-    margin-bottom: 35px;
+    margin-bottom: 55px;
   }
 
-  .signature-description {
+  .signature-intro h2 {
+    margin-top: 16px;
+  }
+
+  .signature-intro-copy {
     margin-top: 25px;
+    max-width: 100%;
   }
 
-  .signature-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 25px 14px;
+  .signature-intro-copy p {
+    font-size: 13px;
+    line-height: 1.8;
   }
 
-  .signature-card-large,
-  .signature-card-drinks {
-    grid-column: 1 / 3;
+  .signature-stories {
+    gap: 65px;
   }
 
-  .signature-card-large .signature-image {
-    aspect-ratio: 1 / 1;
+  .signature-story,
+  .signature-story-reverse {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
   }
 
-  .signature-card-coffee,
-  .signature-card-desserts {
-    grid-column: auto;
+  .signature-story-reverse .signature-story-image,
+  .signature-story-reverse .signature-story-copy {
+    order: initial;
   }
 
-  .signature-card-coffee .signature-image,
-  .signature-card-desserts .signature-image {
-    aspect-ratio: 0.78 / 1;
+  .signature-story-image,
+  .signature-story-feature .signature-story-image,
+  .signature-story-last .signature-story-image {
+    aspect-ratio: 1.05 / 1;
   }
 
-  .signature-card-drinks .signature-image {
-    aspect-ratio: 1.25 / 1;
+  .signature-story-copy {
+    max-width: 100%;
+    padding: 25px 0 0;
   }
 
-  .signature-meta {
-    padding: 13px 0;
-    gap: 8px;
+  .signature-story-copy .eyebrow {
+    margin-bottom: 17px;
+    font-size: 8px;
   }
 
-  .signature-meta span:first-child {
-    font-size: 7px;
+  .signature-story-copy h3 {
+    font-size: clamp(36px, 10vw, 49px);
+    line-height: 1;
   }
 
-  .signature-meta h3 {
-    font-size: 16px;
+  .signature-story-description {
+    max-width: 100%;
+    margin-top: 17px;
+    font-size: 13px;
+    line-height: 1.8;
   }
 
-  .signature-card-large .signature-meta h3 {
-    font-size: 25px;
+  .signature-story-link {
+    margin-top: 17px;
+    font-size: 9px;
   }
 
-  .signature-arrow {
-    font-size: 18px;
-  }
-
-  .signature-image-label {
-    left: 10px;
-    bottom: 10px;
-    font-size: 7px;
+  .signature-image-index {
+    left: 12px;
+    top: 12px;
     padding: 8px 10px;
+    font-size: 7px;
+  }
+
+  .signature-secondary-image {
+    border-width: 5px;
+    width: 36%;
+    height: 38%;
+    right: 4%;
+    bottom: 5%;
   }
 
   .signature-footer {
-    margin-top: 40px;
+    margin-top: 65px;
   }
+
 }
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .signature-story-image img,
+  .signature-story-link,
+  .signature-secondary-image {
+    transition: none;
+  }
+
+  .signature-story:hover .signature-story-image img {
+    transform: none;
+  }
+
+  .signature-story:hover .signature-secondary-image {
+    transform: none;
+  }
+
+}
+
 
 
 /* ==========================================
