@@ -4660,3 +4660,14 @@ body:has(.hero-christmas) .site-header .wordmark {
 .language-option:hover {
   opacity: 1;
 }
+/* CONTACT PAGE — HERO BUTTON FIX */
+
+.contact-hero .button-dark {
+  color: var(--dark);
+  border-color: var(--dark);
+}
+
+.contact-hero .button-dark:hover {
+  background: var(--dark);
+  color: var(--cream);
+}
