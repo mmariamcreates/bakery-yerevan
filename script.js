@@ -1361,6 +1361,7 @@ function applyLanguage(language) {
 
   });
 
+  
   // Update active language button.
   document.querySelectorAll(".language-option").forEach(button => {
 
@@ -1386,13 +1387,14 @@ function applyLanguage(language) {
 
   // Remember selected language across pages.
   localStorage.setItem("bakery-language", selectedLanguage);
-   // Refresh menu products in the selected language.
-if (grid) {
-  renderProducts();
-}
 
   // Make selected language available to other functions.
   window.currentBakeryLanguage = selectedLanguage;
+
+  // Refresh menu products in the selected language.
+  if (grid) {
+    renderProducts();
+  }
 
 }
 
@@ -1411,3 +1413,4 @@ document.querySelectorAll(".language-option").forEach(button => {
 const savedLanguage = localStorage.getItem("bakery-language") || "en";
 
 applyLanguage(savedLanguage);
+
