@@ -267,9 +267,16 @@ if (toggle && nav) {
 
     toggle.setAttribute("aria-expanded", "false");
 
-    toggle.setAttribute("aria-label", "Open navigation");
+    const language = window.currentBakeryLanguage || "en";
 
-  }
+toggle.setAttribute(
+  "aria-label",
+  translations[language][
+    isOpen ? "closeNavigation" : "openNavigation"
+  ]
+);
+
+}
 
 
   // OPEN / CLOSE MENU
