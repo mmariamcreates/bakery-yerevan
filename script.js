@@ -973,6 +973,7 @@ const translations = {
   }
 
 };
+
 /* ==========================================
    LANGUAGE SWITCHING
    ========================================== */
@@ -988,13 +989,13 @@ function applyLanguage(language) {
   // Update page language.
   document.documentElement.lang = selectedLanguage;
 
-  // Translate regular text.
+  // Translate regular text while preserving nested HTML.
   document.querySelectorAll("[data-i18n]").forEach(element => {
 
     const key = element.dataset.i18n;
 
     if (dictionary[key] !== undefined) {
-      element.textContent = dictionary[key];
+      element.innerHTML = dictionary[key];
     }
 
   });
@@ -1016,13 +1017,28 @@ function applyLanguage(language) {
     const isActive = button.dataset.lang === selectedLanguage;
 
     button.classList.toggle("active", isActive);
-
     button.setAttribute("aria-pressed", String(isActive));
 
   });
 
-  // Remember the selected language across pages.
+  // Update mobile navigation label in the selected language.
+  const menuToggle = document.querySelector(".menu-toggle");
+
+  if (menuToggle) {
+    const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+
+    const labelKey = isOpen ? "closeNavigation" : "openNavigation";
+
+    if (dictionary[labelKey]) {
+      menuToggle.setAttribute("aria-label", dictionary[labelKey]);
+    }
+  }
+
+  // Remember selected language across pages.
   localStorage.setItem("bakery-language", selectedLanguage);
+
+  // Make selected language available to other functions.
+  window.currentBakeryLanguage = selectedLanguage;
 
 }
 
@@ -1031,9 +1047,7 @@ function applyLanguage(language) {
 document.querySelectorAll(".language-option").forEach(button => {
 
   button.addEventListener("click", () => {
-
     applyLanguage(button.dataset.lang);
-
   });
 
 });
