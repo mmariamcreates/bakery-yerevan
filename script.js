@@ -801,3 +801,73 @@ const translations = {
   }
 
 };
+/* ==========================================
+   LANGUAGE SWITCHING
+   ========================================== */
+
+function applyLanguage(language) {
+
+  const selectedLanguage = translations[language]
+    ? language
+    : "en";
+
+  const dictionary = translations[selectedLanguage];
+
+  // Update page language.
+  document.documentElement.lang = selectedLanguage;
+
+  // Translate regular text.
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+
+    const key = element.dataset.i18n;
+
+    if (dictionary[key] !== undefined) {
+      element.textContent = dictionary[key];
+    }
+
+  });
+
+  // Translate accessibility labels.
+  document.querySelectorAll("[data-i18n-aria]").forEach(element => {
+
+    const key = element.dataset.i18nAria;
+
+    if (dictionary[key] !== undefined) {
+      element.setAttribute("aria-label", dictionary[key]);
+    }
+
+  });
+
+  // Update active language button.
+  document.querySelectorAll(".language-option").forEach(button => {
+
+    const isActive = button.dataset.lang === selectedLanguage;
+
+    button.classList.toggle("active", isActive);
+
+    button.setAttribute("aria-pressed", String(isActive));
+
+  });
+
+  // Remember the selected language across pages.
+  localStorage.setItem("bakery-language", selectedLanguage);
+
+}
+
+
+// Connect language buttons.
+document.querySelectorAll(".language-option").forEach(button => {
+
+  button.addEventListener("click", () => {
+
+    applyLanguage(button.dataset.lang);
+
+  });
+
+});
+
+
+// Restore previously selected language.
+const savedLanguage = localStorage.getItem("bakery-language") || "en";
+
+applyLanguage(savedLanguage);
