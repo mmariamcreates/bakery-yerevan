@@ -893,6 +893,38 @@ visitButton: "VIEW ALL LOCATIONS",
     aboutVisitDescription: "Find your nearest Bakery and make yourself at home.",
     aboutVisitButton: "FIND OUR LOCATIONS",
     aboutVisitCaption: "TWO LOCATIONS · YEREVAN"
+     
+    
+    // LOCATIONS PAGE
+    locationsHeroEyebrow: "FIND YOUR BAKERY",
+    locationsHeroTitle1: "TWO PLACES.",
+    locationsHeroTitle2: "ONE FEELING.",
+    locationsHeroDescription: "Find us in Yerevan for freshly baked croissants, good coffee, and moments worth slowing down for.",
+    locationsHeroButton: "EXPLORE OUR LOCATIONS",
+    locationsHeroBottom1: "COME AS YOU ARE",
+    locationsHeroBottom2: "YEREVAN · TWO LOCATIONS",
+
+    locationsHeadingEyebrow: "WHERE TO FIND US",
+    locationsHeadingTitle1: "YOUR TABLE",
+    locationsHeadingTitle2: "IS WAITING.",
+    locationsHeadingDescription: "Two welcoming spaces, each ready to make your day a little better.",
+
+    openingHours: "OPENING HOURS",
+    daily: "DAILY",
+
+    getDirections: "GET DIRECTIONS",
+
+    locationsMessageEyebrow: "A LITTLE BREAK, A LITTLE JOY",
+    locationsMessageTitle1: "SEE YOU",
+    locationsMessageTitle2: "AT BAKERY.",
+    locationsMessageButton: "GET IN TOUCH",
+
+    locationsSocialEyebrow: "FOLLOW ALONG",
+    locationsSocialTitle1: "LITTLE",
+    locationsSocialTitle2: "MOMENTS DAILY.",
+    locationsSocialDescription: "Follow us for fresh bakes, coffee moments, and a little everyday inspiration.",
+    locationsSocialButton: "FOLLOW US ON INSTAGRAM"
+
 
   },
 
@@ -1083,6 +1115,37 @@ visitButton: "ВСЕ НАШИ АДРЕСА",
     aboutVisitDescription: "Найдите ближайшую Bakery и почувствуйте себя как дома.",
     aboutVisitButton: "НАШИ АДРЕСА",
     aboutVisitCaption: "ДВА АДРЕСА · ЕРЕВАН"
+
+    
+    // LOCATIONS PAGE
+    locationsHeroEyebrow: "НАЙДИТЕ СВОЮ BAKERY",
+    locationsHeroTitle1: "ДВА МЕСТА.",
+    locationsHeroTitle2: "ОДНА АТМОСФЕРА.",
+    locationsHeroDescription: "Заходите к нам в Ереване за свежими круассанами, хорошим кофе и моментами, ради которых хочется замедлиться.",
+    locationsHeroButton: "НАШИ АДРЕСА",
+    locationsHeroBottom1: "БУДЬТЕ СОБОЙ",
+    locationsHeroBottom2: "ЕРЕВАН · ДВА АДРЕСА",
+
+    locationsHeadingEyebrow: "ГДЕ НАС НАЙТИ",
+    locationsHeadingTitle1: "ВАШ СТОЛИК",
+    locationsHeadingTitle2: "УЖЕ ЖДЁТ.",
+    locationsHeadingDescription: "Два уютных пространства, где ваш день станет немного приятнее.",
+
+    openingHours: "ЧАСЫ РАБОТЫ",
+    daily: "ЕЖЕДНЕВНО",
+
+    getDirections: "ПОСТРОИТЬ МАРШРУТ",
+
+    locationsMessageEyebrow: "НЕМНОГО ОТДЫХА, НЕМНОГО РАДОСТИ",
+    locationsMessageTitle1: "ДО ВСТРЕЧИ",
+    locationsMessageTitle2: "В BAKERY.",
+    locationsMessageButton: "СВЯЗАТЬСЯ С НАМИ",
+
+    locationsSocialEyebrow: "БУДЬТЕ НА СВЯЗИ",
+    locationsSocialTitle1: "МАЛЕНЬКИЕ",
+    locationsSocialTitle2: "РАДОСТИ КАЖДЫЙ ДЕНЬ.",
+    locationsSocialDescription: "Следите за нами: свежая выпечка, моменты с кофе и немного вдохновения на каждый день.",
+    locationsSocialButton: "МЫ В INSTAGRAM"
 
   }
 
