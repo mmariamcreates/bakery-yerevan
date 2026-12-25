@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -27,7 +26,7 @@
 <body class="locations-page">
 
   <!-- ANNOUNCEMENT -->
-  <div class="announcement">
+  <div class="announcement" data-i18n="announcement">
     A little more to enjoy · Yerevan · Since 2020
   </div>
 
@@ -54,6 +53,7 @@
     <button
       class="menu-toggle"
       aria-label="Open navigation"
+      data-i18n-aria="openNavigation"
       aria-expanded="false"
       aria-controls="main-navigation"
       type="button"
@@ -62,17 +62,25 @@
     </button>
 
 
-    <nav class="main-nav" id="main-navigation">
-      <a href="index.html">Home</a>
-      <a href="menu.html">Menu</a>
-      <a href="about.html">Our story</a>
-      <a href="locations.html" class="active">Locations</a>
-      <a href="contact.html">Contact</a>
+    <nav class="main-nav" id="main-navigation" aria-label="Main navigation" data-i18n-aria="mainNavigation">
+      <a href="index.html" data-i18n="navHome">Home</a>
+      <a href="menu.html" data-i18n="navMenu">Menu</a>
+      <a href="about.html" data-i18n="navStory">Our story</a>
+      <a href="locations.html" class="active" data-i18n="navLocations">Locations</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
     </nav>
 
 
+    <div class="language-switch" aria-label="Choose language" data-i18n-aria="chooseLanguage">
+      <button type="button" class="language-option active" data-lang="en">EN</button>
+      <span>|</span>
+      <button type="button" class="language-option" data-lang="ru">RU</button>
+    </div>
+
+
     <a class="header-cta" href="contact.html">
-      Get in touch <span>↗</span>
+      <span data-i18n="getInTouch">Get in touch</span>
+      <span>↗</span>
     </a>
 
   </header>
@@ -88,23 +96,23 @@
 
       <div class="locations-hero-copy">
 
-        <p class="eyebrow">
+        <p class="eyebrow" data-i18n="locationsHeroEyebrow">
           TWO LOCATIONS · ONE BAKERY
         </p>
 
         <h1>
-          Find your<br>
-          <em>Bakery.</em>
+          <span data-i18n="locationsHeroTitle1">Find your</span><br>
+          <em data-i18n="locationsHeroTitle2">Bakery.</em>
         </h1>
 
-        <p>
+        <p data-i18n="locationsHeroDescription">
           Two places in Yerevan, bringing together
           your favourite pastries, coffee and
           little moments of enjoyment.
         </p>
 
         <a class="button button-outline" href="#our-locations">
-          FIND US IN YEREVAN <span>↓</span>
+          <span data-i18n="locationsHeroButton">FIND US IN YEREVAN</span> <span>↓</span>
         </a>
 
       </div>
@@ -122,8 +130,8 @@
 
 
       <div class="locations-hero-bottom">
-        <span>BAKERY · YEREVAN</span>
-        <span>COME SAY HELLO ↓</span>
+        <span data-i18n="locationsHeroBottom1">BAKERY · YEREVAN</span>
+        <span data-i18n="locationsHeroBottom2">COME SAY HELLO ↓</span>
       </div>
 
     </section>
@@ -137,16 +145,16 @@
 
       <div class="locations-heading">
 
-        <p class="eyebrow">
+        <p class="eyebrow" data-i18n="locationsHeadingEyebrow">
           WE LOOK FORWARD TO SEEING YOU
         </p>
 
         <h2>
-          Choose your<br>
-          <em>place.</em>
+          <span data-i18n="locationsHeadingTitle1">Choose your</span><br>
+          <em data-i18n="locationsHeadingTitle2">place.</em>
         </h2>
 
-        <p>
+        <p data-i18n="locationsHeadingDescription">
           Whether you're stopping by for coffee
           or picking up something sweet, there's
           a Bakery location waiting for you.
@@ -177,7 +185,7 @@
 
           <div class="location-card-content">
 
-            <p class="eyebrow">CAFE-BAKERY</p>
+            <p class="eyebrow" data-i18n="locationTumanyanType">CAFE-BAKERY</p>
 
             <h3>Tumanyan 18</h3>
 
@@ -188,9 +196,9 @@
 
             <div class="location-hours">
 
-              <span>OPENING HOURS</span>
+              <span data-i18n="openingHours">OPENING HOURS</span>
 
-              <strong>Daily</strong>
+              <strong data-i18n="daily">Daily</strong>
 
               <strong>08:00–01:00</strong>
 
@@ -203,7 +211,7 @@
               target="_blank"
               rel="noopener"
             >
-              GET DIRECTIONS <span>↗</span>
+              <span data-i18n="getDirections">GET DIRECTIONS</span> <span>↗</span>
             </a>
 
           </div>
@@ -231,7 +239,7 @@
 
           <div class="location-card-content">
 
-            <p class="eyebrow">PASTRY SHOP</p>
+            <p class="eyebrow" data-i18n="locationSebastiaType">PASTRY SHOP</p>
 
             <h3>Sebastia 78</h3>
 
@@ -242,9 +250,9 @@
 
             <div class="location-hours">
 
-              <span>OPENING HOURS</span>
+              <span data-i18n="openingHours">OPENING HOURS</span>
 
-              <strong>Daily</strong>
+              <strong data-i18n="daily">Daily</strong>
 
               <strong>10:00–22:00</strong>
 
@@ -257,7 +265,7 @@
               target="_blank"
               rel="noopener"
             >
-              GET DIRECTIONS <span>↗</span>
+              <span data-i18n="getDirections">GET DIRECTIONS</span> <span>↗</span>
             </a>
 
           </div>
@@ -276,17 +284,17 @@
 
     <section class="locations-message">
 
-      <p class="eyebrow">
+      <p class="eyebrow" data-i18n="locationsMessageEyebrow">
         YOUR NEXT FAVOURITE IS WAITING
       </p>
 
       <h2>
-        Make a little<br>
-        time for <em>Bakery.</em>
+        <span data-i18n="locationsMessageTitle1">Make a little</span><br>
+        <span data-i18n="locationsMessageTitle2">time for <em>Bakery.</em></span>
       </h2>
 
       <a class="button button-outline" href="menu.html">
-        EXPLORE OUR MENU <span>↗</span>
+        <span data-i18n="locationsMessageButton">EXPLORE OUR MENU</span> <span>↗</span>
       </a>
 
     </section>
@@ -300,16 +308,16 @@
 
       <div>
 
-        <p class="eyebrow">
+        <p class="eyebrow" data-i18n="locationsSocialEyebrow">
           FOLLOW ALONG
         </p>
 
         <h2>
-          Stay close<br>
-          to <em>Bakery.</em>
+          <span data-i18n="locationsSocialTitle1">Stay close</span><br>
+          <span data-i18n="locationsSocialTitle2">to <em>Bakery.</em></span>
         </h2>
 
-        <p>
+        <p data-i18n="locationsSocialDescription">
           Discover our products and follow
           what's happening at Bakery.
         </p>
@@ -320,7 +328,7 @@
           target="_blank"
           rel="noopener"
         >
-          FOLLOW ON INSTAGRAM <span>↗</span>
+          <span data-i18n="locationsSocialButton">FOLLOW ON INSTAGRAM</span> <span>↗</span>
         </a>
 
       </div>
@@ -353,17 +361,17 @@
         Bakery
       </a>
 
-      <span>CAFE & MORE · YEREVAN · SINCE 2020</span>
+      <span data-i18n="footerTagline">CAFE & MORE · YEREVAN · SINCE 2020</span>
 
     </div>
 
 
     <nav class="footer-nav">
-      <a href="index.html">Home</a>
-      <a href="menu.html">Menu</a>
-      <a href="about.html">Our story</a>
-      <a href="locations.html">Locations</a>
-      <a href="contact.html">Contact</a>
+      <a href="index.html" data-i18n="navHome">Home</a>
+      <a href="menu.html" data-i18n="navMenu">Menu</a>
+      <a href="about.html" data-i18n="navStory">Our story</a>
+      <a href="locations.html" data-i18n="navLocations">Locations</a>
+      <a href="contact.html" data-i18n="navContact">Contact</a>
 
       <a
         href="https://www.instagram.com/bakery_yerevan/"
@@ -377,9 +385,9 @@
 
     <div class="footer-bottom">
 
-      <span>© 2026 Bakery – Cafe & More</span>
+      <span data-i18n="footerCopyright">© 2026 Bakery – Cafe & More</span>
 
-      <a href="#top">Back to top ↑</a>
+      <a href="#top" data-i18n="backToTop">Back to top ↑</a>
 
     </div>
 
