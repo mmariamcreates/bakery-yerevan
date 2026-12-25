@@ -704,3 +704,100 @@ window.addEventListener("load", () => {
    07. WEBSITE LANGUAGE SYSTEM
    English / Russian
    ========================================== */
+const translations = {
+
+  en: {
+    announcement: "BAKERY – CAFE & MORE · YEREVAN",
+
+    navHome: "Home",
+    navMenu: "Menu",
+    navStory: "Our story",
+    navLocations: "Locations",
+    navContact: "Contact",
+    visitUs: "VISIT US",
+    getInTouch: "GET IN TOUCH",
+
+    openNavigation: "Open navigation",
+    closeNavigation: "Close navigation",
+    mainNavigation: "Main navigation",
+    chooseLanguage: "Choose language",
+
+    footerTagline: "CAFE & MORE · YEREVAN",
+    footerCopyright: "© 2026 BAKERY YEREVAN",
+    backToTop: "BACK TO TOP",
+
+    contactAnnouncement: "BAKERY – CAFE & MORE · YEREVAN",
+    contactHeaderButton: "FOLLOW US",
+
+    contactHeroEyebrow: "WE'D LOVE TO HEAR FROM YOU",
+    contactHeroTitle1: "LET'S",
+    contactHeroTitle2: "CONNECT.",
+    contactHeroDescription: "Questions, collaborations, or simply want to say hello? We'd love to hear from you.",
+    contactHeroButton: "SAY HELLO ON INSTAGRAM",
+
+    contactHeadingEyebrow: "FIND YOUR WAY TO US",
+    contactHeadingTitle1: "GOOD THINGS",
+    contactHeadingTitle2: "HAPPEN HERE.",
+
+    contactInstagramEyebrow: "FOLLOW OUR EVERYDAY",
+    contactLocationsEyebrow: "COME VISIT",
+    contactLocationsTitle: "Our Locations",
+    contactMenuEyebrow: "SOMETHING DELICIOUS",
+    contactMenuTitle: "Explore Our Menu",
+    contactMenuDescription: "Croissants, coffee, desserts & more",
+
+    contactClosingEyebrow: "BAKERY · CAFE & MORE · SINCE 2020",
+    contactClosingTitle1: "SEE YOU",
+    contactClosingTitle2: "SOON?",
+    contactClosingButton: "FIND YOUR BAKERY",
+    contactFooterNote: "MADE WITH LOVE & BUTTER."
+  },
+
+  ru: {
+    announcement: "BAKERY – КАФЕ И НЕ ТОЛЬКО · ЕРЕВАН",
+
+    navHome: "Главная",
+    navMenu: "Меню",
+    navStory: "О нас",
+    navLocations: "Адреса",
+    navContact: "Контакты",
+    visitUs: "ЖДЁМ ВАС",
+    getInTouch: "СВЯЗАТЬСЯ",
+
+    openNavigation: "Открыть меню",
+    closeNavigation: "Закрыть меню",
+    mainNavigation: "Главная навигация",
+    chooseLanguage: "Выбрать язык",
+
+    footerTagline: "КАФЕ И НЕ ТОЛЬКО · ЕРЕВАН",
+    footerCopyright: "© 2026 BAKERY YEREVAN",
+    backToTop: "НАВЕРХ",
+
+    contactAnnouncement: "BAKERY – КАФЕ И НЕ ТОЛЬКО · ЕРЕВАН",
+    contactHeaderButton: "МЫ В INSTAGRAM",
+
+    contactHeroEyebrow: "БУДЕМ РАДЫ ОБЩЕНИЮ",
+    contactHeroTitle1: "ДАВАЙТЕ",
+    contactHeroTitle2: "ОБЩАТЬСЯ.",
+    contactHeroDescription: "Есть вопросы, идеи для сотрудничества или просто хотите поздороваться? Мы будем рады вашему сообщению.",
+    contactHeroButton: "НАПИСАТЬ НАМ В INSTAGRAM",
+
+    contactHeadingEyebrow: "КАК НАС НАЙТИ",
+    contactHeadingTitle1: "ХОРОШИЕ МОМЕНТЫ",
+    contactHeadingTitle2: "НАЧИНАЮТСЯ ЗДЕСЬ.",
+
+    contactInstagramEyebrow: "НАША ЖИЗНЬ КАЖДЫЙ ДЕНЬ",
+    contactLocationsEyebrow: "ЗАХОДИТЕ В ГОСТИ",
+    contactLocationsTitle: "Наши адреса",
+    contactMenuEyebrow: "ЧТО-ТО ВКУСНОЕ",
+    contactMenuTitle: "Посмотрите наше меню",
+    contactMenuDescription: "Круассаны, кофе, десерты и многое другое",
+
+    contactClosingEyebrow: "BAKERY · КАФЕ И НЕ ТОЛЬКО · С 2020 ГОДА",
+    contactClosingTitle1: "ДО",
+    contactClosingTitle2: "СКОРОЙ ВСТРЕЧИ!",
+    contactClosingButton: "НАЙТИ НАШУ ПЕКАРНЮ",
+    contactFooterNote: "С ЛЮБОВЬЮ И СЛОЁНЫМ ТЕСТОМ."
+  }
+
+};
