@@ -700,4 +700,7 @@ window.addEventListener("load", () => {
 
 });
 
-
+/* ==========================================
+   07. WEBSITE LANGUAGE SYSTEM
+   English / Russian
+   ========================================== */
