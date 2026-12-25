@@ -750,7 +750,93 @@ const translations = {
     contactClosingTitle1: "SEE YOU",
     contactClosingTitle2: "SOON?",
     contactClosingButton: "FIND YOUR BAKERY",
-    contactFooterNote: "MADE WITH LOVE & BUTTER."
+    contactFooterNote: "MADE WITH LOVE & BUTTER.",
+
+    // HOMEPAGE
+    heroEyebrow: "FRESHLY BAKED IN YEREVAN",
+    heroBig: "BIG",
+    heroCroissants: "CROISSANTS.",
+    heroBigger: "BIGGER",
+    heroMoments: "MOMENTS.",
+    heroIntro: "A little more butter. A little more joy. A lot more flavour.",
+    heroButton: "DISCOVER OUR MENU",
+
+    croissantEyebrow: "A LITTLE MORE BUTTER",
+    croissantTitleLine1: "MADE TO",
+    croissantTitleLine2: "MAKE YOU SMILE.",
+    croissantDescription: "Golden, flaky, generous croissants made fresh with care and the finest ingredients.",
+    croissantButton: "EXPLORE OUR CROISSANTS",
+
+    signatureEyebrow: "OUR SIGNATURE COLLECTION",
+    signatureTitleLine1: "GOOD THINGS",
+    signatureTitleLine2: "COME IN",
+    signatureDescription: "From oversized croissants to carefully made coffee, discover the flavours that make us Bakery.",
+    signatureButton: "EXPLORE THE MENU",
+
+    storyBigEyebrow: "OUR SIGNATURE",
+    storyBigTitle1: "BIG",
+    storyBigTitle2: "CROISSANTS.",
+    storyBigDescription: "Generously filled, beautifully golden, and made for moments worth sharing.",
+    storyBigLink: "DISCOVER BIG CROISSANTS",
+
+    storyClassicEyebrow: "THE CLASSICS",
+    storyClassicTitle1: "A LITTLE",
+    storyClassicTitle2: "PERFECTION.",
+    storyClassicDescription: "Timeless croissants with delicate layers, crisp edges, and a soft, buttery heart.",
+    storyClassicLink: "EXPLORE CLASSIC CROISSANTS",
+
+    storyCoffeeEyebrow: "YOUR DAILY RITUAL",
+    storyCoffeeTitle1: "BIG",
+    storyCoffeeTitle2: "COFFEE.",
+    storyCoffeeDescription: "Thoughtfully prepared coffee, made to accompany your favourite Bakery moments.",
+    storyCoffeeLink: "DISCOVER OUR COFFEE",
+
+    storyDessertEyebrow: "SOMETHING SWEET",
+    storyDessertTitle1: "SWEET",
+    storyDessertTitle2: "MOMENTS.",
+    storyDessertDescription: "A little indulgence, a little joy, and something delicious for every day.",
+    storyDessertLink: "EXPLORE DESSERTS",
+
+    storyDrinksEyebrow: "SIP SOMETHING GOOD",
+    storyDrinksTitle1: "FRESH",
+    storyDrinksTitle2: "FEELINGS.",
+    storyDrinksDescription: "Refreshing drinks and bright flavours to make every moment a little better.",
+    storyDrinksLink: "DISCOVER OUR DRINKS",
+
+    manifestoEyebrow: "OUR WAY OF THINKING",
+    manifestoTitle1: "GOOD FOOD.",
+    manifestoTitle2: "GOOD MOOD.",
+    manifestoDescription: "We believe the little things make life special. Freshly baked treats, good coffee, and moments shared.",
+
+    filmEyebrow: "A TASTE OF BAKERY",
+    filmTitle1: "MORE THAN",
+    filmTitle2: "A BAKERY.",
+    filmDescription: "A place for good food, warm moments, and everyday rituals.",
+    filmFooterDescription: "Made with care in Yerevan.",
+    filmButton: "GET TO KNOW US",
+
+    aboutEyebrow: "OUR STORY",
+    aboutTitle1: "MADE WITH",
+    aboutTitle2: "LOVE.",
+    aboutDescription1: "Bakery is a place where good ingredients, thoughtful craft, and a love for little moments come together.",
+    aboutDescription2: "From our first croissant to your everyday coffee, we're happy to be part of your day.",
+    aboutButton: "READ OUR STORY",
+
+    galleryEyebrow: "LITTLE MOMENTS",
+    galleryTitle1: "A LOOK",
+    galleryTitle2: "INSIDE.",
+    galleryDescription: "A glimpse of the flavours, details, and moments that make Bakery special.",
+    galleryButton: "FOLLOW OUR JOURNEY",
+
+    visitEyebrow: "COME FIND US",
+    visitTitle1: "YOUR NEXT",
+    visitTitle2: "FAVOURITE SPOT.",
+    visitDescription: "Two locations in Yerevan, ready to welcome you.",
+    locationTumanyanType: "OUR CITY CENTRE BAKERY",
+    locationTumanyanHours: "DAILY · 09:00–23:00",
+    locationSebastiaType: "OUR SEBASTIA BAKERY",
+    locationSebastiaHours: "DAILY · 09:00–23:00",
+    visitButton: "VIEW ALL LOCATIONS"
   },
 
   ru: {
@@ -797,7 +883,93 @@ const translations = {
     contactClosingTitle1: "ДО",
     contactClosingTitle2: "СКОРОЙ ВСТРЕЧИ!",
     contactClosingButton: "НАЙТИ НАШУ ПЕКАРНЮ",
-    contactFooterNote: "С ЛЮБОВЬЮ И СЛОЁНЫМ ТЕСТОМ."
+    contactFooterNote: "С ЛЮБОВЬЮ И СЛОЁНЫМ ТЕСТОМ.",
+
+    // HOMEPAGE
+    heroEyebrow: "СВЕЖАЯ ВЫПЕЧКА В ЕРЕВАНЕ",
+    heroBig: "БОЛЬШИЕ",
+    heroCroissants: "КРУАССАНЫ.",
+    heroBigger: "БОЛЬШЕ",
+    heroMoments: "ЯРКИХ МОМЕНТОВ.",
+    heroIntro: "Чуть больше масла. Чуть больше радости. Намного больше вкуса.",
+    heroButton: "ОТКРЫТЬ МЕНЮ",
+
+    croissantEyebrow: "НЕМНОГО БОЛЬШЕ СЛИВОЧНОГО МАСЛА",
+    croissantTitleLine1: "СОЗДАНЫ,",
+    croissantTitleLine2: "ЧТОБЫ РАДОВАТЬ.",
+    croissantDescription: "Румяные, хрустящие и щедрые круассаны, которые мы готовим с заботой и из лучших ингредиентов.",
+    croissantButton: "НАШИ КРУАССАНЫ",
+
+    signatureEyebrow: "НАША ФИРМЕННАЯ КОЛЛЕКЦИЯ",
+    signatureTitleLine1: "ВО ВСЁМ",
+    signatureTitleLine2: "ЕСТЬ ВКУС",
+    signatureDescription: "От больших круассанов до ароматного кофе — откройте для себя вкусы Bakery.",
+    signatureButton: "ОТКРЫТЬ МЕНЮ",
+
+    storyBigEyebrow: "НАША ГОРДОСТЬ",
+    storyBigTitle1: "БОЛЬШИЕ",
+    storyBigTitle2: "КРУАССАНЫ.",
+    storyBigDescription: "Щедрая начинка, золотистая корочка и удовольствие, которым хочется делиться.",
+    storyBigLink: "БОЛЬШИЕ КРУАССАНЫ",
+
+    storyClassicEyebrow: "НЕПРЕХОДЯЩАЯ КЛАССИКА",
+    storyClassicTitle1: "МАЛЕНЬКОЕ",
+    storyClassicTitle2: "СОВЕРШЕНСТВО.",
+    storyClassicDescription: "Классические круассаны с тонкими хрустящими слоями и нежной сливочной серединкой.",
+    storyClassicLink: "КЛАССИЧЕСКИЕ КРУАССАНЫ",
+
+    storyCoffeeEyebrow: "ВАШ ЕЖЕДНЕВНЫЙ РИТУАЛ",
+    storyCoffeeTitle1: "БОЛЬШОЙ",
+    storyCoffeeTitle2: "КОФЕ.",
+    storyCoffeeDescription: "Внимательно приготовленный кофе для ваших любимых моментов в Bakery.",
+    storyCoffeeLink: "НАШ КОФЕ",
+
+    storyDessertEyebrow: "ЧТО-ТО СЛАДКОЕ",
+    storyDessertTitle1: "СЛАДКИЕ",
+    storyDessertTitle2: "МОМЕНТЫ.",
+    storyDessertDescription: "Немного удовольствия, немного радости и что-нибудь вкусное на каждый день.",
+    storyDessertLink: "НАШИ ДЕСЕРТЫ",
+
+    storyDrinksEyebrow: "ВРЕМЯ ОСВЕЖИТЬСЯ",
+    storyDrinksTitle1: "СВЕЖИЕ",
+    storyDrinksTitle2: "ВПЕЧАТЛЕНИЯ.",
+    storyDrinksDescription: "Освежающие напитки и яркие вкусы, которые делают каждый момент приятнее.",
+    storyDrinksLink: "НАШИ НАПИТКИ",
+
+    manifestoEyebrow: "НАША ФИЛОСОФИЯ",
+    manifestoTitle1: "ВКУСНАЯ ЕДА.",
+    manifestoTitle2: "ХОРОШЕЕ НАСТРОЕНИЕ.",
+    manifestoDescription: "Мы верим, что жизнь состоит из маленьких радостей: свежей выпечки, хорошего кофе и моментов, проведённых вместе.",
+
+    filmEyebrow: "ВКУС BAKERY",
+    filmTitle1: "БОЛЬШЕ,",
+    filmTitle2: "ЧЕМ ПЕКАРНЯ.",
+    filmDescription: "Место для вкусной еды, тёплых встреч и любимых ежедневных ритуалов.",
+    filmFooterDescription: "С заботой приготовлено в Ереване.",
+    filmButton: "ПОЗНАКОМИТЬСЯ С НАМИ",
+
+    aboutEyebrow: "НАША ИСТОРИЯ",
+    aboutTitle1: "СОЗДАНО",
+    aboutTitle2: "С ЛЮБОВЬЮ.",
+    aboutDescription1: "Bakery — место, где встречаются качественные ингредиенты, мастерство и любовь к маленьким радостям.",
+    aboutDescription2: "От первого круассана до вашего ежедневного кофе — мы рады быть частью вашего дня.",
+    aboutButton: "НАША ИСТОРИЯ",
+
+    galleryEyebrow: "МАЛЕНЬКИЕ МОМЕНТЫ",
+    galleryTitle1: "ЗАГЛЯНИТЕ",
+    galleryTitle2: "ВНУТРЬ.",
+    galleryDescription: "Вкусы, детали и моменты, которые делают Bakery особенным местом.",
+    galleryButton: "СЛЕДИТЬ ЗА НАМИ",
+
+    visitEyebrow: "ЗАХОДИТЕ В ГОСТИ",
+    visitTitle1: "ВАШЕ НОВОЕ",
+    visitTitle2: "ЛЮБИМОЕ МЕСТО.",
+    visitDescription: "Два адреса в Ереване, где вас всегда рады видеть.",
+    locationTumanyanType: "НАША ПЕКАРНЯ В ЦЕНТРЕ ГОРОДА",
+    locationTumanyanHours: "ЕЖЕДНЕВНО · 09:00–23:00",
+    locationSebastiaType: "НАША ПЕКАРНЯ НА СЕБАСТИИ",
+    locationSebastiaHours: "ЕЖЕДНЕВНО · 09:00–23:00",
+    visitButton: "ВСЕ НАШИ АДРЕСА"
   }
 
 };
