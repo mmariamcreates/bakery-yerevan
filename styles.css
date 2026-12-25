@@ -4671,3 +4671,20 @@ body:has(.hero-christmas) .site-header .wordmark {
   background: var(--dark);
   color: var(--cream);
 }
+/* CONTACT PAGE — HEADER LAYOUT */
+.contact-page .site-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.contact-page .language-switch {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.contact-page .header-cta {
+  display: inline-flex;
+  flex-shrink: 0;
+}
