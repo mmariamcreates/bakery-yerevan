@@ -1241,7 +1241,61 @@ visitButton: "ВСЕ НАШИ АДРЕСА",
     closingEyebrow: "НЕМНОГО БОЛЬШЕ РАДОСТИ",
     closingTitle1: "ХОРОШИЙ ВКУС",
     closingTitle2: "НАЧИНАЕТСЯ ЗДЕСЬ.",
-    closingButton: "НАЙТИ НАШУ ПЕКАРНЮ"
+    
+closingButton: "НАЙТИ НАШУ ПЕКАРНЮ",
+
+    // MENU PRODUCT NAMES
+    productNames: {
+      "Big Pistachio Croissant": "Большой фисташковый круассан",
+      "Choco Royale": "Шоко Рояль",
+      "Chocolate & Vanilla Dream": "Шоколадно-ванильная мечта",
+      "Christmas Big Croissant": "Большой рождественский круассан",
+      "Nutella Big Croissant": "Большой круассан с Нутеллой",
+      "Raffaello and Bueno Mixed Big Croissant": "Большой круассан Рафаэлло и Буэно",
+      "Strawberry & Chocolate Big Croissant": "Большой круассан с клубникой и шоколадом",
+
+      "Regular-Size Nutella Croissant": "Классический круассан с Нутеллой",
+      "Regular-Size Pistachio Croissant": "Классический фисташковый круассан",
+      "Croissant with Raisins": "Круассан с изюмом",
+      "Valentine Croissant": "Валентинов круассан",
+
+      "Croissant Rolls": "Круассан-роллы",
+
+      "Big Coffee": "Большой кофе",
+      "Big Creamy Coffee": "Большой сливочный кофе",
+      "Big Cappuccino": "Большой капучино",
+      "Cappuccino with Milk Foam": "Капучино с молочной пенкой",
+      "Classic Black Coffee": "Классический чёрный кофе",
+      "Classic Cappuccino with Latte": "Классический капучино с латте",
+      "Iced Big Cappuccino": "Большой холодный капучино",
+
+      "Berry Lemonade": "Ягодный лимонад",
+      "Big Lemonade": "Большой лимонад",
+      "Big Aperol Spritz": "Большой Апероль Шприц",
+      "Extra Large Bubble Tea": "Очень большой бабл-ти",
+      "Giant Citrus Lemonade": "Огромный цитрусовый лимонад",
+      "Hot Chocolate with Marshmallows": "Горячий шоколад с маршмеллоу",
+
+      "Almond Corpus Cake": "Миндальный пирог Corpus",
+      "Apricot Corpus Cake": "Абрикосовый пирог Corpus",
+      "Banana Corpus Cake": "Банановый пирог Corpus",
+      "Cheese Corpus Cake": "Сырный пирог Corpus",
+      "Coffee Corpus Cake": "Кофейный пирог Corpus",
+      "Mango Corpus Cake": "Манговый пирог Corpus",
+      "Marakuya Corpus Cake": "Пирог Corpus с маракуйей",
+      "Pear Corpus Cake": "Грушевый пирог Corpus",
+      "Pistachio Corpus Cake": "Фисташковый пирог Corpus",
+      "Pumpkin Corpus Cake": "Тыквенный пирог Corpus",
+      "Raspberry Corpus Cake": "Малиновый пирог Corpus",
+      "Christmas Bauble Cake – Green Edition": "Рождественский десерт-шар · Зелёный",
+      "Christmas Bauble Cake – Red Edition": "Рождественский десерт-шар · Красный",
+      "Red Velvet Love Mousse": "Мусс Красный бархат",
+      "Valentine's Pink Raspberry Mousse": "Розовый малиновый мусс ко Дню влюблённых",
+      "San Sebastian Cheesecake": "Чизкейк Сан-Себастьян",
+      "Strawberry Crepe": "Креп с клубникой",
+      "Honey Cake": "Медовик"
+    }
+
 
   }
 
