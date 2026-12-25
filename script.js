@@ -836,7 +836,64 @@ const translations = {
     locationTumanyanHours: "DAILY · 09:00–23:00",
     locationSebastiaType: "OUR SEBASTIA BAKERY",
     locationSebastiaHours: "DAILY · 09:00–23:00",
-    visitButton: "VIEW ALL LOCATIONS"
+    
+visitButton: "VIEW ALL LOCATIONS",
+
+    // ABOUT PAGE
+    aboutHeroEyebrow: "MORE THAN A BAKERY",
+    aboutHeroTitle1: "A STORY",
+    aboutHeroTitle2: "MADE WITH LOVE.",
+    aboutHeroDescription: "A place built around good food, thoughtful craft, and the joy of everyday moments.",
+    aboutHeroNote: "BAKED FRESH · SHARED WITH LOVE",
+    aboutImageCaption: "A LITTLE TASTE OF BAKERY",
+    aboutHeroBottom1: "OUR STORY",
+    aboutHeroBottom2: "YEREVAN · EST. 2020",
+
+    beginningEyebrow: "WHERE IT ALL BEGAN",
+    beginningLabel: "01 / THE BEGINNING",
+    beginningTitle1: "IT STARTED",
+    beginningTitle2: "WITH A SIMPLE IDEA.",
+    beginningText1: "We wanted to create more than a bakery.",
+    beginningText2: "A place where the smell of fresh croissants, a good cup of coffee, and warm hospitality come together.",
+    beginningText3: "That idea became Bakery — a place to pause, enjoy, and share something good.",
+    beginningMenuLink: "DISCOVER OUR MENU",
+
+    signatureEyebrow: "MADE WITH CARE",
+    signatureTitle1: "OUR LOVE",
+    signatureTitle2: "FOR THE",
+    signatureTitle3: "LITTLE DETAILS.",
+    signatureDescription: "From the first layer of pastry to the final cup of coffee, every detail matters.",
+    signatureButton: "EXPLORE OUR MENU",
+
+    collectionEyebrow: "A LITTLE SOMETHING FOR EVERYONE",
+    collectionTitle1: "MADE TO",
+    collectionTitle2: "BE ENJOYED.",
+    collectionDescription: "Discover the favourites that bring people together at Bakery.",
+    collectionBigCroissants: "BIG CROISSANTS",
+    collectionCoffee: "COFFEE",
+    collectionDesserts: "DESSERTS",
+    collectionDrinks: "DRINKS",
+    collectionFooterLink: "VIEW THE FULL MENU",
+
+    aboutFilmEyebrow: "A GLIMPSE INTO OUR WORLD",
+    aboutFilmTitle1: "THE BAKERY",
+    aboutFilmTitle2: "FEELING.",
+    aboutFilmDescription: "Freshly made, thoughtfully served, and always better when shared.",
+    aboutFilmCaption1: "MADE FRESH EVERY DAY",
+    aboutFilmCaption2: "A PLACE TO ENJOY THE LITTLE THINGS",
+
+    aboutManifestoEyebrow: "WHAT WE BELIEVE",
+    aboutManifestoTitle1: "GOOD FOOD",
+    aboutManifestoTitle2: "BRINGS US TOGETHER.",
+    aboutManifestoDescription: "We believe in the beauty of simple pleasures: fresh pastry, good coffee, and time well spent.",
+
+    aboutVisitEyebrow: "COME BE PART OF OUR STORY",
+    aboutVisitTitle1: "WE'LL SAVE",
+    aboutVisitTitle2: "YOU A SEAT.",
+    aboutVisitDescription: "Find your nearest Bakery and make yourself at home.",
+    aboutVisitButton: "FIND OUR LOCATIONS",
+    aboutVisitCaption: "TWO LOCATIONS · YEREVAN"
+
   },
 
   ru: {
@@ -969,7 +1026,64 @@ const translations = {
     locationTumanyanHours: "ЕЖЕДНЕВНО · 09:00–23:00",
     locationSebastiaType: "НАША ПЕКАРНЯ НА СЕБАСТИИ",
     locationSebastiaHours: "ЕЖЕДНЕВНО · 09:00–23:00",
-    visitButton: "ВСЕ НАШИ АДРЕСА"
+    
+visitButton: "ВСЕ НАШИ АДРЕСА",
+
+    // ABOUT PAGE
+    aboutHeroEyebrow: "БОЛЬШЕ, ЧЕМ ПРОСТО ПЕКАРНЯ",
+    aboutHeroTitle1: "ИСТОРИЯ,",
+    aboutHeroTitle2: "СОЗДАННАЯ С ЛЮБОВЬЮ.",
+    aboutHeroDescription: "Место, созданное с любовью к хорошей еде, мастерству и маленьким радостям каждого дня.",
+    aboutHeroNote: "СВЕЖАЯ ВЫПЕЧКА · С ЛЮБОВЬЮ",
+    aboutImageCaption: "НЕМНОГО АТМОСФЕРЫ BAKERY",
+    aboutHeroBottom1: "НАША ИСТОРИЯ",
+    aboutHeroBottom2: "ЕРЕВАН · С 2020 ГОДА",
+
+    beginningEyebrow: "С ЧЕГО ВСЁ НАЧАЛОСЬ",
+    beginningLabel: "01 / НАЧАЛО",
+    beginningTitle1: "ВСЁ НАЧАЛОСЬ",
+    beginningTitle2: "С ПРОСТОЙ ИДЕИ.",
+    beginningText1: "Мы хотели создать нечто большее, чем просто пекарню.",
+    beginningText2: "Место, где аромат свежих круассанов, хорошего кофе и тёплое гостеприимство становятся одним целым.",
+    beginningText3: "Так появилась Bakery — место, где можно остановиться, насладиться моментом и разделить что-то вкусное.",
+    beginningMenuLink: "ОТКРЫТЬ НАШЕ МЕНЮ",
+
+    signatureEyebrow: "СОЗДАНО С ЗАБОТОЙ",
+    signatureTitle1: "НАША ЛЮБОВЬ",
+    signatureTitle2: "К",
+    signatureTitle3: "МЕЛОЧАМ.",
+    signatureDescription: "От первого слоя теста до последней чашки кофе — каждая деталь имеет значение.",
+    signatureButton: "ОТКРЫТЬ МЕНЮ",
+
+    collectionEyebrow: "ЧТО-ТО ВКУСНОЕ ДЛЯ КАЖДОГО",
+    collectionTitle1: "СОЗДАНО",
+    collectionTitle2: "ДЛЯ УДОВОЛЬСТВИЯ.",
+    collectionDescription: "Откройте для себя любимые вкусы, которые объединяют гостей Bakery.",
+    collectionBigCroissants: "БОЛЬШИЕ КРУАССАНЫ",
+    collectionCoffee: "КОФЕ",
+    collectionDesserts: "ДЕСЕРТЫ",
+    collectionDrinks: "НАПИТКИ",
+    collectionFooterLink: "ВСЁ МЕНЮ",
+
+    aboutFilmEyebrow: "НЕМНОГО О НАШЕМ МИРЕ",
+    aboutFilmTitle1: "АТМОСФЕРА",
+    aboutFilmTitle2: "BAKERY.",
+    aboutFilmDescription: "Свежеприготовлено, с заботой подано и ещё вкуснее в хорошей компании.",
+    aboutFilmCaption1: "СВЕЖАЯ ВЫПЕЧКА КАЖДЫЙ ДЕНЬ",
+    aboutFilmCaption2: "МЕСТО ДЛЯ МАЛЕНЬКИХ РАДОСТЕЙ",
+
+    aboutManifestoEyebrow: "ВО ЧТО МЫ ВЕРИМ",
+    aboutManifestoTitle1: "ВКУСНАЯ ЕДА",
+    aboutManifestoTitle2: "ОБЪЕДИНЯЕТ.",
+    aboutManifestoDescription: "Мы верим в простые радости: свежую выпечку, хороший кофе и время, проведённое вместе.",
+
+    aboutVisitEyebrow: "СТАНЬТЕ ЧАСТЬЮ НАШЕЙ ИСТОРИИ",
+    aboutVisitTitle1: "МЫ",
+    aboutVisitTitle2: "ВАС ЖДЁМ.",
+    aboutVisitDescription: "Найдите ближайшую Bakery и почувствуйте себя как дома.",
+    aboutVisitButton: "НАШИ АДРЕСА",
+    aboutVisitCaption: "ДВА АДРЕСА · ЕРЕВАН"
+
   }
 
 };
