@@ -63,17 +63,23 @@
 
 
     <nav class="main-nav" id="main-navigation">
-      <a href="index.html">Home</a>
-      <a href="menu.html" class="active">Menu</a>
-      <a href="about.html">Our story</a>
-      <a href="locations.html">Locations</a>
-      <a href="contact.html">Contact</a>
-    </nav>
+  <a href="index.html" data-i18n="navHome">Home</a>
+  <a href="menu.html" class="active" data-i18n="navMenu">Menu</a>
+  <a href="about.html" data-i18n="navStory">Our story</a>
+  <a href="locations.html" data-i18n="navLocations">Locations</a>
+  <a href="contact.html" data-i18n="navContact">Contact</a>
+</nav>
 
+<div class="language-switch" aria-label="Choose language">
+  <button type="button" class="language-option active" data-lang="en">EN</button>
+  <span>|</span>
+  <button type="button" class="language-option" data-lang="ru">RU</button>
+</div>
 
-    <a class="header-cta" href="locations.html">
-      Visit us <span>↗</span>
-    </a>
+<a class="header-cta" href="locations.html">
+  <span data-i18n="visitUs">Visit us</span>
+  <span>↗</span>
+</a>
 
   </header>
 
