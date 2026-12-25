@@ -72,14 +72,30 @@ function renderProducts(filter = "all") {
 
     const title = document.createElement("h3");
 
-    title.textContent = product.name || "Bakery favourite";
+    const language = window.currentBakeryLanguage || "en";
+
+title.textContent =
+  language === "ru"
+    ? (translations.ru.productNames?.[product.name] || product.name)
+    : product.name;
 
 
     const category = document.createElement("span");
 
-    category.textContent = (product.category || "other")
-      .replaceAll("-", " ");
+    const categoryKeys = {
+  "big-croissants": "categoryBigCroissants",
+  "classic-croissants": "categoryClassicCroissants",
+  "croissant-rolls": "categoryCroissantRolls",
+  "coffee": "categoryCoffee",
+  "drinks": "categoryDrinks",
+  "desserts": "categoryDesserts"
+};
 
+const categoryKey = categoryKeys[product.category];
+
+category.textContent = categoryKey
+  ? (translations[language][categoryKey] || product.category)
+  : (product.category || "other").replaceAll("-", " ");
 
     meta.append(title, category);
 
@@ -1363,6 +1379,10 @@ function applyLanguage(language) {
 
   // Remember selected language across pages.
   localStorage.setItem("bakery-language", selectedLanguage);
+   // Refresh menu products in the selected language.
+if (grid) {
+  renderProducts();
+}
 
   // Make selected language available to other functions.
   window.currentBakeryLanguage = selectedLanguage;
