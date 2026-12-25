@@ -925,6 +925,54 @@ visitButton: "VIEW ALL LOCATIONS",
     locationsSocialDescription: "Follow us for fresh bakes, coffee moments, and a little everyday inspiration.",
     locationsSocialButton: "FOLLOW US ON INSTAGRAM"
 
+    
+    // MENU PAGE
+    menuEyebrow: "FRESHLY BAKED, EVERY DAY",
+    menuTitle1: "A MENU",
+    menuTitle2: "MADE TO LOVE.",
+    menuDescription: "Discover our signature croissants, carefully made coffee, refreshing drinks, and something sweet for every moment.",
+    menuHeroNote: "MADE FRESH · SERVED WITH LOVE",
+
+    orbitBigCroissants: "Big Croissants",
+    orbitClassicCroissants: "Classic Croissants",
+    orbitCroissantRolls: "Croissant Rolls",
+    orbitCoffee: "Big Coffee",
+    orbitDesserts: "Desserts",
+    orbitLemonades: "Lemonades",
+    orbitBubbleTea: "Bubble Tea",
+    orbitFavourites: "Our Favourites",
+    orbitBrand: "BAKERY · YEREVAN",
+    orbitTitle1: "A LITTLE",
+    orbitTitle2: "SOMETHING",
+    orbitDescription: "Find your next favourite.",
+
+    lemonadeMadeTo: "MADE TO",
+    lemonadeShare: "REFRESH.",
+    lemonadeTitle: "A LITTLE SIP OF JOY",
+
+    menuHeroBottom1: "FRESHLY MADE EVERY DAY",
+    menuHeroBottom2: "GOOD THINGS ARE WAITING",
+
+    catalogEyebrow: "THE BAKERY COLLECTION",
+    catalogTitle1: "FIND YOUR",
+    catalogTitle2: "FAVOURITE.",
+    catalogDescription: "Explore our selection of freshly made favourites.",
+
+    categoryAll: "All",
+    categoryBigCroissants: "Big Croissants",
+    categoryClassicCroissants: "Classic Croissants",
+    categoryCroissantRolls: "Croissant Rolls",
+    categoryCoffee: "Coffee",
+    categoryDrinks: "Drinks",
+    categoryDesserts: "Desserts",
+
+    catalogNote: "MADE FRESH · ENJOY EVERY MOMENT",
+
+    closingEyebrow: "A LITTLE MORE JOY",
+    closingTitle1: "GOOD TASTE",
+    closingTitle2: "STARTS HERE.",
+    closingButton: "FIND YOUR BAKERY"
+
 
   },
 
@@ -1146,6 +1194,54 @@ visitButton: "ВСЕ НАШИ АДРЕСА",
     locationsSocialTitle2: "РАДОСТИ КАЖДЫЙ ДЕНЬ.",
     locationsSocialDescription: "Следите за нами: свежая выпечка, моменты с кофе и немного вдохновения на каждый день.",
     locationsSocialButton: "МЫ В INSTAGRAM"
+
+    
+    // MENU PAGE
+    menuEyebrow: "СВЕЖАЯ ВЫПЕЧКА КАЖДЫЙ ДЕНЬ",
+    menuTitle1: "МЕНЮ,",
+    menuTitle2: "В КОТОРОЕ ВЛЮБЛЯЮТСЯ.",
+    menuDescription: "Откройте для себя наши фирменные круассаны, ароматный кофе, освежающие напитки и сладости для любого момента.",
+    menuHeroNote: "СВЕЖЕЕ КАЖДЫЙ ДЕНЬ · С ЛЮБОВЬЮ",
+
+    orbitBigCroissants: "Большие круассаны",
+    orbitClassicCroissants: "Классические круассаны",
+    orbitCroissantRolls: "Круассан-роллы",
+    orbitCoffee: "Большой кофе",
+    orbitDesserts: "Десерты",
+    orbitLemonades: "Лимонады",
+    orbitBubbleTea: "Бабл-ти",
+    orbitFavourites: "Наши фавориты",
+    orbitBrand: "BAKERY · ЕРЕВАН",
+    orbitTitle1: "ЧТО-ТО",
+    orbitTitle2: "ОСОБЕННОЕ",
+    orbitDescription: "Найдите свой новый любимый вкус.",
+
+    lemonadeMadeTo: "СОЗДАНЫ,",
+    lemonadeShare: "ЧТОБЫ ОСВЕЖАТЬ.",
+    lemonadeTitle: "ГЛОТОК РАДОСТИ",
+
+    menuHeroBottom1: "СВЕЖЕЕ КАЖДЫЙ ДЕНЬ",
+    menuHeroBottom2: "ВАС ЖДЁТ ЧТО-ТО ВКУСНОЕ",
+
+    catalogEyebrow: "КОЛЛЕКЦИЯ BAKERY",
+    catalogTitle1: "НАЙДИТЕ",
+    catalogTitle2: "СВОЙ ЛЮБИМЫЙ ВКУС.",
+    catalogDescription: "Откройте для себя нашу коллекцию любимых угощений.",
+
+    categoryAll: "Всё",
+    categoryBigCroissants: "Большие круассаны",
+    categoryClassicCroissants: "Классические круассаны",
+    categoryCroissantRolls: "Круассан-роллы",
+    categoryCoffee: "Кофе",
+    categoryDrinks: "Напитки",
+    categoryDesserts: "Десерты",
+
+    catalogNote: "СВЕЖАЯ ВЫПЕЧКА · НАСЛАЖДАЙТЕСЬ МОМЕНТОМ",
+
+    closingEyebrow: "НЕМНОГО БОЛЬШЕ РАДОСТИ",
+    closingTitle1: "ХОРОШИЙ ВКУС",
+    closingTitle2: "НАЧИНАЕТСЯ ЗДЕСЬ.",
+    closingButton: "НАЙТИ НАШУ ПЕКАРНЮ"
 
   }
 
