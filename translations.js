@@ -185,7 +185,13 @@ productRegularPistachio: "Regular-Size Pistachio Croissant",
 productRaisinCroissant: "Croissant with Raisins",
 productValentineCroissant: "Valentine Croissant",
 productCroissantRolls: "Croissant Rolls",
-
+productBigCoffee: "Big Coffee",
+productBigCreamyCoffee: "Big Creamy Coffee",
+productBigCappuccino: "Big Cappuccino",
+productCappuccinoMilkFoam: "Cappuccino with Milk Foam",
+productClassicBlackCoffee: "Classic Black Coffee",
+productClassicCappuccinoLatte: "Classic Cappuccino with Latte",
+productIcedBigCappuccino: "Iced Big Cappuccino",
   },
 
   ru: {
@@ -368,7 +374,13 @@ productRegularPistachio: "Круассан с фисташкой — класс�
 productRaisinCroissant: "Круассан с изюмом",
 productValentineCroissant: "Круассан ко Дню святого Валентина",
 productCroissantRolls: "Круассан-роллы",
-
+productBigCoffee: "Большой кофе",
+productBigCreamyCoffee: "Большой кофе с нежной пенкой",
+productBigCappuccino: "Большой капучино",
+productCappuccinoMilkFoam: "Капучино с молочной пенкой",
+productClassicBlackCoffee: "Классический чёрный кофе",
+productClassicCappuccinoLatte: "Классический капучино с латте",
+productIcedBigCappuccino: "Большой айс-капучино",
   }
 
 };
