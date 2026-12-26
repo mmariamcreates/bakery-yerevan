@@ -89,6 +89,9 @@ locationTumanyanHours: "Daily · 08:00–01:00",
 locationSebastiaType: "PASTRY SHOP",
 locationSebastiaHours: "Daily · 10:00–22:00",
 visitButton: "Explore our locations",
+completeMenuButton: "View the complete menu",
+everyVisitStory: "Every visit has its own little story.",
+getToKnowUs: "Get to know us",
 backToTop: "Back to top"
   },
 
@@ -176,6 +179,9 @@ locationTumanyanHours: "Ежедневно · 08:00–01:00",
 locationSebastiaType: "МАГАЗИН ВЫПЕЧКИ",
 locationSebastiaHours: "Ежедневно · 10:00–22:00",
 visitButton: "ПОСМОТРЕТЬ НАШИ АДРЕСА",
+completeMenuButton: "ПОСМОТРЕТЬ ПОЛНОЕ МЕНЮ",
+everyVisitStory: "Каждый визит — это своя маленькая история.",
+getToKnowUs: "ПОЗНАКОМИТЬСЯ С НАМИ",
 backToTop: "Наверх"
   }
 
