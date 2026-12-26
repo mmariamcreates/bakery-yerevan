@@ -29,7 +29,7 @@ heroButton: "EXPLORE OUR MENU",
     navStory: "Наша история",
     navLocations: "Адреса",
     navContact: "Контакты",
-    visitUs: "К нам"
+    visitUs: "К нам",
    heroEyebrow: "BAKERY · КАФЕ И НЕ ТОЛЬКО · ЕРЕВАН",
 heroBig: "БОЛЬШИЕ",
 heroCroissants: "КРУАССАНЫ.",
