@@ -153,6 +153,22 @@ lemonadeTitle: "THE BIG BERRY LEMONADE",
 
 menuHeroBottom1: "THE BAKERY COLLECTION",
 menuHeroBottom2: "EXPLORE BELOW ↓",
+     
+catalogEyebrow: "SOMETHING FOR EVERY CRAVING",
+catalogTitle1: "Find your",
+catalogTitle2: "favourite.",
+catalogDescription: "Explore our collection of pastries, drinks and desserts, prepared for your little moments of enjoyment.",
+
+categoryAll: "All favourites",
+categoryBigCroissants: "Big Croissants",
+categoryClassicCroissants: "Classic Croissants",
+categoryCroissantRolls: "Croissant Rolls",
+categoryCoffee: "Coffee",
+categoryDrinks: "Drinks",
+categoryDesserts: "Desserts",
+
+catalogNote: "Visit us in Yerevan and discover your next favourite.",
+
 
 
   },
@@ -305,6 +321,22 @@ lemonadeTitle: "БОЛЬШОЙ ЯГОДНЫЙ ЛИМОНАД",
 
 menuHeroBottom1: "КОЛЛЕКЦИЯ BAKERY",
 menuHeroBottom2: "ОТКРОЙТЕ НИЖЕ ↓",
+     
+catalogEyebrow: "ЧТО-НИБУДЬ ДЛЯ КАЖДОГО",
+catalogTitle1: "Найдите свой",
+catalogTitle2: "любимый вкус.",
+catalogDescription: "Откройте для себя нашу коллекцию выпечки, напитков и десертов, созданных для ваших маленьких радостей.",
+
+categoryAll: "Всё самое любимое",
+categoryBigCroissants: "Большие круассаны",
+categoryClassicCroissants: "Классические круассаны",
+categoryCroissantRolls: "Круассан-роллы",
+categoryCoffee: "Кофе",
+categoryDrinks: "Напитки",
+categoryDesserts: "Десерты",
+
+catalogNote: "Загляните к нам в Ереване и откройте для себя новый любимый вкус.",
+
 
 
   }
