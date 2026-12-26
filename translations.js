@@ -333,7 +333,7 @@ catalogTitle1: "Найдите свой",
 catalogTitle2: "любимый вкус.",
 catalogDescription: "Откройте для себя нашу коллекцию выпечки, напитков и десертов, созданных для ваших маленьких радостей.",
 
-categoryAll: "Всё самое любимое",
+categoryAll: "Все вкусности",
 categoryBigCroissants: "Большие круассаны",
 categoryClassicCroissants: "Классические круассаны",
 categoryCroissantRolls: "Круассан-роллы",
