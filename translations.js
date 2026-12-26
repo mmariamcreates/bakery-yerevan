@@ -40,6 +40,23 @@ storyClassicTitle1: "The classics",
 storyClassicTitle2: "never get old.",
 storyClassicDescription: "Delicate, flaky and baked to golden perfection. From filled croissants to irresistible pastry rolls, there's always another favourite to discover.",
 storyClassicLink: "Explore our pastries",
+storyCoffeeEyebrow: "SOMETHING GOOD IS BREWING.",
+storyCoffeeTitle1: "Take a moment.",
+storyCoffeeTitle2: "Make it coffee.",
+storyCoffeeDescription: "From rich, comforting classics to our extra-large coffee favourites. A good cup can make an ordinary moment feel like your own.",
+storyCoffeeLink: "Find your coffee",
+
+storyDessertEyebrow: "SAVE A LITTLE ROOM FOR SOMETHING SWEET.",
+storyDessertTitle1: "Life is short.",
+storyDessertTitle2: "Have dessert.",
+storyDessertDescription: "Beautiful textures, delicate details and flavours worth slowing down for. Because the best moments deserve a sweet ending.",
+storyDessertLink: "Explore desserts",
+
+storyDrinksEyebrow: "A SPLASH OF SOMETHING DIFFERENT.",
+storyDrinksTitle1: "Fresh sips.",
+storyDrinksTitle2: "Good moods.",
+storyDrinksDescription: "Bright, colourful and made to refresh. Find your new favourite sip, from giant lemonades to fun, flavourful drinks.",
+storyDrinksLink: "Explore our drinks",
   },
 
   ru: {
@@ -77,6 +94,23 @@ storyClassicTitle1: "Классика,",
 storyClassicTitle2: "которая всегда в моде.",
 storyClassicDescription: "Нежные, хрустящие, с золотистой корочкой — выпеченные до совершенства. От круассанов с начинкой до аппетитных слоёных рулетиков — здесь всегда найдётся что-то новое, что станет вашим любимым.",
 storyClassicLink: "ОТКРЫТЬ МИР НАШЕЙ ВЫПЕЧКИ",
+storyCoffeeEyebrow: "ИСКУССТВО КОФЕЙНОЙ ПАУЗЫ",
+storyCoffeeTitle1: "Остановитесь на минуту.",
+storyCoffeeTitle2: "Пусть это будет кофе.",
+storyCoffeeDescription: "От насыщенной и согревающей классики до наших любимых кофе в большом формате. Иногда достаточно одной хорошей чашки, чтобы обычный момент стал по-настоящему вашим.",
+storyCoffeeLink: "НАЙТИ СВОЙ КОФЕ",
+
+storyDessertEyebrow: "04 / НЕМНОГО СЛАДКОГО УДОВОЛЬСТВИЯ",
+storyDessertTitle1: "Жизнь так коротка.",
+storyDessertTitle2: "Сладкое — всегда хорошая идея.",
+storyDessertDescription: "Изысканные текстуры, тонкие детали и вкусы, ради которых хочется остановиться и насладиться моментом. Ведь лучшие моменты заслуживают сладкого завершения.",
+storyDessertLink: "ОТКРЫТЬ МИР ДЕСЕРТОВ",
+
+storyDrinksEyebrow: "05 / НЕМНОГО СВЕЖЕСТИ",
+storyDrinksTitle1: "Свежие глотки.",
+storyDrinksTitle2: "Хорошее настроение.",
+storyDrinksDescription: "Яркие, красочные и созданные, чтобы освежать. Найдите свой новый любимый напиток — от огромных лимонадов до напитков с сочетаниями ярких вкусов.",
+storyDrinksLink: "ОТКРЫТЬ НАШИ НАПИТКИ",
   }
 
 };
