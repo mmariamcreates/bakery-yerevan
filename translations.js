@@ -216,6 +216,60 @@ productValentineRaspberryMousse: "Valentine's Pink Raspberry Mousse",
 productSanSebastian: "San Sebastian Cheesecake",
 productStrawberryCrepe: "Strawberry Crepe",
 productHoneyCake: "Honey Cake",
+     
+aboutHeroEyebrow: "BAKERY · CAFE & MORE · YEREVAN",
+aboutHeroTitle1: "More than",
+aboutHeroTitle2: "just a bakery.",
+aboutHeroDescription: "A little more to enjoy. A place for generous treats, coffee moments and the simple pleasure of finding something you love.",
+aboutHeroNote: "OUR STORY · SINCE 2020",
+aboutImageCaption: "MADE TO BE ENJOYED",
+aboutHeroBottom1: "WELCOME TO OUR WORLD",
+aboutHeroBottom2: "SCROLL TO DISCOVER ↓",
+
+beginningEyebrow: "OUR BEGINNING",
+beginningLabel: "01 / THE STORY",
+beginningTitle1: "A little idea.",
+beginningTitle2: "A lot of enjoyment.",
+beginningText1: "Bakery – Cafe & More began its journey in Yerevan in 2020.",
+beginningText2: "Built around the pleasure of good food and generous favourites, Bakery brings together oversized croissants, pastries, coffee, desserts and refreshing drinks.",
+beginningText3: "Today, we invite you to take a break, meet someone, discover a favourite and enjoy a little more of the everyday.",
+beginningMenuLink: "Discover our menu",
+
+signatureEyebrow: "MADE FOR BIG MOMENTS",
+signatureTitle1: "We believe",
+signatureTitle2: "good things",
+signatureTitle3: "come in big sizes.",
+signatureDescription: "Our oversized croissants are among the favourites that make Bakery special. Generous, memorable and made to be enjoyed.",
+aboutVisitButton: "EXPLORE OUR LOCATIONS",
+
+collectionEyebrow: "A LITTLE SOMETHING FOR EVERYONE",
+collectionTitle1: "Discover the",
+collectionTitle2: "Bakery collection.",
+collectionDescription: "From your morning coffee to a sweet afternoon treat, there's always something to discover.",
+collectionBigCroissants: "Big Croissants",
+collectionCoffee: "Coffee",
+collectionDesserts: "Desserts",
+collectionDrinks: "Drinks & Lemonades",
+collectionFooterLink: "Explore everything on our menu",
+
+aboutFilmEyebrow: "A GLIMPSE INTO OUR WORLD",
+aboutFilmTitle1: "This is",
+aboutFilmTitle2: "Bakery.",
+aboutFilmDescription: "A closer look at the moments, products and atmosphere behind Bakery.",
+aboutFilmCaption1: "BAKERY · YEREVAN",
+aboutFilmCaption2: "SINCE 2020",
+
+aboutManifestoEyebrow: "THE BAKERY FEELING",
+aboutManifestoTitle1: "Good food.",
+aboutManifestoTitle2: "Better moments.",
+aboutManifestoDescription: "Come for your favourite, stay for the feeling.",
+
+aboutVisitEyebrow: "YOUR NEXT VISIT STARTS HERE",
+aboutVisitTitle1: "We'd love",
+aboutVisitTitle2: "to see you.",
+aboutVisitDescription: "Find us in Yerevan at either of our two Bakery locations.",
+aboutVisitCaption: "BAKERY · YEREVAN · SINCE 2020"
+
   },
 
   ru: {
@@ -429,6 +483,60 @@ productValentineRaspberryMousse: "Малиновый мусс «Розовая �
 productSanSebastian: "Чизкейк «Сан-Себастьян»",
 productStrawberryCrepe: "Креп с клубникой",
 productHoneyCake: "Медовик",
+     
+aboutHeroEyebrow: "BAKERY · КАФЕ И НЕ ТОЛЬКО · ЕРЕВАН",
+aboutHeroTitle1: "Больше, чем",
+aboutHeroTitle2: "просто пекарня.",
+aboutHeroDescription: "Ещё немного удовольствия. Место, где вас ждут щедрые угощения, кофейные паузы и простая радость найти что-то по душе.",
+aboutHeroNote: "НАША ИСТОРИЯ · С 2020 ГОДА",
+aboutImageCaption: "СОЗДАНО ДЛЯ УДОВОЛЬСТВИЯ",
+aboutHeroBottom1: "ДОБРО ПОЖАЛОВАТЬ В НАШ МИР",
+aboutHeroBottom2: "ЛИСТАЙТЕ И ОТКРЫВАЙТЕ ↓",
+
+beginningEyebrow: "С ЧЕГО ВСЁ НАЧАЛОСЬ",
+beginningLabel: "01 / НАША ИСТОРИЯ",
+beginningTitle1: "Маленькая идея.",
+beginningTitle2: "Большое удовольствие.",
+beginningText1: "Bakery – Cafe & More начала свой путь в Ереване в 2020 году.",
+beginningText2: "Созданная вокруг любви к вкусной еде и щедрым угощениям, Bakery объединяет большие круассаны, свежую выпечку, кофе, десерты и освежающие напитки.",
+beginningText3: "Сегодня мы приглашаем вас сделать паузу, встретиться с близкими, найти новый любимый вкус и добавить немного больше удовольствия в каждый день.",
+beginningMenuLink: "ОТКРЫТЬ НАШЕ МЕНЮ",
+
+signatureEyebrow: "ДЛЯ БОЛЬШИХ ВПЕЧАТЛЕНИЙ",
+signatureTitle1: "Мы верим:",
+signatureTitle2: "всё хорошее",
+signatureTitle3: "должно быть большим.",
+signatureDescription: "Наши большие круассаны — одна из особенностей, которые делают Bakery особенным местом. Щедрые, запоминающиеся и созданные для удовольствия.",
+aboutVisitButton: "ПОСМОТРЕТЬ НАШИ АДРЕСА",
+
+collectionEyebrow: "ЧТО-ТО ОСОБЕННОЕ ДЛЯ КАЖДОГО",
+collectionTitle1: "ОТКРОЙТЕ ДЛЯ СЕБЯ",
+collectionTitle2: "МИР BAKERY.",
+collectionDescription: "От утреннего кофе до сладкого угощения после обеда — здесь всегда есть что-то интересное.",
+collectionBigCroissants: "Большие круассаны",
+collectionCoffee: "Кофе",
+collectionDesserts: "Десерты",
+collectionDrinks: "Напитки и лимонады",
+collectionFooterLink: "ПОСМОТРЕТЬ ВСЁ МЕНЮ",
+
+aboutFilmEyebrow: "НЕМНОГО О НАШЕМ МИРЕ",
+aboutFilmTitle1: "Это",
+aboutFilmTitle2: "Bakery.",
+aboutFilmDescription: "Ближе познакомьтесь с атмосферой, продуктами и моментами, из которых складывается мир Bakery.",
+aboutFilmCaption1: "BAKERY · ЕРЕВАН",
+aboutFilmCaption2: "С 2020 ГОДА",
+
+aboutManifestoEyebrow: "АТМОСФЕРА BAKERY",
+aboutManifestoTitle1: "Вкусные моменты.",
+aboutManifestoTitle2: "Ещё больше впечатлений.",
+aboutManifestoDescription: "Приходите за любимым вкусом, оставайтесь ради атмосферы.",
+
+aboutVisitEyebrow: "ВАШ СЛЕДУЮЩИЙ ВИЗИТ НАЧИНАЕТСЯ ЗДЕСЬ",
+aboutVisitTitle1: "Будем рады",
+aboutVisitTitle2: "увидеть вас.",
+aboutVisitDescription: "Ждём вас в Ереване в одном из двух наших заведений Bakery.",
+aboutVisitCaption: "BAKERY · ЕРЕВАН · С 2020 ГОДА"
+
   }
 
 };
