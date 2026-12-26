@@ -268,7 +268,7 @@ aboutVisitEyebrow: "YOUR NEXT VISIT STARTS HERE",
 aboutVisitTitle1: "We'd love",
 aboutVisitTitle2: "to see you.",
 aboutVisitDescription: "Find us in Yerevan at either of our two Bakery locations.",
-aboutVisitCaption: "BAKERY · YEREVAN · SINCE 2020"
+aboutVisitCaption: "BAKERY · YEREVAN · SINCE 2020",
 contactAnnouncement: "BAKERY – CAFE & MORE · YEREVAN",
 contactHeaderButton: "FOLLOW US",
 contactHeroEyebrow: "WE'D LOVE TO HEAR FROM YOU",
