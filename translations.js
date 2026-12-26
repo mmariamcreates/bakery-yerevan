@@ -339,7 +339,7 @@ orbitCroissantRolls: "Круассан-роллы",
 orbitCoffee: "Большой кофе",
 orbitDesserts: "Десерты",
 orbitLemonades: "Лимонады",
-orbitBubbleTea: "Бабл-ти",
+orbitBubbleTea: "Бабл чай XL",
 orbitFavourites: "Наши фавориты",
 
 lemonadeMadeTo: "СОЗДАНО, ЧТОБЫ",
