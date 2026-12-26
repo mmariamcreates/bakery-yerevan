@@ -13,6 +13,13 @@ const bakeryTranslations = {
     navLocations: "Locations",
     navContact: "Contact",
     visitUs: "Visit us"
+     heroEyebrow: "BAKERY · CAFE & MORE · YEREVAN",
+heroBig: "BIG",
+heroCroissants: "CROISSANTS.",
+heroBigger: "BIGGER",
+heroMoments: "MOMENTS.",
+heroIntro: "A little more to enjoy, a little more to love.",
+heroButton: "EXPLORE OUR MENU",
   },
 
   ru: {
@@ -23,6 +30,13 @@ const bakeryTranslations = {
     navLocations: "Адреса",
     navContact: "Контакты",
     visitUs: "К нам"
+   heroEyebrow: "BAKERY · КАФЕ И НЕ ТОЛЬКО · ЕРЕВАН",
+heroBig: "БОЛЬШИЕ",
+heroCroissants: "КРУАССАНЫ.",
+heroBigger: "БОЛЬШЕ",
+heroMoments: "МОМЕНТЫ.",
+heroIntro: "Больше удовольствия, больше поводов для радости.",
+heroButton: "СМОТРЕТЬ МЕНЮ",
   }
 
 };
