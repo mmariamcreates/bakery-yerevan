@@ -115,13 +115,8 @@ category.textContent = categoryKey
 }
 
 
-// INITIAL PRODUCT DISPLAY
-
-if (grid) {
-
-  renderProducts();
-
-}
+// Initial product display is handled after the translation
+// dictionary and language system have been initialized.
 
 
 
@@ -1413,4 +1408,9 @@ document.querySelectorAll(".language-option").forEach(button => {
 const savedLanguage = localStorage.getItem("bakery-language") || "en";
 
 applyLanguage(savedLanguage);
+
+// Display products after the translation dictionary is ready.
+if (grid) {
+  renderProducts();
+}
 
