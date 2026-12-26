@@ -3,7 +3,7 @@
    English / Russian
    ========================================== */
 
-const bakeryTranslations = {
+window.bakeryTranslations = {
 
   en: {
     announcement: "A little more to enjoy · Yerevan · Since 2020",
