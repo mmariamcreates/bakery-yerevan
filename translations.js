@@ -35,6 +35,11 @@ storyBigTitle1: "Big Croissants.",
 storyBigTitle2: "Big feelings.",
 storyBigDescription: "Not your everyday croissant. Discover our oversized favourites, made for slow mornings, shared moments and unforgettable first bites.",
 storyBigLink: "Explore big croissants",
+storyClassicEyebrow: "GOLDEN LAYERS. ENDLESS FAVOURITES.",
+storyClassicTitle1: "The classics",
+storyClassicTitle2: "never get old.",
+storyClassicDescription: "Delicate, flaky and baked to golden perfection. From filled croissants to irresistible pastry rolls, there's always another favourite to discover.",
+storyClassicLink: "Explore our pastries",
   },
 
   ru: {
@@ -67,6 +72,11 @@ storyBigTitle1: "Размер имеет значение.",
 storyBigTitle2: "Особенно когда это круассан.",
 storyBigDescription: "Это не обычные круассаны. Откройте для себя наши фирменные круассаны увеличенного размера — для приятного начала дня, встреч с близкими и незабываемого первого кусочка.",
 storyBigLink: "ОТКРЫТЬ МИР БОЛЬШИХ КРУАССАНОВ",
+storyClassicEyebrow: "ЗОЛОТИСТЫЕ СЛОИ. ЛЮБИМЫЕ ВКУСЫ БЕЗ КОНЦА.",
+storyClassicTitle1: "Классика,",
+storyClassicTitle2: "которая всегда в моде.",
+storyClassicDescription: "Нежные, хрустящие, с золотистой корочкой — выпеченные до совершенства. От круассанов с начинкой до аппетитных слоёных рулетиков — здесь всегда найдётся что-то новое, что станет вашим любимым.",
+storyClassicLink: "ОТКРЫТЬ МИР НАШЕЙ ВЫПЕЧКИ",
   }
 
 };
