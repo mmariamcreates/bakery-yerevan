@@ -20,6 +20,11 @@ heroBigger: "BIGGER",
 heroMoments: "MOMENTS.",
 heroIntro: "A little more to enjoy, a little more to love.",
 heroButton: "EXPLORE OUR MENU",
+croissantEyebrow: "THE BEST AND BIGGEST CROISSANTS IN YEREVAN",
+croissantTitleLine1: "Size matters.",
+croissantTitleLine2: "Especially when it's a croissant.",
+croissantDescription: "Not your everyday croissant. Discover our oversized favourites, made for a great start to the day, moments with loved ones and unforgettable first bites.",
+croissantButton: "EXPLORE OUR BIG CROISSANTS",
   },
 
   ru: {
@@ -37,6 +42,11 @@ heroBigger: "БОЛЬШЕ",
 heroMoments: "МОМЕНТЫ.",
 heroIntro: "Больше удовольствия, больше поводов для радости.",
 heroButton: "СМОТРЕТЬ МЕНЮ",
+croissantEyebrow: "САМЫЕ БОЛЬШИЕ И ЛУЧШИЕ КРУАССАНЫ ЕРЕВАНА",
+croissantTitleLine1: "Размер имеет значение.",
+croissantTitleLine2: "Особенно когда это круассан.",
+croissantDescription: "Это не обычные круассаны. Откройте для себя наши фирменные круассаны увеличенного размера — для приятного начала дня, встреч с близкими и незабываемого первого кусочка.",
+croissantButton: "ПОПРОБОВАТЬ НАШИ БОЛЬШИЕ КРУАССАНЫ",
   }
 
 };
