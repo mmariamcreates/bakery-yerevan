@@ -192,6 +192,12 @@ productCappuccinoMilkFoam: "Cappuccino with Milk Foam",
 productClassicBlackCoffee: "Classic Black Coffee",
 productClassicCappuccinoLatte: "Classic Cappuccino with Latte",
 productIcedBigCappuccino: "Iced Big Cappuccino",
+productBerryLemonade: "Berry Lemonade",
+productBigLemonade: "Big Lemonade",
+productBigAperol: "Big Aperol Spritz",
+productExtraLargeBubbleTea: "Extra Large Bubble Tea",
+productGiantCitrusLemonade: "Giant Citrus Lemonade",
+productHotChocolateMarshmallows: "Hot Chocolate with Marshmallows",
   },
 
   ru: {
@@ -381,6 +387,12 @@ productCappuccinoMilkFoam: "Капучино с молочной пенкой",
 productClassicBlackCoffee: "Классический чёрный кофе",
 productClassicCappuccinoLatte: "Классический капучино с латте",
 productIcedBigCappuccino: "Большой айс-капучино",
+productBerryLemonade: "Ягодный лимонад",
+productBigLemonade: "Большой лимонад",
+productBigAperol: "Апероль Шприц XL",
+productExtraLargeBubbleTea: "Супербольшой бабл-ти",
+productGiantCitrusLemonade: "Огромный цитрусовый лимонад",
+productHotChocolateMarshmallows: "Горячий шоколад с маршмеллоу",
   }
 
 };
