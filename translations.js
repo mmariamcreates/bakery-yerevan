@@ -556,7 +556,7 @@ aboutVisitEyebrow: "ВАШ СЛЕДУЮЩИЙ ВИЗИТ НАЧИНАЕТСЯ З
 aboutVisitTitle1: "Будем рады",
 aboutVisitTitle2: "увидеть вас.",
 aboutVisitDescription: "Ждём вас в Ереване в одном из двух наших заведений Bakery.",
-aboutVisitCaption: "BAKERY · ЕРЕВАН · С 2020 ГОДА"
+aboutVisitCaption: "BAKERY · ЕРЕВАН · С 2020 ГОДА",
 contactAnnouncement: "BAKERY – КАФЕ И НЕ ТОЛЬКО · ЕРЕВАН",
 contactHeaderButton: "МЫ В INSTAGRAM",
 contactHeroEyebrow: "БУДЕМ РАДЫ ОБЩЕНИЮ",
