@@ -25,6 +25,11 @@ croissantTitleLine1: "Size matters.",
 croissantTitleLine2: "Especially when it's a croissant.",
 croissantDescription: "Not your everyday croissant. Discover our oversized favourites, made for a great start to the day, moments with loved ones and unforgettable first bites.",
 croissantButton: "EXPLORE OUR BIG CROISSANTS",
+signatureEyebrow: "A TASTE OF YEREVAN BAKERY",
+signatureTitleLine1: "Made for your",
+signatureTitleLine2: "little moments.",
+signatureDescription: "From golden, buttery layers to your favourite coffee and something sweet. Discover the little things that make every visit special.",
+signatureButton: "Discover the full menu",
   },
 
   ru: {
@@ -47,6 +52,11 @@ croissantTitleLine1: "Размер имеет значение.",
 croissantTitleLine2: "Особенно когда это круассан.",
 croissantDescription: "Это не обычные круассаны. Откройте для себя наши фирменные круассаны увеличенного размера — для приятного начала дня, встреч с близкими и незабываемого первого кусочка.",
 croissantButton: "ПОПРОБОВАТЬ НАШИ БОЛЬШИЕ КРУАССАНЫ",
+signatureEyebrow: "ВКУС YEREVAN BAKERY",
+signatureTitleLine1: "Создано для ваших",
+signatureTitleLine2: "маленьких радостей.",
+signatureDescription: "От золотистых, нежных и хрустящих слоёв до любимого кофе и чего-нибудь сладкого. Откройте для себя маленькие удовольствия, которые делают каждый визит особенным.",
+signatureButton: "ОТКРОЙТЕ ВСЁ МЕНЮ",
   }
 
 };
