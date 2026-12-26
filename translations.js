@@ -180,7 +180,10 @@ productChristmasBigCroissant: "Christmas Big Croissant",
 productNutellaBigCroissant: "Nutella Big Croissant",
 productRaffaelloBueno: "Raffaello and Bueno Mixed Big Croissant",
 productStrawberryChocolateBig: "Strawberry & Chocolate Big Croissant",
-
+productRegularNutella: "Regular-Size Nutella Croissant",
+productRegularPistachio: "Regular-Size Pistachio Croissant",
+productRaisinCroissant: "Croissant with Raisins",
+productValentineCroissant: "Valentine Croissant",
 
 
   },
@@ -360,7 +363,10 @@ productChristmasBigCroissant: "Большой рождественский кр�
 productNutellaBigCroissant: "Большой круассан с Нутеллой",
 productRaffaelloBueno: "Большой круассан с Рафаэлло и Буэно",
 productStrawberryChocolateBig: "Большой клубнично-шоколадный круассан",
-
+productRegularNutella: "Круассан с Нутеллой — классическая версия",
+productRegularPistachio: "Круассан с фисташкой — классическая версия",
+productRaisinCroissant: "Круассан с изюмом",
+productValentineCroissant: "Круассан ко Дню святого Валентина",
 
 
   }
