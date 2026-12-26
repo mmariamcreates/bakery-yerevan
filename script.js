@@ -946,7 +946,7 @@ visitButton: "VIEW ALL LOCATIONS",
     locationsSocialTitle1: "LITTLE",
     locationsSocialTitle2: "MOMENTS DAILY.",
     locationsSocialDescription: "Follow us for fresh bakes, coffee moments, and a little everyday inspiration.",
-    locationsSocialButton: "FOLLOW US ON INSTAGRAM"
+    locationsSocialButton: "FOLLOW US ON INSTAGRAM",
 
     
     // MENU PAGE
