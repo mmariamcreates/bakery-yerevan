@@ -184,7 +184,7 @@ productRegularNutella: "Regular-Size Nutella Croissant",
 productRegularPistachio: "Regular-Size Pistachio Croissant",
 productRaisinCroissant: "Croissant with Raisins",
 productValentineCroissant: "Valentine Croissant",
-
+productCroissantRolls: "Croissant Rolls",
 
   },
 
@@ -367,7 +367,7 @@ productRegularNutella: "Круассан с Нутеллой — классич�
 productRegularPistachio: "Круассан с фисташкой — классическая версия",
 productRaisinCroissant: "Круассан с изюмом",
 productValentineCroissant: "Круассан ко Дню святого Валентина",
-
+productCroissantRolls: "Круассан-роллы",
 
   }
 
