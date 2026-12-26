@@ -915,7 +915,7 @@ visitButton: "VIEW ALL LOCATIONS",
     aboutVisitTitle2: "YOU A SEAT.",
     aboutVisitDescription: "Find your nearest Bakery and make yourself at home.",
     aboutVisitButton: "FIND OUR LOCATIONS",
-    aboutVisitCaption: "TWO LOCATIONS · YEREVAN"
+    aboutVisitCaption: "TWO LOCATIONS · YEREVAN",
      
     
     // LOCATIONS PAGE
