@@ -95,6 +95,39 @@ getToKnowUs: "Get to know us",
 filmFooterDescription: "Every visit has its own little story.",
 filmButton: "Get to know us",
 backToTop: "Back to top"
+     
+locationsHeroEyebrow: "TWO LOCATIONS · ONE BAKERY",
+locationsHeroTitle1: "Find your",
+locationsHeroTitle2: "Bakery.",
+locationsHeroDescription: "Two places in Yerevan, bringing together your favourite pastries, coffee and little moments of enjoyment.",
+locationsHeroButton: "FIND US IN YEREVAN",
+locationsHeroBottom1: "BAKERY · YEREVAN",
+locationsHeroBottom2: "COME SAY HELLO ↓",
+
+locationsHeadingEyebrow: "WE LOOK FORWARD TO SEEING YOU",
+locationsHeadingTitle1: "Choose your",
+locationsHeadingTitle2: "place.",
+locationsHeadingDescription: "Whether you're stopping by for coffee or picking up something sweet, there's a Bakery location waiting for you.",
+
+locationTumanyanAddress: "Tumanyan 18",
+locationSebastiaAddress: "Sebastia 78",
+locationCity: "Yerevan, Armenia",
+
+openingHours: "OPENING HOURS",
+daily: "Daily",
+getDirections: "GET DIRECTIONS",
+
+locationsMessageEyebrow: "YOUR NEXT FAVOURITE IS WAITING",
+locationsMessageTitle1: "Make a little",
+locationsMessageTitle2: "time for Bakery.",
+locationsMessageButton: "EXPLORE OUR MENU",
+
+locationsSocialEyebrow: "FOLLOW ALONG",
+locationsSocialTitle1: "Stay close",
+locationsSocialTitle2: "to Bakery.",
+locationsSocialDescription: "Discover our products and follow what's happening at Bakery.",
+locationsSocialButton: "FOLLOW ON INSTAGRAM",
+
   },
 
   ru: {
@@ -187,6 +220,39 @@ getToKnowUs: "ПОЗНАКОМИТЬСЯ С НАМИ",
 filmFooterDescription: "Каждый визит — это своя маленькая история.",
 filmButton: "ПОЗНАКОМИТЬСЯ С НАМИ",
 backToTop: "Наверх"
+   
+locationsHeroEyebrow: "ДВА АДРЕСА · ОДНА ПЕКАРНЯ",
+locationsHeroTitle1: "Найдите свою",
+locationsHeroTitle2: "Bakery.",
+locationsHeroDescription: "Два места в Ереване, где вас ждут любимая выпечка, кофе и маленькие радости.",
+locationsHeroButton: "НАЙТИ НАС В ЕРЕВАНЕ",
+locationsHeroBottom1: "BAKERY · ЕРЕВАН",
+locationsHeroBottom2: "БУДЕМ РАДЫ ВАС ВИДЕТЬ ↓",
+
+locationsHeadingEyebrow: "БУДЕМ РАДЫ ВАС ВИДЕТЬ",
+locationsHeadingTitle1: "ВЫБЕРИТЕ СВОЁ",
+locationsHeadingTitle2: "место.",
+locationsHeadingDescription: "Загляните к нам за чашкой кофе или чем-нибудь сладким — вас всегда ждут в Bakery.",
+
+locationTumanyanAddress: "Туманяна, 18",
+locationSebastiaAddress: "Себастии, 78",
+locationCity: "Ереван, Армения",
+
+openingHours: "ЧАСЫ РАБОТЫ",
+daily: "Ежедневно",
+getDirections: "КАК ДОБРАТЬСЯ",
+
+locationsMessageEyebrow: "ВАШ НОВЫЙ ЛЮБИМЫЙ ВКУС УЖЕ ЖДЁТ",
+locationsMessageTitle1: "Найдите немного",
+locationsMessageTitle2: "времени для Bakery.",
+locationsMessageButton: "ПОСМОТРЕТЬ МЕНЮ",
+
+locationsSocialEyebrow: "БУДЬТЕ НА СВЯЗИ",
+locationsSocialTitle1: "Будьте ближе",
+locationsSocialTitle2: "к Bakery.",
+locationsSocialDescription: "Открывайте наши продукты и следите за новостями Bakery.",
+locationsSocialButton: "ПОДПИСЫВАЙТЕСЬ В INSTAGRAM",
+
   }
 
 };
