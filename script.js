@@ -1185,7 +1185,7 @@ visitButton: "ВСЕ НАШИ АДРЕСА",
     aboutVisitTitle2: "ВАС ЖДЁМ.",
     aboutVisitDescription: "Найдите ближайшую Bakery и почувствуйте себя как дома.",
     aboutVisitButton: "НАШИ АДРЕСА",
-    aboutVisitCaption: "ДВА АДРЕСА · ЕРЕВАН"
+    aboutVisitCaption: "ДВА АДРЕСА · ЕРЕВАН",
 
     
     // LOCATIONS PAGE
