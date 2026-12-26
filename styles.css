@@ -4671,4 +4671,9 @@ body:has(.hero-christmas) .site-header .wordmark {
   background: var(--dark);
   color: var(--cream);
 }
+/* CONTACT PAGE — LANGUAGE SWITCH VISIBILITY */
 
+.contact-page .language-option,
+.contact-page .language-switch {
+  color: var(--dark);
+}
