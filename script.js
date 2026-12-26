@@ -1216,7 +1216,7 @@ visitButton: "ВСЕ НАШИ АДРЕСА",
     locationsSocialTitle1: "МАЛЕНЬКИЕ",
     locationsSocialTitle2: "РАДОСТИ КАЖДЫЙ ДЕНЬ.",
     locationsSocialDescription: "Следите за нами: свежая выпечка, моменты с кофе и немного вдохновения на каждый день.",
-    locationsSocialButton: "МЫ В INSTAGRAM"
+    locationsSocialButton: "МЫ В INSTAGRAM",
 
     
     // MENU PAGE
