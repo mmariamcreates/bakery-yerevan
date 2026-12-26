@@ -168,6 +168,12 @@ categoryDrinks: "Drinks",
 categoryDesserts: "Desserts",
 
 catalogNote: "Visit us in Yerevan and discover your next favourite.",
+     
+closingEyebrow: "A LITTLE MORE TO ENJOY",
+closingTitle1: "Your table",
+closingTitle2: "is waiting.",
+closingButton: "FIND YOUR BAKERY",
+
 
 
 
@@ -336,6 +342,12 @@ categoryDrinks: "Напитки",
 categoryDesserts: "Десерты",
 
 catalogNote: "Загляните к нам в Ереване и откройте для себя новый любимый вкус.",
+     
+closingEyebrow: "ЕЩЁ НЕМНОГО УДОВОЛЬСТВИЯ",
+closingTitle1: "Ваш столик",
+closingTitle2: "уже ждёт.",
+closingButton: "НАЙТИ СВОЮ BAKERY",
+
 
 
 
