@@ -127,6 +127,33 @@ locationsSocialTitle1: "Stay close",
 locationsSocialTitle2: "to Bakery.",
 locationsSocialDescription: "Discover our products and follow what's happening at Bakery.",
 locationsSocialButton: "FOLLOW ON INSTAGRAM",
+     
+menuEyebrow: "BAKERY · CAFE & MORE · YEREVAN",
+menuTitle1: "A menu full",
+menuTitle2: "of good things.",
+menuDescription: "From our oversized signature croissants to coffee, refreshing drinks and desserts. Find your next favourite.",
+menuHeroNote: "MADE TO BE ENJOYED · SINCE 2020",
+
+orbitBrand: "BAKERY · YEREVAN",
+orbitTitle1: "A little more",
+orbitTitle2: "to love.",
+orbitDescription: "Discover the things that make every visit special.",
+orbitBigCroissants: "Big Croissants",
+orbitClassicCroissants: "Classic Croissants",
+orbitCroissantRolls: "Croissant Rolls",
+orbitCoffee: "Big Coffee",
+orbitDesserts: "Desserts",
+orbitLemonades: "Lemonades",
+orbitBubbleTea: "Bubble Tea",
+orbitFavourites: "Our Favourites",
+
+lemonadeMadeTo: "MADE TO",
+lemonadeShare: "SHARE.",
+lemonadeTitle: "THE BIG BERRY LEMONADE",
+
+menuHeroBottom1: "THE BAKERY COLLECTION",
+menuHeroBottom2: "EXPLORE BELOW ↓",
+
 
   },
 
@@ -252,6 +279,33 @@ locationsSocialTitle1: "Будьте ближе",
 locationsSocialTitle2: "к Bakery.",
 locationsSocialDescription: "Открывайте наши продукты и следите за новостями Bakery.",
 locationsSocialButton: "ПОДПИСЫВАЙТЕСЬ В INSTAGRAM",
+     
+menuEyebrow: "BAKERY · КАФЕ И НЕ ТОЛЬКО · ЕРЕВАН",
+menuTitle1: "Меню, полное",
+menuTitle2: "вкусных открытий.",
+menuDescription: "От наших фирменных больших круассанов до кофе, освежающих напитков и десертов. Найдите свой новый любимый вкус.",
+menuHeroNote: "СОЗДАНО ДЛЯ УДОВОЛЬСТВИЯ · С 2020 ГОДА",
+
+orbitBrand: "BAKERY · ЕРЕВАН",
+orbitTitle1: "Ещё немного",
+orbitTitle2: "удовольствия.",
+orbitDescription: "Откройте для себя то, что делает каждый визит особенным.",
+orbitBigCroissants: "Большие круассаны",
+orbitClassicCroissants: "Классические круассаны",
+orbitCroissantRolls: "Круассан-роллы",
+orbitCoffee: "Большой кофе",
+orbitDesserts: "Десерты",
+orbitLemonades: "Лимонады",
+orbitBubbleTea: "Бабл-ти",
+orbitFavourites: "Наши фавориты",
+
+lemonadeMadeTo: "СОЗДАНО, ЧТОБЫ",
+lemonadeShare: "ДЕЛИТЬСЯ.",
+lemonadeTitle: "БОЛЬШОЙ ЯГОДНЫЙ ЛИМОНАД",
+
+menuHeroBottom1: "КОЛЛЕКЦИЯ BAKERY",
+menuHeroBottom2: "ОТКРОЙТЕ НИЖЕ ↓",
+
 
   }
 
