@@ -92,6 +92,8 @@ visitButton: "Explore our locations",
 completeMenuButton: "View the complete menu",
 everyVisitStory: "Every visit has its own little story.",
 getToKnowUs: "Get to know us",
+filmFooterDescription: "Every visit has its own little story.",
+filmButton: "Get to know us",
 backToTop: "Back to top"
   },
 
@@ -182,6 +184,8 @@ visitButton: "ПОСМОТРЕТЬ НАШИ АДРЕСА",
 completeMenuButton: "ПОСМОТРЕТЬ ПОЛНОЕ МЕНЮ",
 everyVisitStory: "Каждый визит — это своя маленькая история.",
 getToKnowUs: "ПОЗНАКОМИТЬСЯ С НАМИ",
+filmFooterDescription: "Каждый визит — это своя маленькая история.",
+filmButton: "ПОЗНАКОМИТЬСЯ С НАМИ",
 backToTop: "Наверх"
   }
 
