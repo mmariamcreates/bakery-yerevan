@@ -173,7 +173,13 @@ closingEyebrow: "A LITTLE MORE TO ENJOY",
 closingTitle1: "Your table",
 closingTitle2: "is waiting.",
 closingButton: "FIND YOUR BAKERY",
-
+productBigPistachio: "Big Pistachio Croissant",
+productChocoRoyale: "Choco Royale",
+productChocolateVanilla: "Chocolate & Vanilla Dream",
+productChristmasBigCroissant: "Christmas Big Croissant",
+productNutellaBigCroissant: "Nutella Big Croissant",
+productRaffaelloBueno: "Raffaello and Bueno Mixed Big Croissant",
+productStrawberryChocolateBig: "Strawberry & Chocolate Big Croissant",
 
 
 
@@ -347,7 +353,13 @@ closingEyebrow: "ЕЩЁ НЕМНОГО УДОВОЛЬСТВИЯ",
 closingTitle1: "Ваш столик",
 closingTitle2: "уже ждёт.",
 closingButton: "НАЙТИ СВОЮ BAKERY",
-
+productBigPistachio: "Большой фисташковый круассан",
+productChocoRoyale: "Шоко Рояль",
+productChocolateVanilla: "Шоколадно-ванильная мечта",
+productChristmasBigCroissant: "Большой рождественский круассан",
+productNutellaBigCroissant: "Большой круассан с Нутеллой",
+productRaffaelloBueno: "Большой круассан с Рафаэлло и Буэно",
+productStrawberryChocolateBig: "Большой клубнично-шоколадный круассан",
 
 
 
