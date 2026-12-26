@@ -12,7 +12,7 @@ const bakeryTranslations = {
     navStory: "Our story",
     navLocations: "Locations",
     navContact: "Contact",
-    visitUs: "Visit us"
+    visitUs: "Visit us",
      heroEyebrow: "BAKERY · CAFE & MORE · YEREVAN",
 heroBig: "BIG",
 heroCroissants: "CROISSANTS.",
