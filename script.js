@@ -72,8 +72,8 @@ function renderProducts(filter = "all") {
 
     const title = document.createElement("h3");
 
-    const language = localStorage.getItem("bakery-language") || "en";
-const dictionary = bakeryTranslations[language] || bakeryTranslations.en;
+  const language = localStorage.getItem("bakery-language") || "en";
+const dictionary = window.bakeryTranslations?.[language] || {};
 
 title.textContent = dictionary[product.translationKey] || product.name || "Bakery favourite";
 
