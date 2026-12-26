@@ -94,7 +94,7 @@ everyVisitStory: "Every visit has its own little story.",
 getToKnowUs: "Get to know us",
 filmFooterDescription: "Every visit has its own little story.",
 filmButton: "Get to know us",
-backToTop: "Back to top"
+backToTop: "Back to top",
      
 locationsHeroEyebrow: "TWO LOCATIONS · ONE BAKERY",
 locationsHeroTitle1: "Find your",
@@ -219,7 +219,7 @@ everyVisitStory: "Каждый визит — это своя маленькая
 getToKnowUs: "ПОЗНАКОМИТЬСЯ С НАМИ",
 filmFooterDescription: "Каждый визит — это своя маленькая история.",
 filmButton: "ПОЗНАКОМИТЬСЯ С НАМИ",
-backToTop: "Наверх"
+backToTop: "Наверх",
    
 locationsHeroEyebrow: "ДВА АДРЕСА · ОДНА ПЕКАРНЯ",
 locationsHeroTitle1: "Найдите свою",
